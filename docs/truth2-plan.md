@@ -146,3 +146,43 @@ As in `docs/ground-truth-sources.md` and `docs/truth-plan.md`. The Uri list (one
 only unit-level record used in published work (Baker Institute 2022; Enverus/TXOGA 2021; UT Austin
 2021 timeline). NP1-346-ER itself has been used only in aggregate (NERC WRA 2025-26 forced-outage
 distributions; ERCOT's own Elliott report).
+
+## Dated note, 2026-12-03 (before any NP1-346-ER file or CEMS hour of these events was read)
+
+The core code (`outage/truth2_core.py`, tests in `outage/test_truth2_core.py`) was written today.
+Two sources read today, neither of them data, changed how the record is parsed: ERCOT market notice
+M-C012723-01 of 2023-01-27 (https://www.ercot.com/services/comm/mkt_notices/M-C012723-01) and the
+open gridstatus parser for this report (https://github.com/gridstatus/gridstatus, `ercot.py`,
+BSD-3-Clause; read only, nothing copied). The predictions, thresholds, windows and controls are
+unchanged.
+
+1. **Look-back.** Until the posting of 2023-01-27 the report described the fourth day before posting,
+   not the third. Snapshot day is therefore posting date minus 4 for postings before 2023-01-27 and
+   minus 3 from then on. This covers all of E2022's snapshots and most of the E2025 control (January
+   2023). On 2023-01-27 ERCOT posted two reports, a last four-day one and a first three-day one; both
+   get minus 3, which only matters at the edge of a selection range, and both lie inside the E2025
+   control's range (2023-01-05 to 2023-01-31).
+2. **Old format.** Before that date postings also listed outages that had ended within the previous
+   30 days and some Settlement Only Generator outages, and had one "Return to Service Date" column in
+   place of "Planned End Date" and "Actual End Date". Rows that ended before the day before the
+   window starts are dropped. This cannot change any score, because such a row starts more than
+   24 hours before every trip in the window. Return to Service Date is used as the end when neither
+   newer column exists. Settlement Only Generator rows are kept and counted in the diagnostics.
+   They are small distributed units, so the 25 MW floor and the 0.25 to 4 size ratio keep them from
+   matching most CEMS units.
+3. **Header.** gridstatus reads the sheet "Unplanned Resource Outages" with the header on the fifth
+   row and one footer row. The code finds the header row by its column names instead of a fixed
+   position, records whether it starts with "Resource Name", and skips rows with no start time or
+   unit code (the footer).
+4. **Fuel and outage types.** Their exact values are still unknown. On top of the plan's substring
+   rules, ERCOT resource-category codes map to classes: gas NG, CC, CCGT, CCLE, SCGT, SCLE, GSREH,
+   GSNONR, GSSUP, GT, CT; coal COA, LIG, CLLIG, SUB, SUBBIT, BIT; oil DFO, RFO, FO. Outage Type
+   counts as forced when it contains "forced" or is FR, FE or FRCD. The job writes every distinct
+   value to `truth2_diagnostics.json`. If a fossil fuel or forced type turns out to be missed, the
+   fix is published as a dated note next to the result, with the scores both before and after it.
+5. **Clock.** The report carries no daylight-saving flag. The hour repeated in November is read as
+   daylight time, as gridstatus does. No event or control window is near a clock change.
+6. **Two readings made explicit.** "Size ratio closest to 1" means the smallest |ln(m_r / c_u)|;
+   remaining ties go by trip order, then record order. For unmatched large trips, "match no record"
+   uses the match definition's fuel-class rule with 24 hours and the 0.25 to 4 ratio, and is not
+   one-to-one.
