@@ -1,0 +1,4100 @@
+{
+ "preregistration": "temp-1",
+ "generated_utc": "2026-12-16T03:46:47.553668+00:00",
+ "core_files": {
+  "outage/temp_core.py": {
+   "expected": "703e1b5249ebaac8dfe4355bd5b70751a8884ff3",
+   "got": "703e1b5249ebaac8dfe4355bd5b70751a8884ff3",
+   "match": true
+  },
+  "outage/test_temp_core.py": {
+   "expected": "2dd23bcdd158fd040357e29ac20edefb2191af70",
+   "got": "2dd23bcdd158fd040357e29ac20edefb2191af70",
+   "match": true
+  }
+ },
+ "cems_coverage_max_hour": "2026-10-01T08:00:00+00:00",
+ "bins_edges_c": [
+  -20,
+  -15,
+  -10,
+  -5,
+  0,
+  5,
+  10,
+  15,
+  20,
+  25,
+  30,
+  35
+ ],
+ "scored": {
+  "gas_cold": {
+   "num_risk": 479730,
+   "num_trips": 6449,
+   "den_risk": 13633210,
+   "den_trips": 195031,
+   "ratio": 0.9397016205717047,
+   "hazard_num": 0.013442978341984033,
+   "hazard_den": 0.0143055817375365,
+   "ok": true,
+   "ci95": [
+    0.8528354943883656,
+    1.0331642493070443
+   ]
+  },
+  "coal_cold": {
+   "num_risk": 494880,
+   "num_trips": 260,
+   "den_risk": 3618134,
+   "den_trips": 2104,
+   "ratio": 0.9034671307957746,
+   "hazard_num": 0.0005253798900743614,
+   "hazard_den": 0.0005815152230403849,
+   "ok": true,
+   "ci95": [
+    0.7653506474255589,
+    1.0510242749511505
+   ]
+  },
+  "gas_cold_noevents": {
+   "num_risk": 381780,
+   "num_trips": 5176,
+   "den_risk": 13539990,
+   "den_trips": 194032,
+   "ratio": 0.9460761131656287,
+   "hazard_num": 0.013557546230813558,
+   "hazard_den": 0.014330291233597662,
+   "ok": true,
+   "ci95": [
+    0.8444955494761671,
+    1.0456785862194264
+   ]
+  },
+  "gas_cold_placebo": {
+   "num_risk": 379842,
+   "num_trips": 4925,
+   "den_risk": 15352917,
+   "den_trips": 248427,
+   "ratio": 0.8013003972606044,
+   "hazard_num": 0.012965917407764281,
+   "hazard_den": 0.016181094446091254,
+   "ok": true,
+   "ci95": [
+    0.726191868365061,
+    0.8773442772223193
+   ]
+  },
+  "gas_hot": {
+   "num_risk": 1642350,
+   "num_trips": 20728,
+   "den_risk": 13633210,
+   "den_trips": 195031,
+   "ratio": 0.882238816915568,
+   "hazard_num": 0.012620939507413158,
+   "hazard_den": 0.0143055817375365,
+   "ok": true,
+   "ci95": [
+    0.8282560928020357,
+    0.9386468178968522
+   ]
+  },
+  "gas_near_freeze": {
+   "num_risk": 2445726,
+   "num_trips": 31931,
+   "den_risk": 13633210,
+   "den_trips": 195031,
+   "ratio": 0.9126393626240507,
+   "hazard_num": 0.013055836998911571,
+   "hazard_den": 0.0143055817375365,
+   "ok": true,
+   "ci95": [
+    0.8722216136898544,
+    0.9525024603204889
+   ]
+  },
+  "gas_very_cold": {
+   "num_risk": 157478,
+   "num_trips": 2135,
+   "den_risk": 13633210,
+   "den_trips": 195031,
+   "ratio": 0.9477034589184975,
+   "hazard_num": 0.01355744929450463,
+   "hazard_den": 0.0143055817375365,
+   "ok": true,
+   "ci95": [
+    0.8283160727571102,
+    1.0756559867348747
+   ]
+  }
+ },
+ "predictions": {
+  "H1": false,
+  "H2": false,
+  "H3": true,
+  "H4": false,
+  "H5": false,
+  "H6": false,
+  "H7": false
+ },
+ "describe": {
+  "abrupt|COAL|cold": {
+   "num_risk": 494880,
+   "num_trips": 260,
+   "den_risk": 3618134,
+   "den_trips": 2104,
+   "ratio": 0.9034671307957746,
+   "hazard_num": 0.0005253798900743614,
+   "hazard_den": 0.0005815152230403849,
+   "ok": true
+  },
+  "abrupt|GAS_CC|cold": {
+   "num_risk": 293877,
+   "num_trips": 1771,
+   "den_risk": 11522493,
+   "den_trips": 89481,
+   "ratio": 0.7760122686524334,
+   "hazard_num": 0.006026330743814589,
+   "hazard_den": 0.007765767356074766,
+   "ok": true
+  },
+  "abrupt|GAS_CT|cold": {
+   "num_risk": 148455,
+   "num_trips": 4604,
+   "den_risk": 1555703,
+   "den_trips": 103471,
+   "ratio": 0.466281868877163,
+   "hazard_num": 0.031012764810885454,
+   "hazard_den": 0.06651076715799867,
+   "ok": true
+  },
+  "abrupt|GAS_ST|cold": {
+   "num_risk": 37233,
+   "num_trips": 71,
+   "den_risk": 550315,
+   "den_trips": 1805,
+   "ratio": 0.581385856959911,
+   "hazard_num": 0.0019069105363521608,
+   "hazard_den": 0.0032799396709157482,
+   "ok": true
+  },
+  "abrupt|GAS_OTHER|cold": {
+   "num_risk": 165,
+   "num_trips": 3,
+   "den_risk": 4699,
+   "den_trips": 274,
+   "ratio": 0.31181154611811546,
+   "hazard_num": 0.01818181818181818,
+   "hazard_den": 0.05831027878271973,
+   "ok": false
+  },
+  "abrupt|OIL|cold": {
+   "num_risk": 6325,
+   "num_trips": 177,
+   "den_risk": 5142,
+   "den_trips": 680,
+   "ratio": 0.21160985817251798,
+   "hazard_num": 0.027984189723320157,
+   "hazard_den": 0.13224426293271102,
+   "ok": false
+  },
+  "abrupt|OTHER|cold": {
+   "num_risk": 18219,
+   "num_trips": 25,
+   "den_risk": 359999,
+   "den_trips": 2187,
+   "ratio": 0.2258749056624562,
+   "hazard_num": 0.0013721938635490422,
+   "hazard_den": 0.006075016875046875,
+   "ok": false
+  },
+  "abrupt|GAS|cold": {
+   "num_risk": 479730,
+   "num_trips": 6449,
+   "den_risk": 13633210,
+   "den_trips": 195031,
+   "ratio": 0.9397016205717047,
+   "hazard_num": 0.013442978341984033,
+   "hazard_den": 0.0143055817375365,
+   "ok": true
+  },
+  "abrupt|COAL|very_cold": {
+   "num_risk": 199811,
+   "num_trips": 120,
+   "den_risk": 3618134,
+   "den_trips": 2104,
+   "ratio": 1.03276322360372,
+   "hazard_num": 0.0006005675363218242,
+   "hazard_den": 0.0005815152230403849,
+   "ok": true
+  },
+  "stage1|COAL|cold": {
+   "num_risk": 494995,
+   "num_trips": 315,
+   "den_risk": 3619735,
+   "den_trips": 2846,
+   "ratio": 0.8093784240542986,
+   "hazard_num": 0.0006363700643440842,
+   "hazard_den": 0.0007862454019424074,
+   "ok": true
+  },
+  "stage1|GAS_CC|cold": {
+   "num_risk": 294983,
+   "num_trips": 2469,
+   "den_risk": 11574238,
+   "den_trips": 126946,
+   "ratio": 0.7631281768861611,
+   "hazard_num": 0.008369973862900573,
+   "hazard_den": 0.010967979058319002,
+   "ok": true
+  },
+  "stage1|GAS_CT|cold": {
+   "num_risk": 151786,
+   "num_trips": 6745,
+   "den_risk": 1602769,
+   "den_trips": 143790,
+   "ratio": 0.49532755457068917,
+   "hazard_num": 0.04443756341164534,
+   "hazard_den": 0.08971348959207472,
+   "ok": true
+  },
+  "stage1|GAS_ST|cold": {
+   "num_risk": 37298,
+   "num_trips": 89,
+   "den_risk": 554132,
+   "den_trips": 2857,
+   "ratio": 0.46281502771583427,
+   "hazard_num": 0.002386186926912971,
+   "hazard_den": 0.005155811250748919,
+   "ok": true
+  },
+  "stage1|GAS_OTHER|cold": {
+   "num_risk": 166,
+   "num_trips": 4,
+   "den_risk": 4764,
+   "den_trips": 335,
+   "ratio": 0.34267218126236293,
+   "hazard_num": 0.024096385542168676,
+   "hazard_den": 0.07031905961376994,
+   "ok": false
+  },
+  "stage1|OIL|cold": {
+   "num_risk": 6465,
+   "num_trips": 260,
+   "den_risk": 5394,
+   "den_trips": 910,
+   "ratio": 0.23838249917136228,
+   "hazard_num": 0.04021655065738593,
+   "hazard_den": 0.16870596959584724,
+   "ok": false
+  },
+  "stage1|OTHER|cold": {
+   "num_risk": 18231,
+   "num_trips": 28,
+   "den_risk": 361536,
+   "den_trips": 3230,
+   "ratio": 0.17190818958556117,
+   "hazard_num": 0.0015358455378201965,
+   "hazard_den": 0.008934103381129403,
+   "ok": false
+  },
+  "stage1|GAS|cold": {
+   "num_risk": 484233,
+   "num_trips": 9307,
+   "den_risk": 13735903,
+   "den_trips": 273928,
+   "ratio": 0.9637760275318543,
+   "hazard_num": 0.019220086198173194,
+   "hazard_den": 0.01994248212148848,
+   "ok": true,
+   "ci95": [
+    0.8813593720639203,
+    1.0487795054768028
+   ]
+  },
+  "stage1|COAL|very_cold": {
+   "num_risk": 199858,
+   "num_trips": 146,
+   "den_risk": 3619735,
+   "den_trips": 2846,
+   "ratio": 0.9291229766809769,
+   "hazard_num": 0.0007305186682544607,
+   "hazard_den": 0.0007862454019424074,
+   "ok": true
+  },
+  "long|COAL|cold": {
+   "num_risk": 492894,
+   "num_trips": 222,
+   "den_risk": 3617097,
+   "den_trips": 1865,
+   "ratio": 0.873535908416202,
+   "hazard_num": 0.0004504011004394454,
+   "hazard_den": 0.0005156068526777136,
+   "ok": true
+  },
+  "long|GAS_CC|cold": {
+   "num_risk": 293085,
+   "num_trips": 1149,
+   "den_risk": 11516381,
+   "den_trips": 47019,
+   "ratio": 0.960216297292569,
+   "hazard_num": 0.003920364399406315,
+   "hazard_den": 0.004082793023259651,
+   "ok": true
+  },
+  "long|GAS_CT|cold": {
+   "num_risk": 148262,
+   "num_trips": 3119,
+   "den_risk": 1555144,
+   "den_trips": 72496,
+   "ratio": 0.4512758415307913,
+   "hazard_num": 0.021037083001713183,
+   "hazard_den": 0.04661690492970426,
+   "ok": true
+  },
+  "long|GAS_ST|cold": {
+   "num_risk": 37097,
+   "num_trips": 55,
+   "den_risk": 550182,
+   "den_trips": 1314,
+   "ratio": 0.6207759910677215,
+   "hazard_num": 0.0014825996711324365,
+   "hazard_den": 0.002388300598710972,
+   "ok": true
+  },
+  "long|GAS_OTHER|cold": {
+   "num_risk": 165,
+   "num_trips": 2,
+   "den_risk": 4699,
+   "den_trips": 180,
+   "ratio": 0.3164309764309764,
+   "hazard_num": 0.012121212121212121,
+   "hazard_den": 0.038306022557991065,
+   "ok": false
+  },
+  "long|OIL|cold": {
+   "num_risk": 6295,
+   "num_trips": 141,
+   "den_risk": 5142,
+   "den_trips": 608,
+   "ratio": 0.18943135738472472,
+   "hazard_num": 0.022398729150119142,
+   "hazard_den": 0.11824192921042397,
+   "ok": false
+  },
+  "long|OTHER|cold": {
+   "num_risk": 18173,
+   "num_trips": 17,
+   "den_risk": 359732,
+   "den_trips": 995,
+   "ratio": 0.338203646859179,
+   "hazard_num": 0.0009354536950420954,
+   "hazard_den": 0.002765947983498827,
+   "ok": false
+  },
+  "long|GAS|cold": {
+   "num_risk": 478609,
+   "num_trips": 4325,
+   "den_risk": 13626406,
+   "den_trips": 121009,
+   "ratio": 1.0175807985853105,
+   "hazard_num": 0.009036603991985108,
+   "hazard_den": 0.008880478095251235,
+   "ok": true,
+   "ci95": [
+    0.9233075536251885,
+    1.120964820941461
+   ]
+  },
+  "long|COAL|very_cold": {
+   "num_risk": 198974,
+   "num_trips": 97,
+   "den_risk": 3617097,
+   "den_trips": 1865,
+   "ratio": 0.9454895274958931,
+   "hazard_num": 0.000487500879511896,
+   "hazard_den": 0.0005156068526777136,
+   "ok": true
+  },
+  "reported|COAL|cold": {
+   "num_risk": 494880,
+   "num_trips": 260,
+   "den_risk": 3618134,
+   "den_trips": 2104,
+   "ratio": 0.9034671307957746,
+   "hazard_num": 0.0005253798900743614,
+   "hazard_den": 0.0005815152230403849,
+   "ok": true
+  },
+  "reported|GAS_CC|cold": {
+   "num_risk": 293877,
+   "num_trips": 1771,
+   "den_risk": 11522493,
+   "den_trips": 89479,
+   "ratio": 0.7760296137785223,
+   "hazard_num": 0.006026330743814589,
+   "hazard_den": 0.0077655937825260556,
+   "ok": true
+  },
+  "reported|GAS_CT|cold": {
+   "num_risk": 148455,
+   "num_trips": 4604,
+   "den_risk": 1555703,
+   "den_trips": 103452,
+   "ratio": 0.4663675062308021,
+   "hazard_num": 0.031012764810885454,
+   "hazard_den": 0.06649855402991445,
+   "ok": true
+  },
+  "reported|GAS_ST|cold": {
+   "num_risk": 37233,
+   "num_trips": 71,
+   "den_risk": 550315,
+   "den_trips": 1805,
+   "ratio": 0.581385856959911,
+   "hazard_num": 0.0019069105363521608,
+   "hazard_den": 0.0032799396709157482,
+   "ok": true
+  },
+  "reported|GAS_OTHER|cold": {
+   "num_risk": 165,
+   "num_trips": 3,
+   "den_risk": 4699,
+   "den_trips": 274,
+   "ratio": 0.31181154611811546,
+   "hazard_num": 0.01818181818181818,
+   "hazard_den": 0.05831027878271973,
+   "ok": false
+  },
+  "reported|OIL|cold": {
+   "num_risk": 6325,
+   "num_trips": 177,
+   "den_risk": 5142,
+   "den_trips": 680,
+   "ratio": 0.21160985817251798,
+   "hazard_num": 0.027984189723320157,
+   "hazard_den": 0.13224426293271102,
+   "ok": false
+  },
+  "reported|OTHER|cold": {
+   "num_risk": 18219,
+   "num_trips": 25,
+   "den_risk": 359999,
+   "den_trips": 2185,
+   "ratio": 0.2260816561481884,
+   "hazard_num": 0.0013721938635490422,
+   "hazard_den": 0.006069461304059178,
+   "ok": false
+  },
+  "reported|GAS|cold": {
+   "num_risk": 479730,
+   "num_trips": 6449,
+   "den_risk": 13633210,
+   "den_trips": 195010,
+   "ratio": 0.9398028140183587,
+   "hazard_num": 0.013442978341984033,
+   "hazard_den": 0.014304041381303449,
+   "ok": true,
+   "ci95": [
+    0.852851616955801,
+    1.033321831296286
+   ]
+  },
+  "reported|COAL|very_cold": {
+   "num_risk": 199811,
+   "num_trips": 120,
+   "den_risk": 3618134,
+   "den_trips": 2104,
+   "ratio": 1.03276322360372,
+   "hazard_num": 0.0006005675363218242,
+   "hazard_den": 0.0005815152230403849,
+   "ok": true
+  },
+  "placebo|COAL|cold": {
+   "num_risk": 414437,
+   "num_trips": 193,
+   "den_risk": 4142059,
+   "den_trips": 2536,
+   "ratio": 0.7606166347643422,
+   "hazard_num": 0.00046569201108974346,
+   "hazard_den": 0.0006122558852976261,
+   "ok": true
+  },
+  "placebo|GAS_CC|cold": {
+   "num_risk": 279796,
+   "num_trips": 1952,
+   "den_risk": 12640880,
+   "den_trips": 92694,
+   "ratio": 0.9514018616480561,
+   "hazard_num": 0.006976511458348225,
+   "hazard_den": 0.007332875559296505,
+   "ok": true
+  },
+  "placebo|GAS_CT|cold": {
+   "num_risk": 75517,
+   "num_trips": 2920,
+   "den_risk": 2021849,
+   "den_trips": 153049,
+   "ratio": 0.5108064163677384,
+   "hazard_num": 0.038666790259146946,
+   "hazard_den": 0.07569754220023354,
+   "ok": true
+  },
+  "placebo|GAS_ST|cold": {
+   "num_risk": 24488,
+   "num_trips": 51,
+   "den_risk": 684867,
+   "den_trips": 2347,
+   "ratio": 0.6077290693548745,
+   "hazard_num": 0.0020826527278667104,
+   "hazard_den": 0.0034269427494681448,
+   "ok": true
+  },
+  "placebo|GAS_OTHER|cold": {
+   "num_risk": 41,
+   "num_trips": 2,
+   "den_risk": 5321,
+   "den_trips": 337,
+   "ratio": 0.7702106101179707,
+   "hazard_num": 0.04878048780487805,
+   "hazard_den": 0.06333395978199587,
+   "ok": false
+  },
+  "placebo|OIL|cold": {
+   "num_risk": 617,
+   "num_trips": 45,
+   "den_risk": 10725,
+   "den_trips": 1389,
+   "ratio": 0.5631478168942594,
+   "hazard_num": 0.07293354943273905,
+   "hazard_den": 0.12951048951048952,
+   "ok": false
+  },
+  "placebo|OTHER|cold": {
+   "num_risk": 18310,
+   "num_trips": 21,
+   "den_risk": 385502,
+   "den_trips": 2570,
+   "ratio": 0.17203803071613608,
+   "hazard_num": 0.0011469142545057346,
+   "hazard_den": 0.0066666320797298066,
+   "ok": false
+  },
+  "placebo|GAS|cold": {
+   "num_risk": 379842,
+   "num_trips": 4925,
+   "den_risk": 15352917,
+   "den_trips": 248427,
+   "ratio": 0.8013003972606044,
+   "hazard_num": 0.012965917407764281,
+   "hazard_den": 0.016181094446091254,
+   "ok": true,
+   "ci95": [
+    0.726191868365061,
+    0.8773442772223193
+   ]
+  },
+  "placebo|COAL|very_cold": {
+   "num_risk": 162790,
+   "num_trips": 69,
+   "den_risk": 4142059,
+   "den_trips": 2536,
+   "ratio": 0.6922905431762351,
+   "hazard_num": 0.00042385895939554027,
+   "hazard_den": 0.0006122558852976261,
+   "ok": true
+  },
+  "noevents|COAL|cold": {
+   "num_risk": 423478,
+   "num_trips": 200,
+   "den_risk": 3608926,
+   "den_trips": 2101,
+   "ratio": 0.8112431953558694,
+   "hazard_num": 0.0004722795517122495,
+   "hazard_den": 0.0005821676587439034,
+   "ok": true
+  },
+  "noevents|GAS_CC|cold": {
+   "num_risk": 240300,
+   "num_trips": 1499,
+   "den_risk": 11440423,
+   "den_trips": 89003,
+   "ratio": 0.8018355348774194,
+   "hazard_num": 0.006238035788597586,
+   "hazard_den": 0.00777969485918484,
+   "ok": true
+  },
+  "noevents|GAS_CT|cold": {
+   "num_risk": 111108,
+   "num_trips": 3623,
+   "den_risk": 1546973,
+   "den_trips": 102956,
+   "ratio": 0.48995261112231303,
+   "hazard_num": 0.032607913021564607,
+   "hazard_den": 0.0665531977610469,
+   "ok": true
+  },
+  "noevents|GAS_ST|cold": {
+   "num_risk": 30346,
+   "num_trips": 53,
+   "den_risk": 547913,
+   "den_trips": 1801,
+   "ratio": 0.531339751237742,
+   "hazard_num": 0.0017465234297765768,
+   "hazard_den": 0.0032870181944943816,
+   "ok": true
+  },
+  "noevents|GAS_OTHER|cold": {
+   "num_risk": 26,
+   "num_trips": 1,
+   "den_risk": 4681,
+   "den_trips": 272,
+   "ratio": 0.6619061085972852,
+   "hazard_num": 0.038461538461538464,
+   "hazard_den": 0.058107242042298654,
+   "ok": false
+  },
+  "noevents|OIL|cold": {
+   "num_risk": 4295,
+   "num_trips": 128,
+   "den_risk": 5083,
+   "den_trips": 677,
+   "ratio": 0.22375783046137604,
+   "hazard_num": 0.02980209545983702,
+   "hazard_den": 0.13318906157780838,
+   "ok": false
+  },
+  "noevents|OTHER|cold": {
+   "num_risk": 15801,
+   "num_trips": 20,
+   "den_risk": 355735,
+   "den_trips": 2171,
+   "ratio": 0.20740164455013094,
+   "hazard_num": 0.0012657426745142713,
+   "hazard_den": 0.006102857464123575,
+   "ok": false
+  },
+  "noevents|GAS|cold": {
+   "num_risk": 381780,
+   "num_trips": 5176,
+   "den_risk": 13539990,
+   "den_trips": 194032,
+   "ratio": 0.9460761131656287,
+   "hazard_num": 0.013557546230813558,
+   "hazard_den": 0.014330291233597662,
+   "ok": true,
+   "ci95": [
+    0.8444955494761671,
+    1.0456785862194264
+   ]
+  },
+  "noevents|COAL|very_cold": {
+   "num_risk": 164617,
+   "num_trips": 82,
+   "den_risk": 3608926,
+   "den_trips": 2101,
+   "ratio": 0.8556400299604189,
+   "hazard_num": 0.0004981259529696204,
+   "hazard_den": 0.0005821676587439034,
+   "ok": true
+  }
+ },
+ "curves": {
+  "abrupt|GAS": [
+   {
+    "bin": 0,
+    "risk_hours": 41046,
+    "trips": 489,
+    "hazard_per_1000h": 11.913462944014032
+   },
+   {
+    "bin": 1,
+    "risk_hours": 116432,
+    "trips": 1646,
+    "hazard_per_1000h": 14.137007008382575
+   },
+   {
+    "bin": 2,
+    "risk_hours": 322252,
+    "trips": 4314,
+    "hazard_per_1000h": 13.387038715042886
+   },
+   {
+    "bin": 3,
+    "risk_hours": 908957,
+    "trips": 12231,
+    "hazard_per_1000h": 13.456082080890516
+   },
+   {
+    "bin": 4,
+    "risk_hours": 2445726,
+    "trips": 31931,
+    "hazard_per_1000h": 13.055836998911571
+   },
+   {
+    "bin": 5,
+    "risk_hours": 4501501,
+    "trips": 54887,
+    "hazard_per_1000h": 12.193044053527924
+   },
+   {
+    "bin": 6,
+    "risk_hours": 5334458,
+    "trips": 63403,
+    "hazard_per_1000h": 11.885556133350379
+   },
+   {
+    "bin": 7,
+    "risk_hours": 6107042,
+    "trips": 78926,
+    "hazard_per_1000h": 12.923768986687827
+   },
+   {
+    "bin": 8,
+    "risk_hours": 7526168,
+    "trips": 116105,
+    "hazard_per_1000h": 15.426841388605729
+   },
+   {
+    "bin": 9,
+    "risk_hours": 11362213,
+    "trips": 225384,
+    "hazard_per_1000h": 19.836276612663397
+   },
+   {
+    "bin": 10,
+    "risk_hours": 11580051,
+    "trips": 241211,
+    "hazard_per_1000h": 20.82987371989985
+   },
+   {
+    "bin": 11,
+    "risk_hours": 6207650,
+    "trips": 94492,
+    "hazard_per_1000h": 15.221863346032718
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1642350,
+    "trips": 20728,
+    "hazard_per_1000h": 12.620939507413159
+   }
+  ],
+  "abrupt|COAL": [
+   {
+    "bin": 0,
+    "risk_hours": 70429,
+    "trips": 50,
+    "hazard_per_1000h": 0.7099348279827912
+   },
+   {
+    "bin": 1,
+    "risk_hours": 129382,
+    "trips": 70,
+    "hazard_per_1000h": 0.5410335286206737
+   },
+   {
+    "bin": 2,
+    "risk_hours": 295069,
+    "trips": 140,
+    "hazard_per_1000h": 0.47446529455822195
+   },
+   {
+    "bin": 3,
+    "risk_hours": 661069,
+    "trips": 338,
+    "hazard_per_1000h": 0.5112930722814109
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1357379,
+    "trips": 760,
+    "hazard_per_1000h": 0.5599025769516104
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1880230,
+    "trips": 1037,
+    "hazard_per_1000h": 0.5515282704775479
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1667503,
+    "trips": 996,
+    "hazard_per_1000h": 0.5973002747221444
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1655245,
+    "trips": 995,
+    "hazard_per_1000h": 0.601119471739833
+   },
+   {
+    "bin": 8,
+    "risk_hours": 1962889,
+    "trips": 1109,
+    "hazard_per_1000h": 0.5649835523047916
+   },
+   {
+    "bin": 9,
+    "risk_hours": 2745770,
+    "trips": 1578,
+    "hazard_per_1000h": 0.5747021782596503
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2280863,
+    "trips": 1093,
+    "hazard_per_1000h": 0.47920458177453007
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1083052,
+    "trips": 441,
+    "hazard_per_1000h": 0.4071826652829227
+   },
+   {
+    "bin": 12,
+    "risk_hours": 134652,
+    "trips": 51,
+    "hazard_per_1000h": 0.3787541217360307
+   }
+  ],
+  "abrupt|GAS_CC": [
+   {
+    "bin": 0,
+    "risk_hours": 18745,
+    "trips": 121,
+    "hazard_per_1000h": 6.455054681248333
+   },
+   {
+    "bin": 1,
+    "risk_hours": 67878,
+    "trips": 449,
+    "hazard_per_1000h": 6.614808921889272
+   },
+   {
+    "bin": 2,
+    "risk_hours": 207254,
+    "trips": 1201,
+    "hazard_per_1000h": 5.794821812848003
+   },
+   {
+    "bin": 3,
+    "risk_hours": 660790,
+    "trips": 3574,
+    "hazard_per_1000h": 5.408677492092798
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1953985,
+    "trips": 9972,
+    "hazard_per_1000h": 5.10341686348667
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3756789,
+    "trips": 19146,
+    "hazard_per_1000h": 5.096373525369671
+   },
+   {
+    "bin": 6,
+    "risk_hours": 4515889,
+    "trips": 25990,
+    "hazard_per_1000h": 5.755234462140234
+   },
+   {
+    "bin": 7,
+    "risk_hours": 5184686,
+    "trips": 36029,
+    "hazard_per_1000h": 6.949119001613599
+   },
+   {
+    "bin": 8,
+    "risk_hours": 6337807,
+    "trips": 53452,
+    "hazard_per_1000h": 8.433832081033708
+   },
+   {
+    "bin": 9,
+    "risk_hours": 9340463,
+    "trips": 81832,
+    "hazard_per_1000h": 8.761021803737139
+   },
+   {
+    "bin": 10,
+    "risk_hours": 8884048,
+    "trips": 67233,
+    "hazard_per_1000h": 7.567833942365012
+   },
+   {
+    "bin": 11,
+    "risk_hours": 4293525,
+    "trips": 15943,
+    "hazard_per_1000h": 3.713265906219249
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1112848,
+    "trips": 2173,
+    "hazard_per_1000h": 1.95264762123848
+   }
+  ],
+  "abrupt|GAS_CT": [
+   {
+    "bin": 0,
+    "risk_hours": 20104,
+    "trips": 364,
+    "hazard_per_1000h": 18.105849582172702
+   },
+   {
+    "bin": 1,
+    "risk_hours": 39606,
+    "trips": 1180,
+    "hazard_per_1000h": 29.79346563651972
+   },
+   {
+    "bin": 2,
+    "risk_hours": 88745,
+    "trips": 3060,
+    "hazard_per_1000h": 34.480815820609614
+   },
+   {
+    "bin": 3,
+    "risk_hours": 183534,
+    "trips": 8529,
+    "hazard_per_1000h": 46.47095361077511
+   },
+   {
+    "bin": 4,
+    "risk_hours": 354802,
+    "trips": 21542,
+    "hazard_per_1000h": 60.71555402731664
+   },
+   {
+    "bin": 5,
+    "risk_hours": 539217,
+    "trips": 35198,
+    "hazard_per_1000h": 65.2761318726969
+   },
+   {
+    "bin": 6,
+    "risk_hours": 594473,
+    "trips": 36723,
+    "hazard_per_1000h": 61.77404188247406
+   },
+   {
+    "bin": 7,
+    "risk_hours": 680363,
+    "trips": 42138,
+    "hazard_per_1000h": 61.934584920108826
+   },
+   {
+    "bin": 8,
+    "risk_hours": 875340,
+    "trips": 61333,
+    "hazard_per_1000h": 70.06763086343592
+   },
+   {
+    "bin": 9,
+    "risk_hours": 1492133,
+    "trips": 141040,
+    "hazard_per_1000h": 94.52240517433768
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2024052,
+    "trips": 171046,
+    "hazard_per_1000h": 84.50672215931212
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1443249,
+    "trips": 76576,
+    "hazard_per_1000h": 53.058065517454025
+   },
+   {
+    "bin": 12,
+    "risk_hours": 382123,
+    "trips": 17502,
+    "hazard_per_1000h": 45.802006160320104
+   }
+  ],
+  "abrupt|GAS_ST": [
+   {
+    "bin": 0,
+    "risk_hours": 2197,
+    "trips": 4,
+    "hazard_per_1000h": 1.8206645425580337
+   },
+   {
+    "bin": 1,
+    "risk_hours": 8924,
+    "trips": 15,
+    "hazard_per_1000h": 1.6808606006275213
+   },
+   {
+    "bin": 2,
+    "risk_hours": 26112,
+    "trips": 52,
+    "hazard_per_1000h": 1.991421568627451
+   },
+   {
+    "bin": 3,
+    "risk_hours": 64253,
+    "trips": 108,
+    "hazard_per_1000h": 1.6808553686209204
+   },
+   {
+    "bin": 4,
+    "risk_hours": 136207,
+    "trips": 373,
+    "hazard_per_1000h": 2.7384789328008106
+   },
+   {
+    "bin": 5,
+    "risk_hours": 204406,
+    "trips": 475,
+    "hazard_per_1000h": 2.323806541882332
+   },
+   {
+    "bin": 6,
+    "risk_hours": 222283,
+    "trips": 566,
+    "hazard_per_1000h": 2.5463035859692376
+   },
+   {
+    "bin": 7,
+    "risk_hours": 239997,
+    "trips": 630,
+    "hazard_per_1000h": 2.6250328129101614
+   },
+   {
+    "bin": 8,
+    "risk_hours": 310318,
+    "trips": 1175,
+    "hazard_per_1000h": 3.786438427677415
+   },
+   {
+    "bin": 9,
+    "risk_hours": 525901,
+    "trips": 2200,
+    "hazard_per_1000h": 4.183296856252412
+   },
+   {
+    "bin": 10,
+    "risk_hours": 666630,
+    "trips": 2443,
+    "hazard_per_1000h": 3.664701558585722
+   },
+   {
+    "bin": 11,
+    "risk_hours": 463563,
+    "trips": 1533,
+    "hazard_per_1000h": 3.306993871383178
+   },
+   {
+    "bin": 12,
+    "risk_hours": 143341,
+    "trips": 947,
+    "hazard_per_1000h": 6.606623366657132
+   }
+  ],
+  "abrupt|GAS_OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 0,
+    "trips": 0,
+    "hazard_per_1000h": null
+   },
+   {
+    "bin": 1,
+    "risk_hours": 24,
+    "trips": 2,
+    "hazard_per_1000h": 83.33333333333333
+   },
+   {
+    "bin": 2,
+    "risk_hours": 141,
+    "trips": 1,
+    "hazard_per_1000h": 7.092198581560283
+   },
+   {
+    "bin": 3,
+    "risk_hours": 380,
+    "trips": 20,
+    "hazard_per_1000h": 52.63157894736842
+   },
+   {
+    "bin": 4,
+    "risk_hours": 732,
+    "trips": 44,
+    "hazard_per_1000h": 60.10928961748634
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1089,
+    "trips": 68,
+    "hazard_per_1000h": 62.44260789715335
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1813,
+    "trips": 124,
+    "hazard_per_1000h": 68.39492553778268
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1996,
+    "trips": 129,
+    "hazard_per_1000h": 64.62925851703407
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2703,
+    "trips": 145,
+    "hazard_per_1000h": 53.6440991490936
+   },
+   {
+    "bin": 9,
+    "risk_hours": 3716,
+    "trips": 312,
+    "hazard_per_1000h": 83.96124865446717
+   },
+   {
+    "bin": 10,
+    "risk_hours": 5321,
+    "trips": 489,
+    "hazard_per_1000h": 91.90001879345988
+   },
+   {
+    "bin": 11,
+    "risk_hours": 7313,
+    "trips": 440,
+    "hazard_per_1000h": 60.166826199917956
+   },
+   {
+    "bin": 12,
+    "risk_hours": 4038,
+    "trips": 106,
+    "hazard_per_1000h": 26.250619118375432
+   }
+  ],
+  "abrupt|OIL": [
+   {
+    "bin": 0,
+    "risk_hours": 753,
+    "trips": 4,
+    "hazard_per_1000h": 5.3120849933598935
+   },
+   {
+    "bin": 1,
+    "risk_hours": 1646,
+    "trips": 39,
+    "hazard_per_1000h": 23.693803159173754
+   },
+   {
+    "bin": 2,
+    "risk_hours": 3926,
+    "trips": 134,
+    "hazard_per_1000h": 34.13143148242486
+   },
+   {
+    "bin": 3,
+    "risk_hours": 5460,
+    "trips": 315,
+    "hazard_per_1000h": 57.69230769230769
+   },
+   {
+    "bin": 4,
+    "risk_hours": 4414,
+    "trips": 535,
+    "hazard_per_1000h": 121.20525600362483
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3576,
+    "trips": 501,
+    "hazard_per_1000h": 140.1006711409396
+   },
+   {
+    "bin": 6,
+    "risk_hours": 2259,
+    "trips": 370,
+    "hazard_per_1000h": 163.7892872952634
+   },
+   {
+    "bin": 7,
+    "risk_hours": 2249,
+    "trips": 311,
+    "hazard_per_1000h": 138.28368163628278
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2893,
+    "trips": 369,
+    "hazard_per_1000h": 127.54925682682337
+   },
+   {
+    "bin": 9,
+    "risk_hours": 8384,
+    "trips": 1287,
+    "hazard_per_1000h": 153.50667938931298
+   },
+   {
+    "bin": 10,
+    "risk_hours": 17168,
+    "trips": 2524,
+    "hazard_per_1000h": 147.01770736253494
+   },
+   {
+    "bin": 11,
+    "risk_hours": 11769,
+    "trips": 997,
+    "hazard_per_1000h": 84.71407936103323
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1961,
+    "trips": 167,
+    "hazard_per_1000h": 85.16063233044365
+   }
+  ],
+  "abrupt|OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 1940,
+    "trips": 1,
+    "hazard_per_1000h": 0.5154639175257731
+   },
+   {
+    "bin": 1,
+    "risk_hours": 4810,
+    "trips": 4,
+    "hazard_per_1000h": 0.8316008316008316
+   },
+   {
+    "bin": 2,
+    "risk_hours": 11469,
+    "trips": 20,
+    "hazard_per_1000h": 1.7438311971401168
+   },
+   {
+    "bin": 3,
+    "risk_hours": 25664,
+    "trips": 58,
+    "hazard_per_1000h": 2.2599750623441395
+   },
+   {
+    "bin": 4,
+    "risk_hours": 59656,
+    "trips": 148,
+    "hazard_per_1000h": 2.4808904385141477
+   },
+   {
+    "bin": 5,
+    "risk_hours": 99437,
+    "trips": 353,
+    "hazard_per_1000h": 3.549986423564669
+   },
+   {
+    "bin": 6,
+    "risk_hours": 120149,
+    "trips": 489,
+    "hazard_per_1000h": 4.069946483116797
+   },
+   {
+    "bin": 7,
+    "risk_hours": 158947,
+    "trips": 834,
+    "hazard_per_1000h": 5.24703202954444
+   },
+   {
+    "bin": 8,
+    "risk_hours": 201052,
+    "trips": 1353,
+    "hazard_per_1000h": 6.7296022919443725
+   },
+   {
+    "bin": 9,
+    "risk_hours": 280350,
+    "trips": 1313,
+    "hazard_per_1000h": 4.683431425004459
+   },
+   {
+    "bin": 10,
+    "risk_hours": 254948,
+    "trips": 681,
+    "hazard_per_1000h": 2.6711329369126253
+   },
+   {
+    "bin": 11,
+    "risk_hours": 104082,
+    "trips": 120,
+    "hazard_per_1000h": 1.152937107280798
+   },
+   {
+    "bin": 12,
+    "risk_hours": 18090,
+    "trips": 7,
+    "hazard_per_1000h": 0.3869541182974019
+   }
+  ],
+  "stage1|GAS": [
+   {
+    "bin": 0,
+    "risk_hours": 41444,
+    "trips": 714,
+    "hazard_per_1000h": 17.22806678891999
+   },
+   {
+    "bin": 1,
+    "risk_hours": 117515,
+    "trips": 2370,
+    "hazard_per_1000h": 20.167638173850147
+   },
+   {
+    "bin": 2,
+    "risk_hours": 325274,
+    "trips": 6223,
+    "hazard_per_1000h": 19.131562928484907
+   },
+   {
+    "bin": 3,
+    "risk_hours": 916131,
+    "trips": 17114,
+    "hazard_per_1000h": 18.68073452377444
+   },
+   {
+    "bin": 4,
+    "risk_hours": 2462899,
+    "trips": 44261,
+    "hazard_per_1000h": 17.971098287018673
+   },
+   {
+    "bin": 5,
+    "risk_hours": 4530972,
+    "trips": 76029,
+    "hazard_per_1000h": 16.779843265418545
+   },
+   {
+    "bin": 6,
+    "risk_hours": 5367842,
+    "trips": 87425,
+    "hazard_per_1000h": 16.286805759185906
+   },
+   {
+    "bin": 7,
+    "risk_hours": 6150022,
+    "trips": 110717,
+    "hazard_per_1000h": 18.002699827740454
+   },
+   {
+    "bin": 8,
+    "risk_hours": 7585881,
+    "trips": 163211,
+    "hazard_per_1000h": 21.51510154193033
+   },
+   {
+    "bin": 9,
+    "risk_hours": 11460481,
+    "trips": 307746,
+    "hazard_per_1000h": 26.852799633802455
+   },
+   {
+    "bin": 10,
+    "risk_hours": 11666819,
+    "trips": 316488,
+    "hazard_per_1000h": 27.127188653565295
+   },
+   {
+    "bin": 11,
+    "risk_hours": 6237638,
+    "trips": 120100,
+    "hazard_per_1000h": 19.254083035918402
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1652355,
+    "trips": 28907,
+    "hazard_per_1000h": 17.49442462424842
+   }
+  ],
+  "stage1|COAL": [
+   {
+    "bin": 0,
+    "risk_hours": 70449,
+    "trips": 62,
+    "hazard_per_1000h": 0.8800692699683459
+   },
+   {
+    "bin": 1,
+    "risk_hours": 129409,
+    "trips": 84,
+    "hazard_per_1000h": 0.6491047763293125
+   },
+   {
+    "bin": 2,
+    "risk_hours": 295137,
+    "trips": 169,
+    "hazard_per_1000h": 0.5726154294446308
+   },
+   {
+    "bin": 3,
+    "risk_hours": 661267,
+    "trips": 444,
+    "hazard_per_1000h": 0.6714383146293403
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1357814,
+    "trips": 1002,
+    "hazard_per_1000h": 0.7379508533569399
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1880933,
+    "trips": 1401,
+    "hazard_per_1000h": 0.7448431177506056
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1668216,
+    "trips": 1359,
+    "hazard_per_1000h": 0.8146427081385145
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1655939,
+    "trips": 1296,
+    "hazard_per_1000h": 0.7826375246914289
+   },
+   {
+    "bin": 8,
+    "risk_hours": 1963796,
+    "trips": 1550,
+    "hazard_per_1000h": 0.7892876856862933
+   },
+   {
+    "bin": 9,
+    "risk_hours": 2747030,
+    "trips": 2142,
+    "hazard_per_1000h": 0.7797512222290983
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2281655,
+    "trips": 1448,
+    "hazard_per_1000h": 0.6346270579908005
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1083262,
+    "trips": 554,
+    "hazard_per_1000h": 0.511418290312039
+   },
+   {
+    "bin": 12,
+    "risk_hours": 134669,
+    "trips": 57,
+    "hazard_per_1000h": 0.4232599930199229
+   }
+  ],
+  "stage1|GAS_CC": [
+   {
+    "bin": 0,
+    "risk_hours": 18806,
+    "trips": 154,
+    "hazard_per_1000h": 8.18887589067319
+   },
+   {
+    "bin": 1,
+    "risk_hours": 68102,
+    "trips": 605,
+    "hazard_per_1000h": 8.883733223693872
+   },
+   {
+    "bin": 2,
+    "risk_hours": 208075,
+    "trips": 1710,
+    "hazard_per_1000h": 8.2181905562898
+   },
+   {
+    "bin": 3,
+    "risk_hours": 663069,
+    "trips": 5033,
+    "hazard_per_1000h": 7.590461927793337
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1960294,
+    "trips": 14183,
+    "hazard_per_1000h": 7.235139218913082
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3768702,
+    "trips": 27053,
+    "hazard_per_1000h": 7.178333548261444
+   },
+   {
+    "bin": 6,
+    "risk_hours": 4531213,
+    "trips": 36308,
+    "hazard_per_1000h": 8.012865429190814
+   },
+   {
+    "bin": 7,
+    "risk_hours": 5207152,
+    "trips": 51681,
+    "hazard_per_1000h": 9.92500314951436
+   },
+   {
+    "bin": 8,
+    "risk_hours": 6367086,
+    "trips": 75265,
+    "hazard_per_1000h": 11.82094917517998
+   },
+   {
+    "bin": 9,
+    "risk_hours": 9378865,
+    "trips": 111524,
+    "hazard_per_1000h": 11.89099107407986
+   },
+   {
+    "bin": 10,
+    "risk_hours": 8910750,
+    "trips": 89127,
+    "hazard_per_1000h": 10.002188367982493
+   },
+   {
+    "bin": 11,
+    "risk_hours": 4298232,
+    "trips": 19699,
+    "hazard_per_1000h": 4.583047169161646
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1113559,
+    "trips": 2682,
+    "hazard_per_1000h": 2.408493847205222
+   }
+  ],
+  "stage1|GAS_CT": [
+   {
+    "bin": 0,
+    "risk_hours": 20435,
+    "trips": 554,
+    "hazard_per_1000h": 27.11034988989479
+   },
+   {
+    "bin": 1,
+    "risk_hours": 40448,
+    "trips": 1743,
+    "hazard_per_1000h": 43.092365506329116
+   },
+   {
+    "bin": 2,
+    "risk_hours": 90903,
+    "trips": 4448,
+    "hazard_per_1000h": 48.931278395652505
+   },
+   {
+    "bin": 3,
+    "risk_hours": 188268,
+    "trips": 11898,
+    "hazard_per_1000h": 63.19714449614379
+   },
+   {
+    "bin": 4,
+    "risk_hours": 365172,
+    "trips": 29467,
+    "hazard_per_1000h": 80.69348142792985
+   },
+   {
+    "bin": 5,
+    "risk_hours": 555777,
+    "trips": 48073,
+    "hazard_per_1000h": 86.49692232676055
+   },
+   {
+    "bin": 6,
+    "risk_hours": 611345,
+    "trips": 50087,
+    "hazard_per_1000h": 81.92918891951354
+   },
+   {
+    "bin": 7,
+    "risk_hours": 699341,
+    "trips": 57835,
+    "hazard_per_1000h": 82.69928404026076
+   },
+   {
+    "bin": 8,
+    "risk_hours": 903428,
+    "trips": 85955,
+    "hazard_per_1000h": 95.14316580845403
+   },
+   {
+    "bin": 9,
+    "risk_hours": 1547355,
+    "trips": 192357,
+    "hazard_per_1000h": 124.3134251674632
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2078703,
+    "trips": 222711,
+    "hazard_per_1000h": 107.13940375320573
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1465605,
+    "trips": 97352,
+    "hazard_per_1000h": 66.42444587729982
+   },
+   {
+    "bin": 12,
+    "risk_hours": 390625,
+    "trips": 24807,
+    "hazard_per_1000h": 63.50592
+   }
+  ],
+  "stage1|GAS_ST": [
+   {
+    "bin": 0,
+    "risk_hours": 2203,
+    "trips": 6,
+    "hazard_per_1000h": 2.7235587834770767
+   },
+   {
+    "bin": 1,
+    "risk_hours": 8940,
+    "trips": 19,
+    "hazard_per_1000h": 2.1252796420581657
+   },
+   {
+    "bin": 2,
+    "risk_hours": 26155,
+    "trips": 64,
+    "hazard_per_1000h": 2.446950869814567
+   },
+   {
+    "bin": 3,
+    "risk_hours": 64413,
+    "trips": 162,
+    "hazard_per_1000h": 2.5150202598854268
+   },
+   {
+    "bin": 4,
+    "risk_hours": 136697,
+    "trips": 564,
+    "hazard_per_1000h": 4.125913516756037
+   },
+   {
+    "bin": 5,
+    "risk_hours": 205395,
+    "trips": 828,
+    "hazard_per_1000h": 4.031256846563938
+   },
+   {
+    "bin": 6,
+    "risk_hours": 223458,
+    "trips": 893,
+    "hazard_per_1000h": 3.9962767052421486
+   },
+   {
+    "bin": 7,
+    "risk_hours": 241503,
+    "trips": 1045,
+    "hazard_per_1000h": 4.327068400806615
+   },
+   {
+    "bin": 8,
+    "risk_hours": 312629,
+    "trips": 1812,
+    "hazard_per_1000h": 5.796007408141919
+   },
+   {
+    "bin": 9,
+    "risk_hours": 530487,
+    "trips": 3495,
+    "hazard_per_1000h": 6.588285858088888
+   },
+   {
+    "bin": 10,
+    "risk_hours": 671963,
+    "trips": 4080,
+    "hazard_per_1000h": 6.071762879801418
+   },
+   {
+    "bin": 11,
+    "risk_hours": 466422,
+    "trips": 2545,
+    "hazard_per_1000h": 5.456432158002839
+   },
+   {
+    "bin": 12,
+    "risk_hours": 144118,
+    "trips": 1298,
+    "hazard_per_1000h": 9.006508555489251
+   }
+  ],
+  "stage1|GAS_OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 0,
+    "trips": 0,
+    "hazard_per_1000h": null
+   },
+   {
+    "bin": 1,
+    "risk_hours": 25,
+    "trips": 3,
+    "hazard_per_1000h": 120.0
+   },
+   {
+    "bin": 2,
+    "risk_hours": 141,
+    "trips": 1,
+    "hazard_per_1000h": 7.092198581560283
+   },
+   {
+    "bin": 3,
+    "risk_hours": 381,
+    "trips": 21,
+    "hazard_per_1000h": 55.118110236220474
+   },
+   {
+    "bin": 4,
+    "risk_hours": 736,
+    "trips": 47,
+    "hazard_per_1000h": 63.858695652173914
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1098,
+    "trips": 75,
+    "hazard_per_1000h": 68.30601092896175
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1826,
+    "trips": 137,
+    "hazard_per_1000h": 75.02738225629791
+   },
+   {
+    "bin": 7,
+    "risk_hours": 2026,
+    "trips": 156,
+    "hazard_per_1000h": 76.9990128331688
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2738,
+    "trips": 179,
+    "hazard_per_1000h": 65.37618699780862
+   },
+   {
+    "bin": 9,
+    "risk_hours": 3774,
+    "trips": 370,
+    "hazard_per_1000h": 98.03921568627452
+   },
+   {
+    "bin": 10,
+    "risk_hours": 5403,
+    "trips": 570,
+    "hazard_per_1000h": 105.49694614103277
+   },
+   {
+    "bin": 11,
+    "risk_hours": 7379,
+    "trips": 504,
+    "hazard_per_1000h": 68.3019379319691
+   },
+   {
+    "bin": 12,
+    "risk_hours": 4053,
+    "trips": 120,
+    "hazard_per_1000h": 29.607698001480387
+   }
+  ],
+  "stage1|OIL": [
+   {
+    "bin": 0,
+    "risk_hours": 764,
+    "trips": 10,
+    "hazard_per_1000h": 13.089005235602095
+   },
+   {
+    "bin": 1,
+    "risk_hours": 1675,
+    "trips": 54,
+    "hazard_per_1000h": 32.23880597014925
+   },
+   {
+    "bin": 2,
+    "risk_hours": 4026,
+    "trips": 196,
+    "hazard_per_1000h": 48.68355688027819
+   },
+   {
+    "bin": 3,
+    "risk_hours": 5584,
+    "trips": 389,
+    "hazard_per_1000h": 69.66332378223495
+   },
+   {
+    "bin": 4,
+    "risk_hours": 4568,
+    "trips": 654,
+    "hazard_per_1000h": 143.16987740805604
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3719,
+    "trips": 622,
+    "hazard_per_1000h": 167.24926055391234
+   },
+   {
+    "bin": 6,
+    "risk_hours": 2397,
+    "trips": 500,
+    "hazard_per_1000h": 208.59407592824363
+   },
+   {
+    "bin": 7,
+    "risk_hours": 2355,
+    "trips": 408,
+    "hazard_per_1000h": 173.2484076433121
+   },
+   {
+    "bin": 8,
+    "risk_hours": 3039,
+    "trips": 502,
+    "hazard_per_1000h": 165.18591641987496
+   },
+   {
+    "bin": 9,
+    "risk_hours": 8793,
+    "trips": 1671,
+    "hazard_per_1000h": 190.0375298532924
+   },
+   {
+    "bin": 10,
+    "risk_hours": 17978,
+    "trips": 3300,
+    "hazard_per_1000h": 183.5576816108577
+   },
+   {
+    "bin": 11,
+    "risk_hours": 12117,
+    "trips": 1296,
+    "hazard_per_1000h": 106.95716761574647
+   },
+   {
+    "bin": 12,
+    "risk_hours": 2021,
+    "trips": 222,
+    "hazard_per_1000h": 109.84661058881741
+   }
+  ],
+  "stage1|OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 1940,
+    "trips": 1,
+    "hazard_per_1000h": 0.5154639175257731
+   },
+   {
+    "bin": 1,
+    "risk_hours": 4812,
+    "trips": 4,
+    "hazard_per_1000h": 0.8312551953449709
+   },
+   {
+    "bin": 2,
+    "risk_hours": 11479,
+    "trips": 23,
+    "hazard_per_1000h": 2.0036588553009844
+   },
+   {
+    "bin": 3,
+    "risk_hours": 25701,
+    "trips": 74,
+    "hazard_per_1000h": 2.8792653982335317
+   },
+   {
+    "bin": 4,
+    "risk_hours": 59722,
+    "trips": 180,
+    "hazard_per_1000h": 3.013964703124477
+   },
+   {
+    "bin": 5,
+    "risk_hours": 99604,
+    "trips": 456,
+    "hazard_per_1000h": 4.57812939239388
+   },
+   {
+    "bin": 6,
+    "risk_hours": 120430,
+    "trips": 699,
+    "hazard_per_1000h": 5.804201610894295
+   },
+   {
+    "bin": 7,
+    "risk_hours": 159594,
+    "trips": 1210,
+    "hazard_per_1000h": 7.581738661854455
+   },
+   {
+    "bin": 8,
+    "risk_hours": 201942,
+    "trips": 2020,
+    "hazard_per_1000h": 10.002872111794476
+   },
+   {
+    "bin": 9,
+    "risk_hours": 280929,
+    "trips": 1689,
+    "hazard_per_1000h": 6.012195252181156
+   },
+   {
+    "bin": 10,
+    "risk_hours": 255151,
+    "trips": 806,
+    "hazard_per_1000h": 3.1589137412747745
+   },
+   {
+    "bin": 11,
+    "risk_hours": 104116,
+    "trips": 137,
+    "hazard_per_1000h": 1.3158400245879596
+   },
+   {
+    "bin": 12,
+    "risk_hours": 18090,
+    "trips": 7,
+    "hazard_per_1000h": 0.3869541182974019
+   }
+  ],
+  "long|GAS": [
+   {
+    "bin": 0,
+    "risk_hours": 40954,
+    "trips": 304,
+    "hazard_per_1000h": 7.422962348000195
+   },
+   {
+    "bin": 1,
+    "risk_hours": 116151,
+    "trips": 1076,
+    "hazard_per_1000h": 9.263803152792486
+   },
+   {
+    "bin": 2,
+    "risk_hours": 321504,
+    "trips": 2945,
+    "hazard_per_1000h": 9.160072658505026
+   },
+   {
+    "bin": 3,
+    "risk_hours": 907640,
+    "trips": 8238,
+    "hazard_per_1000h": 9.076285752060288
+   },
+   {
+    "bin": 4,
+    "risk_hours": 2442495,
+    "trips": 21801,
+    "hazard_per_1000h": 8.925709162147722
+   },
+   {
+    "bin": 5,
+    "risk_hours": 4494859,
+    "trips": 36258,
+    "hazard_per_1000h": 8.066548917329776
+   },
+   {
+    "bin": 6,
+    "risk_hours": 5327360,
+    "trips": 40685,
+    "hazard_per_1000h": 7.6369909298414225
+   },
+   {
+    "bin": 7,
+    "risk_hours": 6102810,
+    "trips": 50148,
+    "hazard_per_1000h": 8.217198307009394
+   },
+   {
+    "bin": 8,
+    "risk_hours": 7523596,
+    "trips": 70861,
+    "hazard_per_1000h": 9.418501471902532
+   },
+   {
+    "bin": 9,
+    "risk_hours": 11360400,
+    "trips": 139586,
+    "hazard_per_1000h": 12.287067356783211
+   },
+   {
+    "bin": 10,
+    "risk_hours": 11579657,
+    "trips": 170360,
+    "hazard_per_1000h": 14.712007445470967
+   },
+   {
+    "bin": 11,
+    "risk_hours": 6207650,
+    "trips": 82127,
+    "hazard_per_1000h": 13.229966251318936
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1642350,
+    "trips": 18760,
+    "hazard_per_1000h": 11.422656559198709
+   }
+  ],
+  "long|COAL": [
+   {
+    "bin": 0,
+    "risk_hours": 70132,
+    "trips": 39,
+    "hazard_per_1000h": 0.5560942223236183
+   },
+   {
+    "bin": 1,
+    "risk_hours": 128842,
+    "trips": 58,
+    "hazard_per_1000h": 0.4501637664736654
+   },
+   {
+    "bin": 2,
+    "risk_hours": 293920,
+    "trips": 125,
+    "hazard_per_1000h": 0.42528579205225914
+   },
+   {
+    "bin": 3,
+    "risk_hours": 660108,
+    "trips": 271,
+    "hazard_per_1000h": 0.4105388815163579
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1355883,
+    "trips": 657,
+    "hazard_per_1000h": 0.48455508329258495
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1877807,
+    "trips": 924,
+    "hazard_per_1000h": 0.492063348363277
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1665836,
+    "trips": 877,
+    "hazard_per_1000h": 0.5264623888546052
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1654431,
+    "trips": 871,
+    "hazard_per_1000h": 0.5264649900781598
+   },
+   {
+    "bin": 8,
+    "risk_hours": 1962666,
+    "trips": 994,
+    "hazard_per_1000h": 0.50645397637703
+   },
+   {
+    "bin": 9,
+    "risk_hours": 2745667,
+    "trips": 1348,
+    "hazard_per_1000h": 0.4909553853398828
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2280839,
+    "trips": 913,
+    "hazard_per_1000h": 0.4002912963168378
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1083052,
+    "trips": 362,
+    "hazard_per_1000h": 0.3342406458784989
+   },
+   {
+    "bin": 12,
+    "risk_hours": 134652,
+    "trips": 35,
+    "hazard_per_1000h": 0.25992929923060926
+   }
+  ],
+  "long|GAS_CC": [
+   {
+    "bin": 0,
+    "risk_hours": 18692,
+    "trips": 75,
+    "hazard_per_1000h": 4.012411726942007
+   },
+   {
+    "bin": 1,
+    "risk_hours": 67656,
+    "trips": 292,
+    "hazard_per_1000h": 4.315951282960861
+   },
+   {
+    "bin": 2,
+    "risk_hours": 206737,
+    "trips": 782,
+    "hazard_per_1000h": 3.782583669106159
+   },
+   {
+    "bin": 3,
+    "risk_hours": 659817,
+    "trips": 2316,
+    "hazard_per_1000h": 3.510064154151833
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1951225,
+    "trips": 6511,
+    "hazard_per_1000h": 3.3368781150303013
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3750799,
+    "trips": 11805,
+    "hazard_per_1000h": 3.147329409013919
+   },
+   {
+    "bin": 6,
+    "risk_hours": 4509568,
+    "trips": 16016,
+    "hazard_per_1000h": 3.551559705940791
+   },
+   {
+    "bin": 7,
+    "risk_hours": 5180828,
+    "trips": 21104,
+    "hazard_per_1000h": 4.073480146416751
+   },
+   {
+    "bin": 8,
+    "risk_hours": 6335553,
+    "trips": 25915,
+    "hazard_per_1000h": 4.090408524717574
+   },
+   {
+    "bin": 9,
+    "risk_hours": 9338762,
+    "trips": 31437,
+    "hazard_per_1000h": 3.3662920202913407
+   },
+   {
+    "bin": 10,
+    "risk_hours": 8883663,
+    "trips": 24475,
+    "hazard_per_1000h": 2.7550572325852523
+   },
+   {
+    "bin": 11,
+    "risk_hours": 4293525,
+    "trips": 8946,
+    "hazard_per_1000h": 2.083602634199172
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1112848,
+    "trips": 1263,
+    "hazard_per_1000h": 1.1349258838583527
+   }
+  ],
+  "long|GAS_CT": [
+   {
+    "bin": 0,
+    "risk_hours": 20079,
+    "trips": 226,
+    "hazard_per_1000h": 11.255540614572439
+   },
+   {
+    "bin": 1,
+    "risk_hours": 39575,
+    "trips": 772,
+    "hazard_per_1000h": 19.50726468730259
+   },
+   {
+    "bin": 2,
+    "risk_hours": 88608,
+    "trips": 2121,
+    "hazard_per_1000h": 23.93689057421452
+   },
+   {
+    "bin": 3,
+    "risk_hours": 183328,
+    "trips": 5828,
+    "hazard_per_1000h": 31.790015709547916
+   },
+   {
+    "bin": 4,
+    "risk_hours": 354478,
+    "trips": 14979,
+    "hazard_per_1000h": 42.256501108672474
+   },
+   {
+    "bin": 5,
+    "risk_hours": 538736,
+    "trips": 24024,
+    "hazard_per_1000h": 44.59327017314603
+   },
+   {
+    "bin": 6,
+    "risk_hours": 593929,
+    "trips": 24130,
+    "hazard_per_1000h": 40.62775180198307
+   },
+   {
+    "bin": 7,
+    "risk_hours": 680095,
+    "trips": 28493,
+    "hazard_per_1000h": 41.89561752402238
+   },
+   {
+    "bin": 8,
+    "risk_hours": 875049,
+    "trips": 44003,
+    "hazard_per_1000h": 50.28632682284078
+   },
+   {
+    "bin": 9,
+    "risk_hours": 1492042,
+    "trips": 106355,
+    "hazard_per_1000h": 71.28150548040873
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2024045,
+    "trips": 143621,
+    "hazard_per_1000h": 70.95741448436176
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1443249,
+    "trips": 71517,
+    "hazard_per_1000h": 49.5527798737432
+   },
+   {
+    "bin": 12,
+    "risk_hours": 382123,
+    "trips": 16563,
+    "hazard_per_1000h": 43.344682209655005
+   }
+  ],
+  "long|GAS_ST": [
+   {
+    "bin": 0,
+    "risk_hours": 2183,
+    "trips": 3,
+    "hazard_per_1000h": 1.3742556115437472
+   },
+   {
+    "bin": 1,
+    "risk_hours": 8896,
+    "trips": 11,
+    "hazard_per_1000h": 1.2365107913669064
+   },
+   {
+    "bin": 2,
+    "risk_hours": 26018,
+    "trips": 41,
+    "hazard_per_1000h": 1.5758321162272273
+   },
+   {
+    "bin": 3,
+    "risk_hours": 64115,
+    "trips": 84,
+    "hazard_per_1000h": 1.3101458317086485
+   },
+   {
+    "bin": 4,
+    "risk_hours": 136060,
+    "trips": 283,
+    "hazard_per_1000h": 2.0799647214464208
+   },
+   {
+    "bin": 5,
+    "risk_hours": 204235,
+    "trips": 383,
+    "hazard_per_1000h": 1.875290719024653
+   },
+   {
+    "bin": 6,
+    "risk_hours": 222052,
+    "trips": 452,
+    "hazard_per_1000h": 2.0355592383765964
+   },
+   {
+    "bin": 7,
+    "risk_hours": 239891,
+    "trips": 464,
+    "hazard_per_1000h": 1.9342117878536502
+   },
+   {
+    "bin": 8,
+    "risk_hours": 310291,
+    "trips": 850,
+    "hazard_per_1000h": 2.7393640163588375
+   },
+   {
+    "bin": 9,
+    "risk_hours": 525880,
+    "trips": 1640,
+    "hazard_per_1000h": 3.1185821860500496
+   },
+   {
+    "bin": 10,
+    "risk_hours": 666628,
+    "trips": 1978,
+    "hazard_per_1000h": 2.967172095981567
+   },
+   {
+    "bin": 11,
+    "risk_hours": 463563,
+    "trips": 1329,
+    "hazard_per_1000h": 2.8669242368351227
+   },
+   {
+    "bin": 12,
+    "risk_hours": 143341,
+    "trips": 831,
+    "hazard_per_1000h": 5.797364327024368
+   }
+  ],
+  "long|GAS_OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 0,
+    "trips": 0,
+    "hazard_per_1000h": null
+   },
+   {
+    "bin": 1,
+    "risk_hours": 24,
+    "trips": 1,
+    "hazard_per_1000h": 41.666666666666664
+   },
+   {
+    "bin": 2,
+    "risk_hours": 141,
+    "trips": 1,
+    "hazard_per_1000h": 7.092198581560283
+   },
+   {
+    "bin": 3,
+    "risk_hours": 380,
+    "trips": 10,
+    "hazard_per_1000h": 26.31578947368421
+   },
+   {
+    "bin": 4,
+    "risk_hours": 732,
+    "trips": 28,
+    "hazard_per_1000h": 38.25136612021858
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1089,
+    "trips": 46,
+    "hazard_per_1000h": 42.24058769513315
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1811,
+    "trips": 87,
+    "hazard_per_1000h": 48.03975704030922
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1996,
+    "trips": 87,
+    "hazard_per_1000h": 43.587174348697395
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2703,
+    "trips": 93,
+    "hazard_per_1000h": 34.406215316315205
+   },
+   {
+    "bin": 9,
+    "risk_hours": 3716,
+    "trips": 154,
+    "hazard_per_1000h": 41.442411194833156
+   },
+   {
+    "bin": 10,
+    "risk_hours": 5321,
+    "trips": 286,
+    "hazard_per_1000h": 53.74929524525465
+   },
+   {
+    "bin": 11,
+    "risk_hours": 7313,
+    "trips": 335,
+    "hazard_per_1000h": 45.80883358402844
+   },
+   {
+    "bin": 12,
+    "risk_hours": 4038,
+    "trips": 103,
+    "hazard_per_1000h": 25.507677067855376
+   }
+  ],
+  "long|OIL": [
+   {
+    "bin": 0,
+    "risk_hours": 753,
+    "trips": 3,
+    "hazard_per_1000h": 3.9840637450199203
+   },
+   {
+    "bin": 1,
+    "risk_hours": 1634,
+    "trips": 32,
+    "hazard_per_1000h": 19.583843329253366
+   },
+   {
+    "bin": 2,
+    "risk_hours": 3908,
+    "trips": 106,
+    "hazard_per_1000h": 27.123848515864893
+   },
+   {
+    "bin": 3,
+    "risk_hours": 5454,
+    "trips": 250,
+    "hazard_per_1000h": 45.83791712504584
+   },
+   {
+    "bin": 4,
+    "risk_hours": 4414,
+    "trips": 454,
+    "hazard_per_1000h": 102.85455369279565
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3576,
+    "trips": 421,
+    "hazard_per_1000h": 117.72930648769575
+   },
+   {
+    "bin": 6,
+    "risk_hours": 2259,
+    "trips": 322,
+    "hazard_per_1000h": 142.5409473218238
+   },
+   {
+    "bin": 7,
+    "risk_hours": 2249,
+    "trips": 277,
+    "hazard_per_1000h": 123.16585148955092
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2893,
+    "trips": 331,
+    "hazard_per_1000h": 114.4141030072589
+   },
+   {
+    "bin": 9,
+    "risk_hours": 8384,
+    "trips": 1068,
+    "hazard_per_1000h": 127.3854961832061
+   },
+   {
+    "bin": 10,
+    "risk_hours": 17168,
+    "trips": 2415,
+    "hazard_per_1000h": 140.66868592730663
+   },
+   {
+    "bin": 11,
+    "risk_hours": 11769,
+    "trips": 984,
+    "hazard_per_1000h": 83.60948253887331
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1961,
+    "trips": 163,
+    "hazard_per_1000h": 83.12085670576236
+   }
+  ],
+  "long|OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 1931,
+    "trips": 1,
+    "hazard_per_1000h": 0.5178663904712584
+   },
+   {
+    "bin": 1,
+    "risk_hours": 4791,
+    "trips": 2,
+    "hazard_per_1000h": 0.4174493842621582
+   },
+   {
+    "bin": 2,
+    "risk_hours": 11451,
+    "trips": 14,
+    "hazard_per_1000h": 1.2226006462317702
+   },
+   {
+    "bin": 3,
+    "risk_hours": 25658,
+    "trips": 42,
+    "hazard_per_1000h": 1.6369163613687738
+   },
+   {
+    "bin": 4,
+    "risk_hours": 59576,
+    "trips": 102,
+    "hazard_per_1000h": 1.7120988317443266
+   },
+   {
+    "bin": 5,
+    "risk_hours": 99291,
+    "trips": 248,
+    "hazard_per_1000h": 2.497708755073471
+   },
+   {
+    "bin": 6,
+    "risk_hours": 120017,
+    "trips": 270,
+    "hazard_per_1000h": 2.2496812951498537
+   },
+   {
+    "bin": 7,
+    "risk_hours": 158787,
+    "trips": 365,
+    "hazard_per_1000h": 2.298676843822227
+   },
+   {
+    "bin": 8,
+    "risk_hours": 200945,
+    "trips": 630,
+    "hazard_per_1000h": 3.135186244992411
+   },
+   {
+    "bin": 9,
+    "risk_hours": 280284,
+    "trips": 780,
+    "hazard_per_1000h": 2.782891638480969
+   },
+   {
+    "bin": 10,
+    "risk_hours": 254911,
+    "trips": 429,
+    "hazard_per_1000h": 1.6829403203471016
+   },
+   {
+    "bin": 11,
+    "risk_hours": 104082,
+    "trips": 106,
+    "hazard_per_1000h": 1.0184277780980382
+   },
+   {
+    "bin": 12,
+    "risk_hours": 18090,
+    "trips": 4,
+    "hazard_per_1000h": 0.22111663902708678
+   }
+  ],
+  "reported|GAS": [
+   {
+    "bin": 0,
+    "risk_hours": 41046,
+    "trips": 489,
+    "hazard_per_1000h": 11.913462944014032
+   },
+   {
+    "bin": 1,
+    "risk_hours": 116432,
+    "trips": 1646,
+    "hazard_per_1000h": 14.137007008382575
+   },
+   {
+    "bin": 2,
+    "risk_hours": 322252,
+    "trips": 4314,
+    "hazard_per_1000h": 13.387038715042886
+   },
+   {
+    "bin": 3,
+    "risk_hours": 908957,
+    "trips": 12231,
+    "hazard_per_1000h": 13.456082080890516
+   },
+   {
+    "bin": 4,
+    "risk_hours": 2445726,
+    "trips": 31931,
+    "hazard_per_1000h": 13.055836998911571
+   },
+   {
+    "bin": 5,
+    "risk_hours": 4501501,
+    "trips": 54887,
+    "hazard_per_1000h": 12.193044053527924
+   },
+   {
+    "bin": 6,
+    "risk_hours": 5334458,
+    "trips": 63396,
+    "hazard_per_1000h": 11.884243910065464
+   },
+   {
+    "bin": 7,
+    "risk_hours": 6107042,
+    "trips": 78915,
+    "hazard_per_1000h": 12.921967787351061
+   },
+   {
+    "bin": 8,
+    "risk_hours": 7526168,
+    "trips": 116095,
+    "hazard_per_1000h": 15.425512691186272
+   },
+   {
+    "bin": 9,
+    "risk_hours": 11362213,
+    "trips": 225376,
+    "hazard_per_1000h": 19.835572524472127
+   },
+   {
+    "bin": 10,
+    "risk_hours": 11580051,
+    "trips": 241211,
+    "hazard_per_1000h": 20.82987371989985
+   },
+   {
+    "bin": 11,
+    "risk_hours": 6207650,
+    "trips": 94492,
+    "hazard_per_1000h": 15.221863346032718
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1642350,
+    "trips": 20728,
+    "hazard_per_1000h": 12.620939507413159
+   }
+  ],
+  "reported|COAL": [
+   {
+    "bin": 0,
+    "risk_hours": 70429,
+    "trips": 50,
+    "hazard_per_1000h": 0.7099348279827912
+   },
+   {
+    "bin": 1,
+    "risk_hours": 129382,
+    "trips": 70,
+    "hazard_per_1000h": 0.5410335286206737
+   },
+   {
+    "bin": 2,
+    "risk_hours": 295069,
+    "trips": 140,
+    "hazard_per_1000h": 0.47446529455822195
+   },
+   {
+    "bin": 3,
+    "risk_hours": 661069,
+    "trips": 338,
+    "hazard_per_1000h": 0.5112930722814109
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1357379,
+    "trips": 760,
+    "hazard_per_1000h": 0.5599025769516104
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1880230,
+    "trips": 1036,
+    "hazard_per_1000h": 0.5509964206506651
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1667503,
+    "trips": 996,
+    "hazard_per_1000h": 0.5973002747221444
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1655245,
+    "trips": 995,
+    "hazard_per_1000h": 0.601119471739833
+   },
+   {
+    "bin": 8,
+    "risk_hours": 1962889,
+    "trips": 1109,
+    "hazard_per_1000h": 0.5649835523047916
+   },
+   {
+    "bin": 9,
+    "risk_hours": 2745770,
+    "trips": 1578,
+    "hazard_per_1000h": 0.5747021782596503
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2280863,
+    "trips": 1093,
+    "hazard_per_1000h": 0.47920458177453007
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1083052,
+    "trips": 441,
+    "hazard_per_1000h": 0.4071826652829227
+   },
+   {
+    "bin": 12,
+    "risk_hours": 134652,
+    "trips": 51,
+    "hazard_per_1000h": 0.3787541217360307
+   }
+  ],
+  "reported|GAS_CC": [
+   {
+    "bin": 0,
+    "risk_hours": 18745,
+    "trips": 121,
+    "hazard_per_1000h": 6.455054681248333
+   },
+   {
+    "bin": 1,
+    "risk_hours": 67878,
+    "trips": 449,
+    "hazard_per_1000h": 6.614808921889272
+   },
+   {
+    "bin": 2,
+    "risk_hours": 207254,
+    "trips": 1201,
+    "hazard_per_1000h": 5.794821812848003
+   },
+   {
+    "bin": 3,
+    "risk_hours": 660790,
+    "trips": 3574,
+    "hazard_per_1000h": 5.408677492092798
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1953985,
+    "trips": 9972,
+    "hazard_per_1000h": 5.10341686348667
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3756789,
+    "trips": 19146,
+    "hazard_per_1000h": 5.096373525369671
+   },
+   {
+    "bin": 6,
+    "risk_hours": 4515889,
+    "trips": 25990,
+    "hazard_per_1000h": 5.755234462140234
+   },
+   {
+    "bin": 7,
+    "risk_hours": 5184686,
+    "trips": 36028,
+    "hazard_per_1000h": 6.948926125902321
+   },
+   {
+    "bin": 8,
+    "risk_hours": 6337807,
+    "trips": 53451,
+    "hazard_per_1000h": 8.433674297749995
+   },
+   {
+    "bin": 9,
+    "risk_hours": 9340463,
+    "trips": 81828,
+    "hazard_per_1000h": 8.760593559441325
+   },
+   {
+    "bin": 10,
+    "risk_hours": 8884048,
+    "trips": 67233,
+    "hazard_per_1000h": 7.567833942365012
+   },
+   {
+    "bin": 11,
+    "risk_hours": 4293525,
+    "trips": 15943,
+    "hazard_per_1000h": 3.713265906219249
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1112848,
+    "trips": 2173,
+    "hazard_per_1000h": 1.95264762123848
+   }
+  ],
+  "reported|GAS_CT": [
+   {
+    "bin": 0,
+    "risk_hours": 20104,
+    "trips": 364,
+    "hazard_per_1000h": 18.105849582172702
+   },
+   {
+    "bin": 1,
+    "risk_hours": 39606,
+    "trips": 1180,
+    "hazard_per_1000h": 29.79346563651972
+   },
+   {
+    "bin": 2,
+    "risk_hours": 88745,
+    "trips": 3060,
+    "hazard_per_1000h": 34.480815820609614
+   },
+   {
+    "bin": 3,
+    "risk_hours": 183534,
+    "trips": 8529,
+    "hazard_per_1000h": 46.47095361077511
+   },
+   {
+    "bin": 4,
+    "risk_hours": 354802,
+    "trips": 21542,
+    "hazard_per_1000h": 60.71555402731664
+   },
+   {
+    "bin": 5,
+    "risk_hours": 539217,
+    "trips": 35198,
+    "hazard_per_1000h": 65.2761318726969
+   },
+   {
+    "bin": 6,
+    "risk_hours": 594473,
+    "trips": 36716,
+    "hazard_per_1000h": 61.76226674718616
+   },
+   {
+    "bin": 7,
+    "risk_hours": 680363,
+    "trips": 42128,
+    "hazard_per_1000h": 61.91988688391344
+   },
+   {
+    "bin": 8,
+    "risk_hours": 875340,
+    "trips": 61324,
+    "hazard_per_1000h": 70.05734914433249
+   },
+   {
+    "bin": 9,
+    "risk_hours": 1492133,
+    "trips": 141036,
+    "hazard_per_1000h": 94.51972444815576
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2024052,
+    "trips": 171046,
+    "hazard_per_1000h": 84.50672215931212
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1443249,
+    "trips": 76576,
+    "hazard_per_1000h": 53.058065517454025
+   },
+   {
+    "bin": 12,
+    "risk_hours": 382123,
+    "trips": 17502,
+    "hazard_per_1000h": 45.802006160320104
+   }
+  ],
+  "reported|GAS_ST": [
+   {
+    "bin": 0,
+    "risk_hours": 2197,
+    "trips": 4,
+    "hazard_per_1000h": 1.8206645425580337
+   },
+   {
+    "bin": 1,
+    "risk_hours": 8924,
+    "trips": 15,
+    "hazard_per_1000h": 1.6808606006275213
+   },
+   {
+    "bin": 2,
+    "risk_hours": 26112,
+    "trips": 52,
+    "hazard_per_1000h": 1.991421568627451
+   },
+   {
+    "bin": 3,
+    "risk_hours": 64253,
+    "trips": 108,
+    "hazard_per_1000h": 1.6808553686209204
+   },
+   {
+    "bin": 4,
+    "risk_hours": 136207,
+    "trips": 373,
+    "hazard_per_1000h": 2.7384789328008106
+   },
+   {
+    "bin": 5,
+    "risk_hours": 204406,
+    "trips": 475,
+    "hazard_per_1000h": 2.323806541882332
+   },
+   {
+    "bin": 6,
+    "risk_hours": 222283,
+    "trips": 566,
+    "hazard_per_1000h": 2.5463035859692376
+   },
+   {
+    "bin": 7,
+    "risk_hours": 239997,
+    "trips": 630,
+    "hazard_per_1000h": 2.6250328129101614
+   },
+   {
+    "bin": 8,
+    "risk_hours": 310318,
+    "trips": 1175,
+    "hazard_per_1000h": 3.786438427677415
+   },
+   {
+    "bin": 9,
+    "risk_hours": 525901,
+    "trips": 2200,
+    "hazard_per_1000h": 4.183296856252412
+   },
+   {
+    "bin": 10,
+    "risk_hours": 666630,
+    "trips": 2443,
+    "hazard_per_1000h": 3.664701558585722
+   },
+   {
+    "bin": 11,
+    "risk_hours": 463563,
+    "trips": 1533,
+    "hazard_per_1000h": 3.306993871383178
+   },
+   {
+    "bin": 12,
+    "risk_hours": 143341,
+    "trips": 947,
+    "hazard_per_1000h": 6.606623366657132
+   }
+  ],
+  "reported|GAS_OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 0,
+    "trips": 0,
+    "hazard_per_1000h": null
+   },
+   {
+    "bin": 1,
+    "risk_hours": 24,
+    "trips": 2,
+    "hazard_per_1000h": 83.33333333333333
+   },
+   {
+    "bin": 2,
+    "risk_hours": 141,
+    "trips": 1,
+    "hazard_per_1000h": 7.092198581560283
+   },
+   {
+    "bin": 3,
+    "risk_hours": 380,
+    "trips": 20,
+    "hazard_per_1000h": 52.63157894736842
+   },
+   {
+    "bin": 4,
+    "risk_hours": 732,
+    "trips": 44,
+    "hazard_per_1000h": 60.10928961748634
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1089,
+    "trips": 68,
+    "hazard_per_1000h": 62.44260789715335
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1813,
+    "trips": 124,
+    "hazard_per_1000h": 68.39492553778268
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1996,
+    "trips": 129,
+    "hazard_per_1000h": 64.62925851703407
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2703,
+    "trips": 145,
+    "hazard_per_1000h": 53.6440991490936
+   },
+   {
+    "bin": 9,
+    "risk_hours": 3716,
+    "trips": 312,
+    "hazard_per_1000h": 83.96124865446717
+   },
+   {
+    "bin": 10,
+    "risk_hours": 5321,
+    "trips": 489,
+    "hazard_per_1000h": 91.90001879345988
+   },
+   {
+    "bin": 11,
+    "risk_hours": 7313,
+    "trips": 440,
+    "hazard_per_1000h": 60.166826199917956
+   },
+   {
+    "bin": 12,
+    "risk_hours": 4038,
+    "trips": 106,
+    "hazard_per_1000h": 26.250619118375432
+   }
+  ],
+  "reported|OIL": [
+   {
+    "bin": 0,
+    "risk_hours": 753,
+    "trips": 4,
+    "hazard_per_1000h": 5.3120849933598935
+   },
+   {
+    "bin": 1,
+    "risk_hours": 1646,
+    "trips": 39,
+    "hazard_per_1000h": 23.693803159173754
+   },
+   {
+    "bin": 2,
+    "risk_hours": 3926,
+    "trips": 134,
+    "hazard_per_1000h": 34.13143148242486
+   },
+   {
+    "bin": 3,
+    "risk_hours": 5460,
+    "trips": 315,
+    "hazard_per_1000h": 57.69230769230769
+   },
+   {
+    "bin": 4,
+    "risk_hours": 4414,
+    "trips": 535,
+    "hazard_per_1000h": 121.20525600362483
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3576,
+    "trips": 501,
+    "hazard_per_1000h": 140.1006711409396
+   },
+   {
+    "bin": 6,
+    "risk_hours": 2259,
+    "trips": 370,
+    "hazard_per_1000h": 163.7892872952634
+   },
+   {
+    "bin": 7,
+    "risk_hours": 2249,
+    "trips": 311,
+    "hazard_per_1000h": 138.28368163628278
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2893,
+    "trips": 369,
+    "hazard_per_1000h": 127.54925682682337
+   },
+   {
+    "bin": 9,
+    "risk_hours": 8384,
+    "trips": 1287,
+    "hazard_per_1000h": 153.50667938931298
+   },
+   {
+    "bin": 10,
+    "risk_hours": 17168,
+    "trips": 2524,
+    "hazard_per_1000h": 147.01770736253494
+   },
+   {
+    "bin": 11,
+    "risk_hours": 11769,
+    "trips": 997,
+    "hazard_per_1000h": 84.71407936103323
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1961,
+    "trips": 167,
+    "hazard_per_1000h": 85.16063233044365
+   }
+  ],
+  "reported|OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 1940,
+    "trips": 1,
+    "hazard_per_1000h": 0.5154639175257731
+   },
+   {
+    "bin": 1,
+    "risk_hours": 4810,
+    "trips": 4,
+    "hazard_per_1000h": 0.8316008316008316
+   },
+   {
+    "bin": 2,
+    "risk_hours": 11469,
+    "trips": 20,
+    "hazard_per_1000h": 1.7438311971401168
+   },
+   {
+    "bin": 3,
+    "risk_hours": 25664,
+    "trips": 58,
+    "hazard_per_1000h": 2.2599750623441395
+   },
+   {
+    "bin": 4,
+    "risk_hours": 59656,
+    "trips": 148,
+    "hazard_per_1000h": 2.4808904385141477
+   },
+   {
+    "bin": 5,
+    "risk_hours": 99437,
+    "trips": 353,
+    "hazard_per_1000h": 3.549986423564669
+   },
+   {
+    "bin": 6,
+    "risk_hours": 120149,
+    "trips": 489,
+    "hazard_per_1000h": 4.069946483116797
+   },
+   {
+    "bin": 7,
+    "risk_hours": 158947,
+    "trips": 834,
+    "hazard_per_1000h": 5.24703202954444
+   },
+   {
+    "bin": 8,
+    "risk_hours": 201052,
+    "trips": 1351,
+    "hazard_per_1000h": 6.719654616716073
+   },
+   {
+    "bin": 9,
+    "risk_hours": 280350,
+    "trips": 1313,
+    "hazard_per_1000h": 4.683431425004459
+   },
+   {
+    "bin": 10,
+    "risk_hours": 254948,
+    "trips": 681,
+    "hazard_per_1000h": 2.6711329369126253
+   },
+   {
+    "bin": 11,
+    "risk_hours": 104082,
+    "trips": 120,
+    "hazard_per_1000h": 1.152937107280798
+   },
+   {
+    "bin": 12,
+    "risk_hours": 18090,
+    "trips": 7,
+    "hazard_per_1000h": 0.3869541182974019
+   }
+  ],
+  "placebo|GAS": [
+   {
+    "bin": 0,
+    "risk_hours": 32184,
+    "trips": 365,
+    "hazard_per_1000h": 11.341039025602784
+   },
+   {
+    "bin": 1,
+    "risk_hours": 89125,
+    "trips": 1156,
+    "hazard_per_1000h": 12.97054698457223
+   },
+   {
+    "bin": 2,
+    "risk_hours": 258533,
+    "trips": 3404,
+    "hazard_per_1000h": 13.16659768772265
+   },
+   {
+    "bin": 3,
+    "risk_hours": 762356,
+    "trips": 8886,
+    "hazard_per_1000h": 11.65597175073063
+   },
+   {
+    "bin": 4,
+    "risk_hours": 2218953,
+    "trips": 25964,
+    "hazard_per_1000h": 11.70101394666764
+   },
+   {
+    "bin": 5,
+    "risk_hours": 4484715,
+    "trips": 53212,
+    "hazard_per_1000h": 11.865190987610138
+   },
+   {
+    "bin": 6,
+    "risk_hours": 5595205,
+    "trips": 71051,
+    "hazard_per_1000h": 12.698551706327114
+   },
+   {
+    "bin": 7,
+    "risk_hours": 6853940,
+    "trips": 100424,
+    "hazard_per_1000h": 14.652010376513363
+   },
+   {
+    "bin": 8,
+    "risk_hours": 8498977,
+    "trips": 148003,
+    "hazard_per_1000h": 17.41421349887169
+   },
+   {
+    "bin": 9,
+    "risk_hours": 12045581,
+    "trips": 241030,
+    "hazard_per_1000h": 20.00982767041291
+   },
+   {
+    "bin": 10,
+    "risk_hours": 11473531,
+    "trips": 218330,
+    "hazard_per_1000h": 19.02901556635006
+   },
+   {
+    "bin": 11,
+    "risk_hours": 5686425,
+    "trips": 78015,
+    "hazard_per_1000h": 13.719516216251863
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1460075,
+    "trips": 17464,
+    "hazard_per_1000h": 11.9610293991747
+   }
+  ],
+  "placebo|COAL": [
+   {
+    "bin": 0,
+    "risk_hours": 56044,
+    "trips": 22,
+    "hazard_per_1000h": 0.39254871172650063
+   },
+   {
+    "bin": 1,
+    "risk_hours": 106746,
+    "trips": 47,
+    "hazard_per_1000h": 0.4402975287130197
+   },
+   {
+    "bin": 2,
+    "risk_hours": 251647,
+    "trips": 124,
+    "hazard_per_1000h": 0.49275373837160785
+   },
+   {
+    "bin": 3,
+    "risk_hours": 570690,
+    "trips": 297,
+    "hazard_per_1000h": 0.5204226462703043
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1240189,
+    "trips": 688,
+    "hazard_per_1000h": 0.5547541544071105
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1885175,
+    "trips": 1060,
+    "hazard_per_1000h": 0.5622820162584375
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1795036,
+    "trips": 1030,
+    "hazard_per_1000h": 0.5738046479290666
+   },
+   {
+    "bin": 7,
+    "risk_hours": 1910426,
+    "trips": 1141,
+    "hazard_per_1000h": 0.5972489905392828
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2231633,
+    "trips": 1395,
+    "hazard_per_1000h": 0.6251027834773908
+   },
+   {
+    "bin": 9,
+    "risk_hours": 2840024,
+    "trips": 1584,
+    "hazard_per_1000h": 0.5577417655625445
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2235071,
+    "trips": 1031,
+    "hazard_per_1000h": 0.4612828854206421
+   },
+   {
+    "bin": 11,
+    "risk_hours": 995219,
+    "trips": 402,
+    "hazard_per_1000h": 0.403931195043503
+   },
+   {
+    "bin": 12,
+    "risk_hours": 122124,
+    "trips": 40,
+    "hazard_per_1000h": 0.32753594707019096
+   }
+  ],
+  "placebo|GAS_CC": [
+   {
+    "bin": 0,
+    "risk_hours": 19175,
+    "trips": 122,
+    "hazard_per_1000h": 6.36245110821382
+   },
+   {
+    "bin": 1,
+    "risk_hours": 64522,
+    "trips": 450,
+    "hazard_per_1000h": 6.9743653327547195
+   },
+   {
+    "bin": 2,
+    "risk_hours": 196099,
+    "trips": 1380,
+    "hazard_per_1000h": 7.037261791238099
+   },
+   {
+    "bin": 3,
+    "risk_hours": 605146,
+    "trips": 3733,
+    "hazard_per_1000h": 6.168759274621331
+   },
+   {
+    "bin": 4,
+    "risk_hours": 1829153,
+    "trips": 10321,
+    "hazard_per_1000h": 5.642502294777966
+   },
+   {
+    "bin": 5,
+    "risk_hours": 3720389,
+    "trips": 20081,
+    "hazard_per_1000h": 5.3975538579433495
+   },
+   {
+    "bin": 6,
+    "risk_hours": 4656396,
+    "trips": 27536,
+    "hazard_per_1000h": 5.913586387412067
+   },
+   {
+    "bin": 7,
+    "risk_hours": 5673694,
+    "trips": 38234,
+    "hazard_per_1000h": 6.738819541554409
+   },
+   {
+    "bin": 8,
+    "risk_hours": 6967186,
+    "trips": 54460,
+    "hazard_per_1000h": 7.816642185238058
+   },
+   {
+    "bin": 9,
+    "risk_hours": 9690745,
+    "trips": 81933,
+    "hazard_per_1000h": 8.454767925479414
+   },
+   {
+    "bin": 10,
+    "risk_hours": 8802901,
+    "trips": 65242,
+    "hazard_per_1000h": 7.4114203942541215
+   },
+   {
+    "bin": 11,
+    "risk_hours": 4138134,
+    "trips": 15231,
+    "hazard_per_1000h": 3.680644464389022
+   },
+   {
+    "bin": 12,
+    "risk_hours": 1056313,
+    "trips": 2249,
+    "hazard_per_1000h": 2.1291037788988683
+   }
+  ],
+  "placebo|GAS_CT": [
+   {
+    "bin": 0,
+    "risk_hours": 11211,
+    "trips": 240,
+    "hazard_per_1000h": 21.407546160021408
+   },
+   {
+    "bin": 1,
+    "risk_hours": 18746,
+    "trips": 693,
+    "hazard_per_1000h": 36.967886482449586
+   },
+   {
+    "bin": 2,
+    "risk_hours": 45560,
+    "trips": 1987,
+    "hazard_per_1000h": 43.61281826163301
+   },
+   {
+    "bin": 3,
+    "risk_hours": 110610,
+    "trips": 5053,
+    "hazard_per_1000h": 45.68303046740801
+   },
+   {
+    "bin": 4,
+    "risk_hours": 277683,
+    "trips": 15297,
+    "hazard_per_1000h": 55.08799602424347
+   },
+   {
+    "bin": 5,
+    "risk_hours": 556182,
+    "trips": 32524,
+    "hazard_per_1000h": 58.477261040450784
+   },
+   {
+    "bin": 6,
+    "risk_hours": 688068,
+    "trips": 42795,
+    "hazard_per_1000h": 62.195887615758906
+   },
+   {
+    "bin": 7,
+    "risk_hours": 883344,
+    "trips": 61202,
+    "hazard_per_1000h": 69.28444637649659
+   },
+   {
+    "bin": 8,
+    "risk_hours": 1138505,
+    "trips": 91847,
+    "hazard_per_1000h": 80.67333915968749
+   },
+   {
+    "bin": 9,
+    "risk_hours": 1757802,
+    "trips": 156280,
+    "hazard_per_1000h": 88.90648662363566
+   },
+   {
+    "bin": 10,
+    "risk_hours": 2004986,
+    "trips": 150167,
+    "hazard_per_1000h": 74.89678232167208
+   },
+   {
+    "bin": 11,
+    "risk_hours": 1134410,
+    "trips": 61098,
+    "hazard_per_1000h": 53.85883410759778
+   },
+   {
+    "bin": 12,
+    "risk_hours": 282446,
+    "trips": 14355,
+    "hazard_per_1000h": 50.823874298095916
+   }
+  ],
+  "placebo|GAS_ST": [
+   {
+    "bin": 0,
+    "risk_hours": 1798,
+    "trips": 3,
+    "hazard_per_1000h": 1.668520578420467
+   },
+   {
+    "bin": 1,
+    "risk_hours": 5856,
+    "trips": 13,
+    "hazard_per_1000h": 2.219945355191257
+   },
+   {
+    "bin": 2,
+    "risk_hours": 16834,
+    "trips": 35,
+    "hazard_per_1000h": 2.079125579184983
+   },
+   {
+    "bin": 3,
+    "risk_hours": 46486,
+    "trips": 92,
+    "hazard_per_1000h": 1.9790904788538484
+   },
+   {
+    "bin": 4,
+    "risk_hours": 111584,
+    "trips": 321,
+    "hazard_per_1000h": 2.876756524232865
+   },
+   {
+    "bin": 5,
+    "risk_hours": 206960,
+    "trips": 537,
+    "hazard_per_1000h": 2.59470429068419
+   },
+   {
+    "bin": 6,
+    "risk_hours": 248792,
+    "trips": 563,
+    "hazard_per_1000h": 2.2629344995015916
+   },
+   {
+    "bin": 7,
+    "risk_hours": 294508,
+    "trips": 852,
+    "hazard_per_1000h": 2.892960462873674
+   },
+   {
+    "bin": 8,
+    "risk_hours": 390359,
+    "trips": 1495,
+    "hazard_per_1000h": 3.829807946018921
+   },
+   {
+    "bin": 9,
+    "risk_hours": 592882,
+    "trips": 2449,
+    "hazard_per_1000h": 4.130670183948914
+   },
+   {
+    "bin": 10,
+    "risk_hours": 659359,
+    "trips": 2367,
+    "hazard_per_1000h": 3.5898501423352074
+   },
+   {
+    "bin": 11,
+    "risk_hours": 406345,
+    "trips": 1298,
+    "hazard_per_1000h": 3.194329941306033
+   },
+   {
+    "bin": 12,
+    "risk_hours": 117522,
+    "trips": 782,
+    "hazard_per_1000h": 6.65407327989653
+   }
+  ],
+  "placebo|GAS_OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 0,
+    "trips": 0,
+    "hazard_per_1000h": null
+   },
+   {
+    "bin": 1,
+    "risk_hours": 1,
+    "trips": 0,
+    "hazard_per_1000h": 0.0
+   },
+   {
+    "bin": 2,
+    "risk_hours": 40,
+    "trips": 2,
+    "hazard_per_1000h": 50.0
+   },
+   {
+    "bin": 3,
+    "risk_hours": 114,
+    "trips": 8,
+    "hazard_per_1000h": 70.17543859649123
+   },
+   {
+    "bin": 4,
+    "risk_hours": 533,
+    "trips": 25,
+    "hazard_per_1000h": 46.90431519699813
+   },
+   {
+    "bin": 5,
+    "risk_hours": 1184,
+    "trips": 70,
+    "hazard_per_1000h": 59.12162162162162
+   },
+   {
+    "bin": 6,
+    "risk_hours": 1949,
+    "trips": 157,
+    "hazard_per_1000h": 80.55413032324269
+   },
+   {
+    "bin": 7,
+    "risk_hours": 2394,
+    "trips": 136,
+    "hazard_per_1000h": 56.808688387635755
+   },
+   {
+    "bin": 8,
+    "risk_hours": 2927,
+    "trips": 201,
+    "hazard_per_1000h": 68.67099419200547
+   },
+   {
+    "bin": 9,
+    "risk_hours": 4152,
+    "trips": 368,
+    "hazard_per_1000h": 88.6319845857418
+   },
+   {
+    "bin": 10,
+    "risk_hours": 6285,
+    "trips": 554,
+    "hazard_per_1000h": 88.14638027048528
+   },
+   {
+    "bin": 11,
+    "risk_hours": 7536,
+    "trips": 388,
+    "hazard_per_1000h": 51.48619957537155
+   },
+   {
+    "bin": 12,
+    "risk_hours": 3794,
+    "trips": 78,
+    "hazard_per_1000h": 20.55877701634159
+   }
+  ],
+  "placebo|OIL": [
+   {
+    "bin": 0,
+    "risk_hours": 11,
+    "trips": 0,
+    "hazard_per_1000h": 0.0
+   },
+   {
+    "bin": 1,
+    "risk_hours": 127,
+    "trips": 10,
+    "hazard_per_1000h": 78.74015748031496
+   },
+   {
+    "bin": 2,
+    "risk_hours": 479,
+    "trips": 35,
+    "hazard_per_1000h": 73.06889352818372
+   },
+   {
+    "bin": 3,
+    "risk_hours": 2372,
+    "trips": 155,
+    "hazard_per_1000h": 65.34569983136593
+   },
+   {
+    "bin": 4,
+    "risk_hours": 3937,
+    "trips": 260,
+    "hazard_per_1000h": 66.04013208026416
+   },
+   {
+    "bin": 5,
+    "risk_hours": 6451,
+    "trips": 563,
+    "hazard_per_1000h": 87.27329096264145
+   },
+   {
+    "bin": 6,
+    "risk_hours": 5560,
+    "trips": 634,
+    "hazard_per_1000h": 114.02877697841727
+   },
+   {
+    "bin": 7,
+    "risk_hours": 4693,
+    "trips": 581,
+    "hazard_per_1000h": 123.80140634988281
+   },
+   {
+    "bin": 8,
+    "risk_hours": 6032,
+    "trips": 808,
+    "hazard_per_1000h": 133.9522546419098
+   },
+   {
+    "bin": 9,
+    "risk_hours": 14067,
+    "trips": 2064,
+    "hazard_per_1000h": 146.72638089144806
+   },
+   {
+    "bin": 10,
+    "risk_hours": 15633,
+    "trips": 1800,
+    "hazard_per_1000h": 115.14104778353483
+   },
+   {
+    "bin": 11,
+    "risk_hours": 5844,
+    "trips": 613,
+    "hazard_per_1000h": 104.89390828199863
+   },
+   {
+    "bin": 12,
+    "risk_hours": 660,
+    "trips": 60,
+    "hazard_per_1000h": 90.9090909090909
+   }
+  ],
+  "placebo|OTHER": [
+   {
+    "bin": 0,
+    "risk_hours": 2072,
+    "trips": 0,
+    "hazard_per_1000h": 0.0
+   },
+   {
+    "bin": 1,
+    "risk_hours": 4868,
+    "trips": 4,
+    "hazard_per_1000h": 0.8216926869350862
+   },
+   {
+    "bin": 2,
+    "risk_hours": 11370,
+    "trips": 17,
+    "hazard_per_1000h": 1.4951627088830255
+   },
+   {
+    "bin": 3,
+    "risk_hours": 25343,
+    "trips": 75,
+    "hazard_per_1000h": 2.9593970721698297
+   },
+   {
+    "bin": 4,
+    "risk_hours": 60693,
+    "trips": 242,
+    "hazard_per_1000h": 3.9872802464864154
+   },
+   {
+    "bin": 5,
+    "risk_hours": 105715,
+    "trips": 444,
+    "hazard_per_1000h": 4.199971621813366
+   },
+   {
+    "bin": 6,
+    "risk_hours": 127001,
+    "trips": 574,
+    "hazard_per_1000h": 4.519649451579121
+   },
+   {
+    "bin": 7,
+    "risk_hours": 168273,
+    "trips": 993,
+    "hazard_per_1000h": 5.901124957658092
+   },
+   {
+    "bin": 8,
+    "risk_hours": 217229,
+    "trips": 1577,
+    "hazard_per_1000h": 7.2596200323161275
+   },
+   {
+    "bin": 9,
+    "risk_hours": 302849,
+    "trips": 1531,
+    "hazard_per_1000h": 5.055324600708604
+   },
+   {
+    "bin": 10,
+    "risk_hours": 264207,
+    "trips": 680,
+    "hazard_per_1000h": 2.573739529989743
+   },
+   {
+    "bin": 11,
+    "risk_hours": 104009,
+    "trips": 137,
+    "hazard_per_1000h": 1.317193704390966
+   },
+   {
+    "bin": 12,
+    "risk_hours": 17136,
+    "trips": 13,
+    "hazard_per_1000h": 0.7586367880485527
+   }
+  ]
+ },
+ "diagnostics": {
+  "years": {
+   "2016": {
+    "units": 4597,
+    "units_scored": 3605,
+    "plants": 1490,
+    "plants_with_station": 1432,
+    "class_units": {
+     "GAS_ST": 342,
+     "COAL": 590,
+     "GAS_CC": 1016,
+     "GAS_CT": 1448,
+     "OIL": 179,
+     "OTHER": 27,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 8058205,
+    "risk_hours": 8614102,
+    "abrupt_trips_absent_rows": 9,
+    "hours": 8784
+   },
+   "2017": {
+    "units": 4463,
+    "units_scored": 3508,
+    "plants": 1470,
+    "plants_with_station": 1420,
+    "class_units": {
+     "GAS_ST": 320,
+     "COAL": 555,
+     "GAS_CT": 1407,
+     "GAS_CC": 1031,
+     "OIL": 165,
+     "OTHER": 27,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 7446452,
+    "risk_hours": 7971809,
+    "abrupt_trips_absent_rows": 6,
+    "hours": 8760
+   },
+   "2018": {
+    "units": 4414,
+    "units_scored": 3547,
+    "plants": 1468,
+    "plants_with_station": 1418,
+    "class_units": {
+     "GAS_ST": 303,
+     "COAL": 535,
+     "GAS_CT": 1442,
+     "GAS_CC": 1069,
+     "OIL": 168,
+     "OTHER": 27,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 8169714,
+    "risk_hours": 8635414,
+    "abrupt_trips_absent_rows": 4,
+    "hours": 8760
+   },
+   "2019": {
+    "units": 4361,
+    "units_scored": 3479,
+    "plants": 1450,
+    "plants_with_station": 1400,
+    "class_units": {
+     "GAS_ST": 284,
+     "GAS_CC": 1070,
+     "COAL": 485,
+     "GAS_CT": 1442,
+     "OIL": 165,
+     "OTHER": 30,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 7865633,
+    "risk_hours": 8339460,
+    "abrupt_trips_absent_rows": 4,
+    "hours": 8760
+   },
+   "2020": {
+    "units": 4277,
+    "units_scored": 3415,
+    "plants": 1430,
+    "plants_with_station": 1383,
+    "class_units": {
+     "GAS_ST": 268,
+     "COAL": 444,
+     "GAS_CC": 1078,
+     "GAS_CT": 1422,
+     "OIL": 165,
+     "OTHER": 35,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 7560435,
+    "risk_hours": 7975655,
+    "abrupt_trips_absent_rows": 5,
+    "hours": 8784
+   },
+   "2021": {
+    "units": 4203,
+    "units_scored": 3420,
+    "plants": 1402,
+    "plants_with_station": 1355,
+    "class_units": {
+     "COAL": 419,
+     "GAS_ST": 268,
+     "GAS_CC": 1086,
+     "GAS_CT": 1452,
+     "OTHER": 36,
+     "OIL": 156,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 7477852,
+    "risk_hours": 8027801,
+    "abrupt_trips_absent_rows": 5,
+    "hours": 8760
+   },
+   "2022": {
+    "units": 4157,
+    "units_scored": 3439,
+    "plants": 1386,
+    "plants_with_station": 1338,
+    "class_units": {
+     "GAS_ST": 267,
+     "COAL": 401,
+     "GAS_CC": 1089,
+     "GAS_CT": 1476,
+     "OTHER": 39,
+     "OIL": 164,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 7783703,
+    "risk_hours": 8315158,
+    "abrupt_trips_absent_rows": 4,
+    "hours": 8760
+   },
+   "2023": {
+    "units": 4116,
+    "units_scored": 3399,
+    "plants": 1369,
+    "plants_with_station": 1320,
+    "class_units": {
+     "GAS_ST": 255,
+     "COAL": 369,
+     "GAS_CC": 1091,
+     "GAS_CT": 1494,
+     "OTHER": 39,
+     "OIL": 148,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 7864437,
+    "risk_hours": 8395788,
+    "abrupt_trips_absent_rows": 2,
+    "hours": 8760
+   },
+   "2024": {
+    "units": 4060,
+    "units_scored": 3358,
+    "plants": 1346,
+    "plants_with_station": 1298,
+    "class_units": {
+     "GAS_ST": 242,
+     "GAS_CT": 1483,
+     "GAS_CC": 1090,
+     "COAL": 352,
+     "OTHER": 39,
+     "OIL": 149,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 7926686,
+    "risk_hours": 8523020,
+    "abrupt_trips_absent_rows": 2,
+    "hours": 8784
+   },
+   "2025": {
+    "units": 4015,
+    "units_scored": 3370,
+    "plants": 1331,
+    "plants_with_station": 1286,
+    "class_units": {
+     "GAS_ST": 241,
+     "COAL": 340,
+     "GAS_CC": 1088,
+     "GAS_CT": 1481,
+     "OTHER": 66,
+     "OIL": 151,
+     "GAS_OTHER": 3
+    },
+    "risk_hours_with_temp": 5273313,
+    "risk_hours": 8524031,
+    "abrupt_trips_absent_rows": 3,
+    "hours": 8760
+   }
+  }
+ },
+ "isd_files_read": 8748,
+ "stations_considered": 2752
+}

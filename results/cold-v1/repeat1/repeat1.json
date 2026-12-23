@@ -1,0 +1,810 @@
+{
+ "preregistration": "repeat-1",
+ "generated_utc": "2026-12-15T23:57:50.499870+00:00",
+ "outage1_files": {
+  "outage/outage_core.py": {
+   "expected": "7e33ee549355cf284134d362a9dd712bd2a6e28a",
+   "got": "7e33ee549355cf284134d362a9dd712bd2a6e28a",
+   "match": true
+  },
+  "outage/outage_job.py": {
+   "expected": "a69e02aa59031066e88919b72b1abe29554366bf",
+   "got": "a69e02aa59031066e88919b72b1abe29554366bf",
+   "match": true
+  },
+  "outage/test_outage_core.py": {
+   "expected": "7add43045209dd10aaf1c64ca1952d08660f1d5c",
+   "got": "7add43045209dd10aaf1c64ca1952d08660f1d5c",
+   "match": true
+  }
+ },
+ "cems_coverage_end_exclusive": "2026-10-01T09:00:00+00:00",
+ "events_covered": [
+  "E2011",
+  "E2014",
+  "E2018",
+  "E2021",
+  "E2022",
+  "E2025",
+  "E2026"
+ ],
+ "windows": {
+  "E2011": {
+   "kind": "event",
+   "event": "E2011",
+   "start": "2011-02-01T00:00:00+00:00",
+   "end": "2011-02-06T00:00:00+00:00",
+   "eligible_units": 1655,
+   "tripped_units": 535
+  },
+  "E2011~c1": {
+   "kind": "control",
+   "event": "E2011",
+   "start": "2010-02-02T00:00:00+00:00",
+   "end": "2010-02-07T00:00:00+00:00",
+   "eligible_units": 1505,
+   "tripped_units": 525
+  },
+  "E2011~c2": {
+   "kind": "control",
+   "event": "E2011",
+   "start": "2012-01-31T00:00:00+00:00",
+   "end": "2012-02-05T00:00:00+00:00",
+   "eligible_units": 1237,
+   "tripped_units": 382
+  },
+  "E2014": {
+   "kind": "event",
+   "event": "E2014",
+   "start": "2014-01-05T00:00:00+00:00",
+   "end": "2014-01-09T00:00:00+00:00",
+   "eligible_units": 2340,
+   "tripped_units": 1021
+  },
+  "E2014~c1": {
+   "kind": "control",
+   "event": "E2014",
+   "start": "2013-01-06T00:00:00+00:00",
+   "end": "2013-01-10T00:00:00+00:00",
+   "eligible_units": 1303,
+   "tripped_units": 412
+  },
+  "E2014~c2": {
+   "kind": "control",
+   "event": "E2014",
+   "start": "2015-01-04T00:00:00+00:00",
+   "end": "2015-01-08T00:00:00+00:00",
+   "eligible_units": 1628,
+   "tripped_units": 458
+  },
+  "E2018": {
+   "kind": "event",
+   "event": "E2018",
+   "start": "2018-01-15T00:00:00+00:00",
+   "end": "2018-01-18T00:00:00+00:00",
+   "eligible_units": 1884,
+   "tripped_units": 588
+  },
+  "E2018~c1": {
+   "kind": "control",
+   "event": "E2018",
+   "start": "2017-01-16T00:00:00+00:00",
+   "end": "2017-01-19T00:00:00+00:00",
+   "eligible_units": 1113,
+   "tripped_units": 338
+  },
+  "E2018~c2": {
+   "kind": "control",
+   "event": "E2018",
+   "start": "2019-01-14T00:00:00+00:00",
+   "end": "2019-01-17T00:00:00+00:00",
+   "eligible_units": 1349,
+   "tripped_units": 485
+  },
+  "E2021": {
+   "kind": "event",
+   "event": "E2021",
+   "start": "2021-02-08T00:00:00+00:00",
+   "end": "2021-02-21T00:00:00+00:00",
+   "eligible_units": 2166,
+   "tripped_units": 1302
+  },
+  "E2021~c1": {
+   "kind": "control",
+   "event": "E2021",
+   "start": "2020-02-10T00:00:00+00:00",
+   "end": "2020-02-23T00:00:00+00:00",
+   "eligible_units": 1694,
+   "tripped_units": 974
+  },
+  "E2021~c2": {
+   "kind": "control",
+   "event": "E2021",
+   "start": "2022-02-07T00:00:00+00:00",
+   "end": "2022-02-20T00:00:00+00:00",
+   "eligible_units": 1846,
+   "tripped_units": 1180
+  },
+  "E2022": {
+   "kind": "event",
+   "event": "E2022",
+   "start": "2022-12-21T00:00:00+00:00",
+   "end": "2022-12-27T00:00:00+00:00",
+   "eligible_units": 2310,
+   "tripped_units": 1212
+  },
+  "E2022~c1": {
+   "kind": "control",
+   "event": "E2022",
+   "start": "2021-12-22T00:00:00+00:00",
+   "end": "2021-12-28T00:00:00+00:00",
+   "eligible_units": 1304,
+   "tripped_units": 610
+  },
+  "E2022~c2": {
+   "kind": "control",
+   "event": "E2022",
+   "start": "2023-12-20T00:00:00+00:00",
+   "end": "2023-12-26T00:00:00+00:00",
+   "eligible_units": 1419,
+   "tripped_units": 673
+  },
+  "E2025": {
+   "kind": "event",
+   "event": "E2025",
+   "start": "2025-01-03T00:00:00+00:00",
+   "end": "2025-01-25T00:00:00+00:00",
+   "eligible_units": 2421,
+   "tripped_units": 1627
+  },
+  "E2025~c1": {
+   "kind": "control",
+   "event": "E2025",
+   "start": "2024-01-05T00:00:00+00:00",
+   "end": "2024-01-27T00:00:00+00:00",
+   "eligible_units": 2349,
+   "tripped_units": 1591
+  },
+  "E2025~c2": {
+   "kind": "control",
+   "event": "E2025",
+   "start": "2023-01-06T00:00:00+00:00",
+   "end": "2023-01-28T00:00:00+00:00",
+   "eligible_units": 1864,
+   "tripped_units": 1217
+  },
+  "E2026": {
+   "kind": "event",
+   "event": "E2026",
+   "start": "2026-01-22T00:00:00+00:00",
+   "end": "2026-02-03T00:00:00+00:00",
+   "eligible_units": 2463,
+   "tripped_units": 1467
+  },
+  "E2026~c1": {
+   "kind": "control",
+   "event": "E2026",
+   "start": "2024-01-25T00:00:00+00:00",
+   "end": "2024-02-06T00:00:00+00:00",
+   "eligible_units": 1654,
+   "tripped_units": 888
+  },
+  "E2026~c2": {
+   "kind": "control",
+   "event": "E2026",
+   "start": "2023-01-26T00:00:00+00:00",
+   "end": "2023-02-07T00:00:00+00:00",
+   "eligible_units": 1846,
+   "tripped_units": 1053
+  }
+ },
+ "pairs": {
+  "E2014>E2018": {
+   "covered": true,
+   "scorable": true,
+   "mh_rr": 3.527,
+   "crude": {
+    "a": 303,
+    "n1": 571,
+    "c": 138,
+    "n0": 955,
+    "risk_if_tripped_in_A": 0.5306,
+    "risk_if_not": 0.1445,
+    "crude_rr": 3.6722
+   },
+   "units_eligible_both": 1526,
+   "by_fuel": {
+    "GAS": {
+     "mh_rr": 2.3407,
+     "scorable": true,
+     "a": 283,
+     "n1": 518,
+     "c": 127,
+     "n0": 563,
+     "risk_if_tripped_in_A": 0.5463,
+     "risk_if_not": 0.2256,
+     "crude_rr": 2.4219
+    },
+    "COAL": {
+     "mh_rr": 0.0,
+     "scorable": true,
+     "a": 0,
+     "n1": 24,
+     "c": 10,
+     "n0": 373,
+     "risk_if_tripped_in_A": 0.0,
+     "risk_if_not": 0.0268,
+     "crude_rr": 0.0
+    },
+    "OIL": {
+     "mh_rr": null,
+     "scorable": true,
+     "a": 19,
+     "n1": 22,
+     "c": 1,
+     "n0": 9,
+     "risk_if_tripped_in_A": 0.8636,
+     "risk_if_not": 0.1111,
+     "crude_rr": 7.7727
+    },
+    "OTHER": {
+     "mh_rr": null,
+     "scorable": false,
+     "a": 0,
+     "n1": 6,
+     "c": 0,
+     "n0": 8,
+     "risk_if_tripped_in_A": 0.0,
+     "risk_if_not": 0.0,
+     "crude_rr": null
+    },
+    "UNKNOWN": {
+     "mh_rr": null,
+     "scorable": false,
+     "a": 1,
+     "n1": 1,
+     "c": 0,
+     "n0": 2,
+     "risk_if_tripped_in_A": 1.0,
+     "risk_if_not": 0.0,
+     "crude_rr": "inf"
+    }
+   },
+   "no_control_trip_variant": {
+    "mh_rr": 3.6759,
+    "scorable": true,
+    "units": 317
+   },
+   "placebo_windows": [
+    "E2014~c1",
+    "E2018~c1"
+   ],
+   "placebo": {
+    "mh_rr": 2.7205,
+    "a": 92,
+    "n1": 199,
+    "c": 68,
+    "n0": 571,
+    "risk_if_tripped_in_A": 0.4623,
+    "risk_if_not": 0.1191,
+    "crude_rr": 3.8821
+   }
+  },
+  "E2018>E2021": {
+   "covered": true,
+   "scorable": true,
+   "mh_rr": 2.2357,
+   "crude": {
+    "a": 391,
+    "n1": 450,
+    "c": 427,
+    "n0": 1075,
+    "risk_if_tripped_in_A": 0.8689,
+    "risk_if_not": 0.3972,
+    "crude_rr": 2.1875
+   },
+   "units_eligible_both": 1525,
+   "by_fuel": {
+    "GAS": {
+     "mh_rr": 1.7576,
+     "scorable": true,
+     "a": 377,
+     "n1": 431,
+     "c": 371,
+     "n0": 727,
+     "risk_if_tripped_in_A": 0.8747,
+     "risk_if_not": 0.5103,
+     "crude_rr": 1.7141
+    },
+    "COAL": {
+     "mh_rr": 2.1176,
+     "scorable": false,
+     "a": 3,
+     "n1": 8,
+     "c": 47,
+     "n0": 325,
+     "risk_if_tripped_in_A": 0.375,
+     "risk_if_not": 0.1446,
+     "crude_rr": 2.5931
+    },
+    "OIL": {
+     "mh_rr": 2.1667,
+     "scorable": true,
+     "a": 10,
+     "n1": 10,
+     "c": 5,
+     "n0": 8,
+     "risk_if_tripped_in_A": 1.0,
+     "risk_if_not": 0.625,
+     "crude_rr": 1.6
+    },
+    "OTHER": {
+     "mh_rr": null,
+     "scorable": false,
+     "a": 0,
+     "n1": 0,
+     "c": 3,
+     "n0": 13,
+     "risk_if_tripped_in_A": null,
+     "risk_if_not": 0.2308,
+     "crude_rr": null
+    },
+    "UNKNOWN": {
+     "mh_rr": null,
+     "scorable": false,
+     "a": 1,
+     "n1": 1,
+     "c": 1,
+     "n0": 2,
+     "risk_if_tripped_in_A": 1.0,
+     "risk_if_not": 0.5,
+     "crude_rr": 2.0
+    }
+   },
+   "no_control_trip_variant": {
+    "mh_rr": 3.3098,
+    "scorable": true,
+    "units": 255
+   },
+   "placebo_windows": [
+    "E2018~c1",
+    "E2021~c1"
+   ],
+   "placebo": {
+    "mh_rr": 2.309,
+    "a": 201,
+    "n1": 254,
+    "c": 171,
+    "n0": 622,
+    "risk_if_tripped_in_A": 0.7913,
+    "risk_if_not": 0.2749,
+    "crude_rr": 2.8784
+   }
+  },
+  "E2021>E2022": {
+   "covered": true,
+   "scorable": true,
+   "mh_rr": 2.8624,
+   "crude": {
+    "a": 714,
+    "n1": 1090,
+    "c": 168,
+    "n0": 759,
+    "risk_if_tripped_in_A": 0.655,
+    "risk_if_not": 0.2213,
+    "crude_rr": 2.9594
+   },
+   "units_eligible_both": 1849,
+   "by_fuel": {
+    "GAS": {
+     "mh_rr": 2.5065,
+     "scorable": true,
+     "a": 671,
+     "n1": 1001,
+     "c": 128,
+     "n0": 491,
+     "risk_if_tripped_in_A": 0.6703,
+     "risk_if_not": 0.2607,
+     "crude_rr": 2.5713
+    },
+    "COAL": {
+     "mh_rr": 0.4944,
+     "scorable": true,
+     "a": 3,
+     "n1": 37,
+     "c": 33,
+     "n0": 244,
+     "risk_if_tripped_in_A": 0.0811,
+     "risk_if_not": 0.1352,
+     "crude_rr": 0.5995
+    },
+    "OIL": {
+     "mh_rr": 1.2881,
+     "scorable": true,
+     "a": 34,
+     "n1": 43,
+     "c": 5,
+     "n0": 10,
+     "risk_if_tripped_in_A": 0.7907,
+     "risk_if_not": 0.5,
+     "crude_rr": 1.5814
+    },
+    "OTHER": {
+     "mh_rr": "inf",
+     "scorable": false,
+     "a": 1,
+     "n1": 3,
+     "c": 0,
+     "n0": 10,
+     "risk_if_tripped_in_A": 0.3333,
+     "risk_if_not": 0.0,
+     "crude_rr": "inf"
+    },
+    "UNKNOWN": {
+     "mh_rr": "inf",
+     "scorable": false,
+     "a": 5,
+     "n1": 6,
+     "c": 2,
+     "n0": 4,
+     "risk_if_tripped_in_A": 0.8333,
+     "risk_if_not": 0.5,
+     "crude_rr": 1.6667
+    }
+   },
+   "no_control_trip_variant": {
+    "mh_rr": 3.6051,
+    "scorable": true,
+    "units": 274
+   },
+   "placebo_windows": [
+    "E2021~c1",
+    "E2022~c1"
+   ],
+   "placebo": {
+    "mh_rr": 3.0215,
+    "a": 375,
+    "n1": 518,
+    "c": 128,
+    "n0": 572,
+    "risk_if_tripped_in_A": 0.7239,
+    "risk_if_not": 0.2238,
+    "crude_rr": 3.2351
+   }
+  },
+  "E2022>E2025": {
+   "covered": true,
+   "scorable": true,
+   "mh_rr": 2.0061,
+   "crude": {
+    "a": 912,
+    "n1": 1067,
+    "c": 430,
+    "n0": 992,
+    "risk_if_tripped_in_A": 0.8547,
+    "risk_if_not": 0.4335,
+    "crude_rr": 1.9718
+   },
+   "units_eligible_both": 2059,
+   "by_fuel": {
+    "GAS": {
+     "mh_rr": 1.652,
+     "scorable": true,
+     "a": 836,
+     "n1": 961,
+     "c": 379,
+     "n0": 727,
+     "risk_if_tripped_in_A": 0.8699,
+     "risk_if_not": 0.5213,
+     "crude_rr": 1.6687
+    },
+    "COAL": {
+     "mh_rr": 1.6153,
+     "scorable": true,
+     "a": 8,
+     "n1": 31,
+     "c": 39,
+     "n0": 230,
+     "risk_if_tripped_in_A": 0.2581,
+     "risk_if_not": 0.1696,
+     "crude_rr": 1.5219
+    },
+    "OIL": {
+     "mh_rr": 1.6592,
+     "scorable": true,
+     "a": 63,
+     "n1": 65,
+     "c": 8,
+     "n0": 17,
+     "risk_if_tripped_in_A": 0.9692,
+     "risk_if_not": 0.4706,
+     "crude_rr": 2.0596
+    },
+    "OTHER": {
+     "mh_rr": null,
+     "scorable": false,
+     "a": 0,
+     "n1": 1,
+     "c": 3,
+     "n0": 13,
+     "risk_if_tripped_in_A": 0.0,
+     "risk_if_not": 0.2308,
+     "crude_rr": 0.0
+    },
+    "UNKNOWN": {
+     "mh_rr": 0.0,
+     "scorable": false,
+     "a": 5,
+     "n1": 9,
+     "c": 1,
+     "n0": 5,
+     "risk_if_tripped_in_A": 0.5556,
+     "risk_if_not": 0.2,
+     "crude_rr": 2.7778
+    }
+   },
+   "no_control_trip_variant": {
+    "mh_rr": 4.1545,
+    "scorable": true,
+    "units": 280
+   },
+   "placebo_windows": [
+    "E2022~c1",
+    "E2025~c1"
+   ],
+   "placebo": {
+    "mh_rr": 2.1684,
+    "a": 462,
+    "n1": 558,
+    "c": 232,
+    "n0": 638,
+    "risk_if_tripped_in_A": 0.828,
+    "risk_if_not": 0.3636,
+    "crude_rr": 2.2769
+   }
+  },
+  "E2022>E2026": {
+   "covered": true,
+   "scorable": true,
+   "mh_rr": 2.5503,
+   "crude": {
+    "a": 856,
+    "n1": 1063,
+    "c": 321,
+    "n0": 1000,
+    "risk_if_tripped_in_A": 0.8053,
+    "risk_if_not": 0.321,
+    "crude_rr": 2.5086
+   },
+   "units_eligible_both": 2063,
+   "by_fuel": {
+    "GAS": {
+     "mh_rr": 2.1686,
+     "scorable": true,
+     "a": 769,
+     "n1": 945,
+     "c": 277,
+     "n0": 728,
+     "risk_if_tripped_in_A": 0.8138,
+     "risk_if_not": 0.3805,
+     "crude_rr": 2.1387
+    },
+    "COAL": {
+     "mh_rr": 2.4485,
+     "scorable": true,
+     "a": 9,
+     "n1": 31,
+     "c": 27,
+     "n0": 225,
+     "risk_if_tripped_in_A": 0.2903,
+     "risk_if_not": 0.12,
+     "crude_rr": 2.4194
+    },
+    "OIL": {
+     "mh_rr": 1.3548,
+     "scorable": true,
+     "a": 74,
+     "n1": 78,
+     "c": 14,
+     "n0": 28,
+     "risk_if_tripped_in_A": 0.9487,
+     "risk_if_not": 0.5,
+     "crude_rr": 1.8974
+    },
+    "OTHER": {
+     "mh_rr": null,
+     "scorable": false,
+     "a": 0,
+     "n1": 0,
+     "c": 2,
+     "n0": 14,
+     "risk_if_tripped_in_A": null,
+     "risk_if_not": 0.1429,
+     "crude_rr": null
+    },
+    "UNKNOWN": {
+     "mh_rr": 1.0,
+     "scorable": false,
+     "a": 4,
+     "n1": 9,
+     "c": 1,
+     "n0": 5,
+     "risk_if_tripped_in_A": 0.4444,
+     "risk_if_not": 0.2,
+     "crude_rr": 2.2222
+    }
+   },
+   "no_control_trip_variant": {
+    "mh_rr": 5.2549,
+    "scorable": true,
+    "units": 291
+   },
+   "placebo_windows": [
+    "E2022~c1",
+    "E2026~c1"
+   ],
+   "placebo": {
+    "mh_rr": 2.6356,
+    "a": 357,
+    "n1": 481,
+    "c": 159,
+    "n0": 587,
+    "risk_if_tripped_in_A": 0.7422,
+    "risk_if_not": 0.2709,
+    "crude_rr": 2.7401
+   }
+  },
+  "E2025>E2026": {
+   "covered": true,
+   "scorable": true,
+   "mh_rr": 4.1182,
+   "crude": {
+    "a": 1137,
+    "n1": 1452,
+    "c": 141,
+    "n0": 745,
+    "risk_if_tripped_in_A": 0.7831,
+    "risk_if_not": 0.1893,
+    "crude_rr": 4.1374
+   },
+   "units_eligible_both": 2197,
+   "by_fuel": {
+    "GAS": {
+     "mh_rr": 3.5958,
+     "scorable": true,
+     "a": 1034,
+     "n1": 1307,
+     "c": 107,
+     "n0": 491,
+     "risk_if_tripped_in_A": 0.7911,
+     "risk_if_not": 0.2179,
+     "crude_rr": 3.6303
+    },
+    "COAL": {
+     "mh_rr": 2.0677,
+     "scorable": true,
+     "a": 13,
+     "n1": 46,
+     "c": 28,
+     "n0": 224,
+     "risk_if_tripped_in_A": 0.2826,
+     "risk_if_not": 0.125,
+     "crude_rr": 2.2609
+    },
+    "OIL": {
+     "mh_rr": 4.6391,
+     "scorable": true,
+     "a": 83,
+     "n1": 89,
+     "c": 4,
+     "n0": 12,
+     "risk_if_tripped_in_A": 0.9326,
+     "risk_if_not": 0.3333,
+     "crude_rr": 2.7978
+    },
+    "OTHER": {
+     "mh_rr": "inf",
+     "scorable": false,
+     "a": 1,
+     "n1": 3,
+     "c": 1,
+     "n0": 10,
+     "risk_if_tripped_in_A": 0.3333,
+     "risk_if_not": 0.1,
+     "crude_rr": 3.3333
+    },
+    "UNKNOWN": {
+     "mh_rr": 2.6,
+     "scorable": false,
+     "a": 6,
+     "n1": 7,
+     "c": 1,
+     "n0": 8,
+     "risk_if_tripped_in_A": 0.8571,
+     "risk_if_not": 0.125,
+     "crude_rr": 6.8571
+    }
+   },
+   "no_control_trip_variant": {
+    "mh_rr": 5.3235,
+    "scorable": true,
+    "units": 315
+   },
+   "placebo_windows": [
+    "E2025~c1",
+    "E2026~c2"
+   ],
+   "placebo": {
+    "mh_rr": 3.3958,
+    "a": 800,
+    "n1": 1052,
+    "c": 133,
+    "n0": 621,
+    "risk_if_tripped_in_A": 0.7605,
+    "risk_if_not": 0.2142,
+    "crude_rr": 3.5507
+   }
+  }
+ },
+ "pooled_mh_rr": {
+  "PRE": 2.7055,
+  "POST": 2.618,
+  "EVENT": 2.6508,
+  "PLACEBO": 2.6906
+ },
+ "pooled_ci95_plant_bootstrap": {
+  "PRE": [
+   2.3948,
+   2.9823,
+   0
+  ],
+  "POST": [
+   2.3619,
+   2.8791,
+   0
+  ],
+  "EVENT": [
+   2.4212,
+   2.8552,
+   0
+  ],
+  "PLACEBO": [
+   2.3695,
+   3.0496,
+   0
+  ]
+ },
+ "post_over_pre_ci95": [
+  0.8602,
+  1.1184,
+  1000
+ ],
+ "bootstrap_share_post_below_pre": 0.631,
+ "repeaters_observed": 1462,
+ "repeaters_null": {
+  "p95": 1481,
+  "median": 1455,
+  "max": 1500,
+  "p_value": 0.32967032967032966
+ },
+ "predictions": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": false,
+  "R5": false
+ },
+ "no_control_trip_variant": {
+  "units_excluded": 2554,
+  "pooled_mh_rr": {
+   "PRE": 3.5383,
+   "POST": 4.9559,
+   "EVENT": 4.4706
+  },
+  "R1_R3": {
+   "R1": true,
+   "R2": true,
+   "R3": false
+  }
+ }
+}

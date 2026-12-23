@@ -1,0 +1,37 @@
+{
+  "name": "cold-v1",
+  "host": "inspiron",
+  "runtime": "venv",
+  "python": "3.12.16",
+  "commit": "38751aa6a640594f63f5cf508df44f099207cdfa",
+  "started_utc": "2026-12-15T19:59:46Z",
+  "finished_utc": "2026-12-16T03:47:18Z",
+  "exit_codes": {
+    "test_outage_core": 0,
+    "test_truth_core": 0,
+    "test_repeat_core": 0,
+    "test_temp_core": 0,
+    "outage1": {
+      "start_utc": "2026-12-15T19:59:47Z",
+      "end_utc": "2026-12-15T22:06:05Z",
+      "exit_code": 0
+    },
+    "truth1": {
+      "start_utc": "2026-12-15T22:06:21Z",
+      "end_utc": "2026-12-15T22:14:43Z",
+      "exit_code": 0
+    },
+    "repeat1": {
+      "start_utc": "2026-12-15T22:14:59Z",
+      "end_utc": "2026-12-15T23:57:59Z",
+      "exit_code": 0
+    },
+    "temp1": {
+      "start_utc": "2026-12-15T23:58:18Z",
+      "end_utc": "2026-12-16T03:46:57Z",
+      "exit_code": 0
+    }
+  },
+  "tests_passed": true,
+  "source": "inspiron-push"
+}

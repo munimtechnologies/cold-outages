@@ -1,0 +1,190 @@
+{
+ "preregistration": "truth-1",
+ "generated_utc": "2026-12-15T22:14:35.319311+00:00",
+ "outage1_files": {
+  "outage/outage_core.py": {
+   "expected": "7e33ee549355cf284134d362a9dd712bd2a6e28a",
+   "got": "7e33ee549355cf284134d362a9dd712bd2a6e28a",
+   "match": true
+  },
+  "outage/outage_job.py": {
+   "expected": "a69e02aa59031066e88919b72b1abe29554366bf",
+   "got": "a69e02aa59031066e88919b72b1abe29554366bf",
+   "match": true
+  },
+  "outage/test_outage_core.py": {
+   "expected": "7add43045209dd10aaf1c64ca1952d08660f1d5c",
+   "got": "7add43045209dd10aaf1c64ca1952d08660f1d5c",
+   "match": true
+  }
+ },
+ "ercot_file": {
+  "url": "https://www.ercot.com/files/docs/2021/03/12/Unit_Outage_Data_20210312.xlsx",
+  "sha256": "dc6b650b12b0a608d3154308a6f52877ddce9871ec59a1546865bbbabf28308c",
+  "bytes": 197840,
+  "layout": {
+   "sheets": [
+    {
+     "sheet": "Disclaimer",
+     "rows": 0,
+     "mode": null,
+     "header_row": null,
+     "map": {}
+    },
+    {
+     "sheet": "OutageData",
+     "rows": 2600,
+     "mode": "header",
+     "header_row": 0,
+     "map": {
+      "station": 0,
+      "unit": 2,
+      "seasonal_mw": 3,
+      "available_mw": 4,
+      "reduction_mw": 5,
+      "fuel": 6,
+      "start": 7,
+      "end": 8,
+      "entity": 9,
+      "county": 10
+     },
+     "records": 2599
+    }
+   ],
+   "records": 2599
+  }
+ },
+ "cems_coverage_end_exclusive": "2026-10-01T09:00:00+00:00",
+ "ercot_records": 2599,
+ "ercot_redacted": 0,
+ "ercot_fossil_named": 1110,
+ "ercot_fossil_full_outages_primary": 390,
+ "cems_ercot_units": 277,
+ "cems_units_without_county": 0,
+ "cems_trips_feb10_20": 340,
+ "precision": {
+  "confirmed": 105,
+  "trips": 140,
+  "share": 0.75
+ },
+ "placebo": {
+  "confirmed": 94,
+  "trips": 230,
+  "share": 0.4087
+ },
+ "recall": {
+  "found": 152,
+  "eligible": 280,
+  "share": 0.5429
+ },
+ "pearson_hourly": 0.8697783020474624,
+ "peak_mw": {
+  "cems_trips": 14042.0,
+  "ercot_fossil": 23998.0
+ },
+ "confirmed_trip_capacity_mw": 21673.0,
+ "median_abs_minutes_ercot_minus_cems": 30,
+ "variants": {
+  "precision_tol_1h": {
+   "k": 80,
+   "n": 140,
+   "share": 0.5714
+  },
+  "precision_tol_6h": {
+   "k": 110,
+   "n": 140,
+   "share": 0.7857
+  },
+  "precision_no_size_check": {
+   "k": 107,
+   "n": 140,
+   "share": 0.7643
+  },
+  "placebo_minus_24h": {
+   "k": 49,
+   "n": 140,
+   "share": 0.35
+  },
+  "placebo_plus_24h": {
+   "k": 45,
+   "n": 90,
+   "share": 0.5
+  },
+  "recall_tol_1h": {
+   "k": 125,
+   "n": 280,
+   "share": 0.4464
+  },
+  "recall_tol_6h": {
+   "k": 175,
+   "n": 280,
+   "share": 0.625
+  },
+  "recall_no_size_check": {
+   "k": 166,
+   "n": 287,
+   "share": 0.5784
+  },
+  "precision_feb10_to_14": {
+   "k": 65,
+   "n": 200,
+   "share": 0.325
+  }
+ },
+ "by_fuel": {
+  "GAS": {
+   "precision": {
+    "k": 100,
+    "n": 135,
+    "share": 0.7407
+   },
+   "placebo": {
+    "k": 89,
+    "n": 220,
+    "share": 0.4045
+   }
+  },
+  "COAL": {
+   "precision": {
+    "k": 5,
+    "n": 5,
+    "share": 1.0
+   },
+   "placebo": {
+    "k": 5,
+    "n": 10,
+    "share": 0.5
+   }
+  },
+  "OIL": {
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "share": null
+   },
+   "placebo": {
+    "k": 0,
+    "n": 0,
+    "share": null
+   }
+  },
+  "UNKNOWN": {
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "share": null
+   },
+   "placebo": {
+    "k": 0,
+    "n": 0,
+    "share": null
+   }
+  }
+ },
+ "predictions": {
+  "V1": true,
+  "V2": true,
+  "V3": false,
+  "V4": true
+ }
+}

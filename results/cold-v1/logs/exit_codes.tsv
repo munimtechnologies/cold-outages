@@ -1,0 +1,8 @@
+test_outage_core	0
+test_truth_core	0
+test_repeat_core	0
+test_temp_core	0
+outage1	2026-12-15T19:59:47Z	2026-12-15T22:06:05Z	0
+truth1	2026-12-15T22:06:21Z	2026-12-15T22:14:43Z	0
+repeat1	2026-12-15T22:14:59Z	2026-12-15T23:57:59Z	0
+temp1	2026-12-15T23:58:18Z	2026-12-16T03:46:57Z	0

@@ -1,0 +1,1488 @@
+{
+ "preregistration": "outage-1",
+ "generated_utc": "2026-12-15T22:05:36.770211+00:00",
+ "cems_coverage_end_exclusive": "2026-10-01T09:00:00+00:00",
+ "units_seen": 5263,
+ "spearman_main": 0.7857142857142857,
+ "spearman_variants": {
+  "main|EAST_TX": 0.75,
+  "main|main_area": 0.7857142857142857,
+  "off4|EAST_TX": 0.75,
+  "off4|main_area": 0.7857142857142857,
+  "off12|EAST_TX": 0.75,
+  "off12|main_area": 0.7857142857142857
+ },
+ "predictions": {
+  "P1": true,
+  "P2": false,
+  "P3": false,
+  "P4": false,
+  "P5": true
+ },
+ "events": {
+  "E2011": {
+   "name": "2011 Southwest cold weather event",
+   "area": "SW2011",
+   "official_mw": 29700.0,
+   "event": {
+    "start": "2011-02-01T00:00:00+00:00",
+    "end": "2011-02-06T00:00:00+00:00",
+    "units_with_load": 2269,
+    "series": {
+     "main|SW2011": {
+      "peak_mw": 13715.0,
+      "peak_hour_utc": "2011-02-05T21:00:00+00:00"
+     },
+     "main|EAST_TX": {
+      "peak_mw": 58596.0,
+      "peak_hour_utc": "2011-02-05T09:00:00+00:00"
+     },
+     "main|ERCOT": {
+      "peak_mw": 8192.0,
+      "peak_hour_utc": "2011-02-05T21:00:00+00:00"
+     },
+     "off4|SW2011": {
+      "peak_mw": 13715.0,
+      "peak_hour_utc": "2011-02-05T21:00:00+00:00"
+     },
+     "off4|EAST_TX": {
+      "peak_mw": 60448.0,
+      "peak_hour_utc": "2011-02-05T09:00:00+00:00"
+     },
+     "off4|ERCOT": {
+      "peak_mw": 8192.0,
+      "peak_hour_utc": "2011-02-05T21:00:00+00:00"
+     },
+     "off12|SW2011": {
+      "peak_mw": 11268.0,
+      "peak_hour_utc": "2011-02-05T18:00:00+00:00"
+     },
+     "off12|EAST_TX": {
+      "peak_mw": 51913.0,
+      "peak_hour_utc": "2011-02-05T18:00:00+00:00"
+     },
+     "off12|ERCOT": {
+      "peak_mw": 5989.0,
+      "peak_hour_utc": "2011-02-05T18:00:00+00:00"
+     }
+    },
+    "fuel_rate": {
+     "GAS": 0.3851743570187704,
+     "COAL": 0.2700190154236214,
+     "OIL": 0.0,
+     "UNKNOWN": 0.0
+    },
+    "tripped_cap_by_fuel": {
+     "GAS": 18181.0,
+     "COAL": 7668.0
+    },
+    "eligible_cap_by_fuel": {
+     "GAS": 47202.0,
+     "COAL": 28398.0,
+     "OIL": 435.0,
+     "UNKNOWN": 485.0
+    },
+    "n_trips": 179
+   },
+   "controls": [
+    {
+     "start": "2010-02-02T00:00:00+00:00",
+     "end": "2010-02-07T00:00:00+00:00",
+     "units_with_load": 2050,
+     "series": {
+      "main|SW2011": {
+       "peak_mw": 12345.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 60605.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 10029.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "off4|SW2011": {
+       "peak_mw": 14540.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 63662.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 11784.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "off12|SW2011": {
+       "peak_mw": 11418.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 52292.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 9608.0,
+       "peak_hour_utc": "2010-02-06T08:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.4599142197294622,
+      "COAL": 0.03443340629735646,
+      "OIL": 0.2508038585209003,
+      "UNKNOWN": 0.751937984496124
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 15334.0,
+      "OIL": 78.0,
+      "COAL": 818.0,
+      "UNKNOWN": 485.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 33341.0,
+      "COAL": 23756.0,
+      "OIL": 311.0,
+      "UNKNOWN": 645.0
+     },
+     "n_trips": 197
+    },
+    {
+     "start": "2012-01-31T00:00:00+00:00",
+     "end": "2012-02-05T00:00:00+00:00",
+     "units_with_load": 1721,
+     "series": {
+      "main|SW2011": {
+       "peak_mw": 8659.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 44711.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 5683.0,
+       "peak_hour_utc": "2012-02-03T06:00:00+00:00"
+      },
+      "off4|SW2011": {
+       "peak_mw": 10370.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 49840.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 6813.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      },
+      "off12|SW2011": {
+       "peak_mw": 7356.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 37211.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 4468.0,
+       "peak_hour_utc": "2012-02-04T07:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.45476419634263715,
+      "COAL": 0.034161359706465354,
+      "UNKNOWN": 0.5020661157024794
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 13230.0,
+      "COAL": 810.0,
+      "UNKNOWN": 243.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 29092.0,
+      "COAL": 23711.0,
+      "UNKNOWN": 484.0
+     },
+     "n_trips": 136
+    }
+   ]
+  },
+  "E2014": {
+   "name": "2014 Polar Vortex",
+   "area": "EAST_TX",
+   "official_mw": 19500.0,
+   "event": {
+    "start": "2014-01-05T00:00:00+00:00",
+    "end": "2014-01-09T00:00:00+00:00",
+    "units_with_load": 2949,
+    "series": {
+     "main|EAST_TX": {
+      "peak_mw": 79937.0,
+      "peak_hour_utc": "2014-01-08T19:00:00+00:00"
+     },
+     "main|ERCOT": {
+      "peak_mw": 10561.0,
+      "peak_hour_utc": "2014-01-08T09:00:00+00:00"
+     },
+     "off4|EAST_TX": {
+      "peak_mw": 83776.0,
+      "peak_hour_utc": "2014-01-08T19:00:00+00:00"
+     },
+     "off4|ERCOT": {
+      "peak_mw": 11558.0,
+      "peak_hour_utc": "2014-01-08T08:00:00+00:00"
+     },
+     "off12|EAST_TX": {
+      "peak_mw": 74239.0,
+      "peak_hour_utc": "2014-01-08T18:00:00+00:00"
+     },
+     "off12|ERCOT": {
+      "peak_mw": 10234.0,
+      "peak_hour_utc": "2014-01-08T17:00:00+00:00"
+     }
+    },
+    "fuel_rate": {
+     "GAS": 0.3993457330332712,
+     "COAL": 0.07143629239291988,
+     "OIL": 0.48135072908672294,
+     "OTHER": 0.6236203090507726,
+     "UNKNOWN": 0.3373493975903614
+    },
+    "tripped_cap_by_fuel": {
+     "GAS": 105228.0,
+     "COAL": 15861.0,
+     "OIL": 6272.0,
+     "OTHER": 1130.0,
+     "UNKNOWN": 448.0
+    },
+    "eligible_cap_by_fuel": {
+     "GAS": 263501.0,
+     "COAL": 222030.0,
+     "OIL": 13030.0,
+     "OTHER": 1812.0,
+     "UNKNOWN": 1328.0
+    },
+    "n_trips": 1383
+   },
+   "controls": [
+    {
+     "start": "2013-01-06T00:00:00+00:00",
+     "end": "2013-01-10T00:00:00+00:00",
+     "units_with_load": 1837,
+     "series": {
+      "main|EAST_TX": {
+       "peak_mw": 45295.0,
+       "peak_hour_utc": "2013-01-09T07:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 9998.0,
+       "peak_hour_utc": "2013-01-09T07:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 52312.0,
+       "peak_hour_utc": "2013-01-09T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 10461.0,
+       "peak_hour_utc": "2013-01-09T07:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 35844.0,
+       "peak_hour_utc": "2013-01-09T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 7614.0,
+       "peak_hour_utc": "2013-01-09T07:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "COAL": 0.0437443819203051,
+      "GAS": 0.36785265748219736,
+      "OTHER": 0.232527759634226,
+      "UNKNOWN": 0.533106960950764,
+      "OIL": 0.6741573033707865
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 57701.0,
+      "COAL": 8419.0,
+      "UNKNOWN": 628.0,
+      "OIL": 60.0,
+      "OTHER": 356.0
+     },
+     "eligible_cap_by_fuel": {
+      "COAL": 192459.0,
+      "GAS": 156859.0,
+      "OTHER": 1531.0,
+      "UNKNOWN": 1178.0,
+      "OIL": 89.0
+     },
+     "n_trips": 603
+    },
+    {
+     "start": "2015-01-04T00:00:00+00:00",
+     "end": "2015-01-08T00:00:00+00:00",
+     "units_with_load": 2333,
+     "series": {
+      "main|EAST_TX": {
+       "peak_mw": 43881.0,
+       "peak_hour_utc": "2015-01-07T08:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 7091.0,
+       "peak_hour_utc": "2015-01-07T07:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 49106.0,
+       "peak_hour_utc": "2015-01-07T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 7170.0,
+       "peak_hour_utc": "2015-01-07T07:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 32110.0,
+       "peak_hour_utc": "2015-01-07T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 5305.0,
+       "peak_hour_utc": "2015-01-07T07:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.30321836120136303,
+      "COAL": 0.02730446086809986,
+      "OTHER": 0.269209197980931,
+      "UNKNOWN": 0.2077922077922078,
+      "OIL": 0.08583199816891737
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 61221.0,
+      "OTHER": 480.0,
+      "COAL": 5671.0,
+      "OIL": 375.0,
+      "UNKNOWN": 192.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 201904.0,
+      "COAL": 207695.0,
+      "OTHER": 1783.0,
+      "UNKNOWN": 924.0,
+      "OIL": 4369.0
+     },
+     "n_trips": 650
+    }
+   ]
+  },
+  "E2018": {
+   "name": "2018 South Central cold weather event",
+   "area": "SC2018",
+   "official_mw": 15800.0,
+   "event": {
+    "start": "2018-01-15T00:00:00+00:00",
+    "end": "2018-01-18T00:00:00+00:00",
+    "units_with_load": 2362,
+    "series": {
+     "main|SC2018": {
+      "peak_mw": 11252.0,
+      "peak_hour_utc": "2018-01-17T23:00:00+00:00"
+     },
+     "main|EAST_TX": {
+      "peak_mw": 44589.0,
+      "peak_hour_utc": "2018-01-17T06:00:00+00:00"
+     },
+     "main|ERCOT": {
+      "peak_mw": 3927.0,
+      "peak_hour_utc": "2018-01-17T21:00:00+00:00"
+     },
+     "off4|SC2018": {
+      "peak_mw": 11892.0,
+      "peak_hour_utc": "2018-01-17T23:00:00+00:00"
+     },
+     "off4|EAST_TX": {
+      "peak_mw": 48862.0,
+      "peak_hour_utc": "2018-01-17T08:00:00+00:00"
+     },
+     "off4|ERCOT": {
+      "peak_mw": 4067.0,
+      "peak_hour_utc": "2018-01-17T21:00:00+00:00"
+     },
+     "off12|SC2018": {
+      "peak_mw": 9272.0,
+      "peak_hour_utc": "2018-01-17T18:00:00+00:00"
+     },
+     "off12|EAST_TX": {
+      "peak_mw": 36191.0,
+      "peak_hour_utc": "2018-01-17T18:00:00+00:00"
+     },
+     "off12|ERCOT": {
+      "peak_mw": 3306.0,
+      "peak_hour_utc": "2018-01-17T18:00:00+00:00"
+     }
+    },
+    "fuel_rate": {
+     "GAS": 0.18692055252617262,
+     "COAL": 0.029551544073067218,
+     "OIL": 0.7622259696458684,
+     "OTHER": 0.0
+    },
+    "tripped_cap_by_fuel": {
+     "GAS": 14980.0,
+     "COAL": 1511.0,
+     "OIL": 452.0
+    },
+    "eligible_cap_by_fuel": {
+     "GAS": 80141.0,
+     "COAL": 51131.0,
+     "OIL": 593.0,
+     "OTHER": 1083.0
+    },
+    "n_trips": 152
+   },
+   "controls": [
+    {
+     "start": "2017-01-16T00:00:00+00:00",
+     "end": "2017-01-19T00:00:00+00:00",
+     "units_with_load": 1604,
+     "series": {
+      "main|SC2018": {
+       "peak_mw": 7820.0,
+       "peak_hour_utc": "2017-01-18T10:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 38173.0,
+       "peak_hour_utc": "2017-01-18T07:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 4087.0,
+       "peak_hour_utc": "2017-01-18T05:00:00+00:00"
+      },
+      "off4|SC2018": {
+       "peak_mw": 7820.0,
+       "peak_hour_utc": "2017-01-18T10:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 42405.0,
+       "peak_hour_utc": "2017-01-18T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 4717.0,
+       "peak_hour_utc": "2017-01-18T06:00:00+00:00"
+      },
+      "off12|SC2018": {
+       "peak_mw": 6473.0,
+       "peak_hour_utc": "2017-01-18T10:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 27120.0,
+       "peak_hour_utc": "2017-01-18T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 2758.0,
+       "peak_hour_utc": "2017-01-18T18:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.17929965051959174,
+      "COAL": 0.0653212139885996,
+      "OIL": 1.0,
+      "OTHER": 0.0
+     },
+     "tripped_cap_by_fuel": {
+      "COAL": 2544.0,
+      "OIL": 38.0,
+      "GAS": 7747.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 43207.0,
+      "COAL": 38946.0,
+      "OIL": 38.0,
+      "OTHER": 1300.0
+     },
+     "n_trips": 91
+    },
+    {
+     "start": "2019-01-14T00:00:00+00:00",
+     "end": "2019-01-17T00:00:00+00:00",
+     "units_with_load": 1881,
+     "series": {
+      "main|SC2018": {
+       "peak_mw": 10505.0,
+       "peak_hour_utc": "2019-01-16T20:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 51088.0,
+       "peak_hour_utc": "2019-01-16T08:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 12575.0,
+       "peak_hour_utc": "2019-01-16T21:00:00+00:00"
+      },
+      "off4|SC2018": {
+       "peak_mw": 10505.0,
+       "peak_hour_utc": "2019-01-16T20:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 56016.0,
+       "peak_hour_utc": "2019-01-16T08:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 14392.0,
+       "peak_hour_utc": "2019-01-16T07:00:00+00:00"
+      },
+      "off12|SC2018": {
+       "peak_mw": 9570.0,
+       "peak_hour_utc": "2019-01-16T17:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 44414.0,
+       "peak_hour_utc": "2019-01-16T18:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 11187.0,
+       "peak_hour_utc": "2019-01-16T18:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "COAL": 0.022926518985591417,
+      "GAS": 0.2315473209814722,
+      "OTHER": 0.0,
+      "OIL": 1.0,
+      "UNKNOWN": 0.0
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 13872.0,
+      "COAL": 829.0,
+      "OIL": 34.0
+     },
+     "eligible_cap_by_fuel": {
+      "COAL": 36159.0,
+      "GAS": 59910.0,
+      "OTHER": 1212.0,
+      "OIL": 34.0,
+      "UNKNOWN": 102.0
+     },
+     "n_trips": 170
+    }
+   ]
+  },
+  "E2021": {
+   "name": "2021 Winter Storm Uri",
+   "area": "URI",
+   "official_mw": 61300.0,
+   "event": {
+    "start": "2021-02-08T00:00:00+00:00",
+    "end": "2021-02-21T00:00:00+00:00",
+    "units_with_load": 2825,
+    "series": {
+     "main|URI": {
+      "peak_mw": 27272.0,
+      "peak_hour_utc": "2021-02-20T23:00:00+00:00"
+     },
+     "main|EAST_TX": {
+      "peak_mw": 98849.0,
+      "peak_hour_utc": "2021-02-20T23:00:00+00:00"
+     },
+     "main|ERCOT": {
+      "peak_mw": 14048.0,
+      "peak_hour_utc": "2021-02-15T18:00:00+00:00"
+     },
+     "off4|URI": {
+      "peak_mw": 27361.0,
+      "peak_hour_utc": "2021-02-20T23:00:00+00:00"
+     },
+     "off4|EAST_TX": {
+      "peak_mw": 99213.0,
+      "peak_hour_utc": "2021-02-20T23:00:00+00:00"
+     },
+     "off4|ERCOT": {
+      "peak_mw": 14631.0,
+      "peak_hour_utc": "2021-02-15T18:00:00+00:00"
+     },
+     "off12|URI": {
+      "peak_mw": 23023.0,
+      "peak_hour_utc": "2021-02-20T18:00:00+00:00"
+     },
+     "off12|EAST_TX": {
+      "peak_mw": 95395.0,
+      "peak_hour_utc": "2021-02-20T18:00:00+00:00"
+     },
+     "off12|ERCOT": {
+      "peak_mw": 12259.0,
+      "peak_hour_utc": "2021-02-15T19:00:00+00:00"
+     }
+    },
+    "fuel_rate": {
+     "COAL": 0.20478258566813198,
+     "GAS": 0.5339576297206018,
+     "OTHER": 0.7283500455788514,
+     "OIL": 0.6054530874097834,
+     "UNKNOWN": 1.0
+    },
+    "tripped_cap_by_fuel": {
+     "COAL": 7733.0,
+     "GAS": 52173.0,
+     "OTHER": 799.0,
+     "OIL": 755.0,
+     "UNKNOWN": 258.0
+    },
+    "eligible_cap_by_fuel": {
+     "COAL": 37762.0,
+     "GAS": 97710.0,
+     "OTHER": 1097.0,
+     "OIL": 1247.0,
+     "UNKNOWN": 258.0
+    },
+    "n_trips": 831
+   },
+   "controls": [
+    {
+     "start": "2020-02-10T00:00:00+00:00",
+     "end": "2020-02-23T00:00:00+00:00",
+     "units_with_load": 2368,
+     "series": {
+      "main|URI": {
+       "peak_mw": 31923.0,
+       "peak_hour_utc": "2020-02-17T06:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 92503.0,
+       "peak_hour_utc": "2020-02-22T23:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 22200.0,
+       "peak_hour_utc": "2020-02-17T05:00:00+00:00"
+      },
+      "off4|URI": {
+       "peak_mw": 33590.0,
+       "peak_hour_utc": "2020-02-18T09:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 93090.0,
+       "peak_hour_utc": "2020-02-18T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 22852.0,
+       "peak_hour_utc": "2020-02-17T05:00:00+00:00"
+      },
+      "off12|URI": {
+       "peak_mw": 28240.0,
+       "peak_hour_utc": "2020-02-15T08:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 87783.0,
+       "peak_hour_utc": "2020-02-22T18:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 16393.0,
+       "peak_hour_utc": "2020-02-17T05:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "COAL": 0.04421639863631668,
+      "GAS": 0.6257978554660237,
+      "OTHER": 0.0,
+      "OIL": 0.8089171974522293,
+      "UNKNOWN": 0.0
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 49316.0,
+      "COAL": 1284.0,
+      "OIL": 254.0
+     },
+     "eligible_cap_by_fuel": {
+      "COAL": 29039.0,
+      "GAS": 78805.0,
+      "OTHER": 480.0,
+      "OIL": 314.0,
+      "UNKNOWN": 508.0
+     },
+     "n_trips": 856
+    },
+    {
+     "start": "2022-02-07T00:00:00+00:00",
+     "end": "2022-02-20T00:00:00+00:00",
+     "units_with_load": 2508,
+     "series": {
+      "main|URI": {
+       "peak_mw": 42813.0,
+       "peak_hour_utc": "2022-02-17T04:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 131319.0,
+       "peak_hour_utc": "2022-02-17T07:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 22792.0,
+       "peak_hour_utc": "2022-02-17T03:00:00+00:00"
+      },
+      "off4|URI": {
+       "peak_mw": 43029.0,
+       "peak_hour_utc": "2022-02-17T07:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 134051.0,
+       "peak_hour_utc": "2022-02-17T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 22792.0,
+       "peak_hour_utc": "2022-02-17T03:00:00+00:00"
+      },
+      "off12|URI": {
+       "peak_mw": 42742.0,
+       "peak_hour_utc": "2022-02-17T03:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 125296.0,
+       "peak_hour_utc": "2022-02-17T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 22792.0,
+       "peak_hour_utc": "2022-02-17T03:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "COAL": 0.14999093475614494,
+      "GAS": 0.6584230320321618,
+      "OTHER": 0.12996688741721854,
+      "OIL": 1.0,
+      "UNKNOWN": 1.0
+     },
+     "tripped_cap_by_fuel": {
+      "COAL": 5791.0,
+      "GAS": 50771.0,
+      "OTHER": 157.0,
+      "OIL": 96.0,
+      "UNKNOWN": 515.0
+     },
+     "eligible_cap_by_fuel": {
+      "COAL": 38609.0,
+      "GAS": 77110.0,
+      "OTHER": 1208.0,
+      "OIL": 96.0,
+      "UNKNOWN": 515.0
+     },
+     "n_trips": 867
+    }
+   ]
+  },
+  "E2022": {
+   "name": "2022 Winter Storm Elliott",
+   "area": "EAST",
+   "official_mw": 90500.0,
+   "event": {
+    "start": "2022-12-21T00:00:00+00:00",
+    "end": "2022-12-27T00:00:00+00:00",
+    "units_with_load": 2987,
+    "series": {
+     "main|EAST": {
+      "peak_mw": 82621.0,
+      "peak_hour_utc": "2022-12-26T18:00:00+00:00"
+     },
+     "main|EAST_TX": {
+      "peak_mw": 92280.0,
+      "peak_hour_utc": "2022-12-26T07:00:00+00:00"
+     },
+     "main|ERCOT": {
+      "peak_mw": 9788.0,
+      "peak_hour_utc": "2022-12-26T07:00:00+00:00"
+     },
+     "off4|EAST": {
+      "peak_mw": 85729.0,
+      "peak_hour_utc": "2022-12-26T18:00:00+00:00"
+     },
+     "off4|EAST_TX": {
+      "peak_mw": 95191.0,
+      "peak_hour_utc": "2022-12-26T18:00:00+00:00"
+     },
+     "off4|ERCOT": {
+      "peak_mw": 10061.0,
+      "peak_hour_utc": "2022-12-26T07:00:00+00:00"
+     },
+     "off12|EAST": {
+      "peak_mw": 77506.0,
+      "peak_hour_utc": "2022-12-26T07:00:00+00:00"
+     },
+     "off12|EAST_TX": {
+      "peak_mw": 86540.0,
+      "peak_hour_utc": "2022-12-26T07:00:00+00:00"
+     },
+     "off12|ERCOT": {
+      "peak_mw": 9083.0,
+      "peak_hour_utc": "2022-12-26T16:00:00+00:00"
+     }
+    },
+    "fuel_rate": {
+     "GAS": 0.4676836708943899,
+     "COAL": 0.08759075319584873,
+     "OIL": 0.6597222222222222,
+     "OTHER": 0.1448619284744228,
+     "UNKNOWN": 0.5790263778683251
+    },
+    "tripped_cap_by_fuel": {
+     "GAS": 135292.0,
+     "COAL": 11799.0,
+     "OIL": 5700.0,
+     "UNKNOWN": 2700.0,
+     "OTHER": 320.0
+    },
+    "eligible_cap_by_fuel": {
+     "GAS": 289281.0,
+     "COAL": 134706.0,
+     "OIL": 8640.0,
+     "OTHER": 2209.0,
+     "UNKNOWN": 4663.0
+    },
+    "n_trips": 1621
+   },
+   "controls": [
+    {
+     "start": "2021-12-22T00:00:00+00:00",
+     "end": "2021-12-28T00:00:00+00:00",
+     "units_with_load": 1820,
+     "series": {
+      "main|EAST": {
+       "peak_mw": 70246.0,
+       "peak_hour_utc": "2021-12-26T09:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 90606.0,
+       "peak_hour_utc": "2021-12-26T09:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 20360.0,
+       "peak_hour_utc": "2021-12-26T08:00:00+00:00"
+      },
+      "off4|EAST": {
+       "peak_mw": 71920.0,
+       "peak_hour_utc": "2021-12-26T09:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 92280.0,
+       "peak_hour_utc": "2021-12-26T09:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 20360.0,
+       "peak_hour_utc": "2021-12-26T08:00:00+00:00"
+      },
+      "off12|EAST": {
+       "peak_mw": 65433.0,
+       "peak_hour_utc": "2021-12-26T09:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 82449.0,
+       "peak_hour_utc": "2021-12-26T09:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 18088.0,
+       "peak_hour_utc": "2021-12-25T05:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "COAL": 0.07668068301566353,
+      "GAS": 0.41025510980372265,
+      "OTHER": 0.2961832061068702,
+      "UNKNOWN": 0.2663204747774481,
+      "OIL": 0.7777777777777778
+     },
+     "tripped_cap_by_fuel": {
+      "COAL": 7495.0,
+      "GAS": 80890.0,
+      "UNKNOWN": 718.0,
+      "OIL": 273.0,
+      "OTHER": 388.0
+     },
+     "eligible_cap_by_fuel": {
+      "COAL": 97743.0,
+      "GAS": 197170.0,
+      "OTHER": 1310.0,
+      "UNKNOWN": 2696.0,
+      "OIL": 351.0
+     },
+     "n_trips": 941
+    },
+    {
+     "start": "2023-12-20T00:00:00+00:00",
+     "end": "2023-12-26T00:00:00+00:00",
+     "units_with_load": 1967,
+     "series": {
+      "main|EAST": {
+       "peak_mw": 84262.0,
+       "peak_hour_utc": "2023-12-25T09:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 95868.0,
+       "peak_hour_utc": "2023-12-25T09:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 11985.0,
+       "peak_hour_utc": "2023-12-25T05:00:00+00:00"
+      },
+      "off4|EAST": {
+       "peak_mw": 85998.0,
+       "peak_hour_utc": "2023-12-25T09:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 97604.0,
+       "peak_hour_utc": "2023-12-25T09:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 12276.0,
+       "peak_hour_utc": "2023-12-24T17:00:00+00:00"
+      },
+      "off12|EAST": {
+       "peak_mw": 79958.0,
+       "peak_hour_utc": "2023-12-25T07:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 91916.0,
+       "peak_hour_utc": "2023-12-25T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 11985.0,
+       "peak_hour_utc": "2023-12-25T05:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.4060042984396754,
+      "COAL": 0.07693173101508566,
+      "OIL": 0.8898488120950324,
+      "OTHER": 0.7137614678899082,
+      "UNKNOWN": 0.011902439024390244
+     },
+     "tripped_cap_by_fuel": {
+      "COAL": 7522.0,
+      "GAS": 90109.0,
+      "OIL": 412.0,
+      "OTHER": 389.0,
+      "UNKNOWN": 61.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 221941.0,
+      "COAL": 97775.0,
+      "OIL": 463.0,
+      "OTHER": 545.0,
+      "UNKNOWN": 5125.0
+     },
+     "n_trips": 1086
+    }
+   ]
+  },
+  "E2025": {
+   "name": "January 2025 Arctic events",
+   "area": "EAST_TX_NOSE",
+   "official_mw": 71022.0,
+   "event": {
+    "start": "2025-01-03T00:00:00+00:00",
+    "end": "2025-01-25T00:00:00+00:00",
+    "units_with_load": 3113,
+    "series": {
+     "main|EAST_TX_NOSE": {
+      "peak_mw": 126274.0,
+      "peak_hour_utc": "2025-01-18T08:00:00+00:00"
+     },
+     "main|EAST_TX": {
+      "peak_mw": 133404.0,
+      "peak_hour_utc": "2025-01-18T08:00:00+00:00"
+     },
+     "main|ERCOT": {
+      "peak_mw": 25540.0,
+      "peak_hour_utc": "2025-01-24T20:00:00+00:00"
+     },
+     "off4|EAST_TX_NOSE": {
+      "peak_mw": 127316.0,
+      "peak_hour_utc": "2025-01-18T08:00:00+00:00"
+     },
+     "off4|EAST_TX": {
+      "peak_mw": 134446.0,
+      "peak_hour_utc": "2025-01-18T08:00:00+00:00"
+     },
+     "off4|ERCOT": {
+      "peak_mw": 26857.0,
+      "peak_hour_utc": "2025-01-24T20:00:00+00:00"
+     },
+     "off12|EAST_TX_NOSE": {
+      "peak_mw": 121732.0,
+      "peak_hour_utc": "2025-01-18T08:00:00+00:00"
+     },
+     "off12|EAST_TX": {
+      "peak_mw": 128862.0,
+      "peak_hour_utc": "2025-01-18T08:00:00+00:00"
+     },
+     "off12|ERCOT": {
+      "peak_mw": 24373.0,
+      "peak_hour_utc": "2025-01-24T18:00:00+00:00"
+     }
+    },
+    "fuel_rate": {
+     "GAS": 0.5874175199775733,
+     "COAL": 0.1603599326424486,
+     "OIL": 0.5516546762589928,
+     "OTHER": 0.17814998096688237,
+     "UNKNOWN": 0.3755311614730878
+    },
+    "tripped_cap_by_fuel": {
+     "GAS": 194874.0,
+     "COAL": 21617.0,
+     "OIL": 3834.0,
+     "OTHER": 468.0,
+     "UNKNOWN": 2121.0
+    },
+    "eligible_cap_by_fuel": {
+     "GAS": 331747.0,
+     "COAL": 134803.0,
+     "OIL": 6950.0,
+     "OTHER": 2627.0,
+     "UNKNOWN": 5648.0
+    },
+    "n_trips": 5874
+   },
+   "controls": [
+    {
+     "start": "2024-01-05T00:00:00+00:00",
+     "end": "2024-01-27T00:00:00+00:00",
+     "units_with_load": 3065,
+     "series": {
+      "main|EAST_TX_NOSE": {
+       "peak_mw": 121711.0,
+       "peak_hour_utc": "2024-01-26T08:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 136626.0,
+       "peak_hour_utc": "2024-01-26T08:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 21850.0,
+       "peak_hour_utc": "2024-01-07T18:00:00+00:00"
+      },
+      "off4|EAST_TX_NOSE": {
+       "peak_mw": 125907.0,
+       "peak_hour_utc": "2024-01-26T08:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 140822.0,
+       "peak_hour_utc": "2024-01-26T08:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 21850.0,
+       "peak_hour_utc": "2024-01-07T18:00:00+00:00"
+      },
+      "off12|EAST_TX_NOSE": {
+       "peak_mw": 113169.0,
+       "peak_hour_utc": "2024-01-26T07:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 126535.0,
+       "peak_hour_utc": "2024-01-26T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 21801.0,
+       "peak_hour_utc": "2024-01-07T18:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.6236473711114806,
+      "COAL": 0.1702929512040141,
+      "OIL": 0.48492638466931526,
+      "OTHER": 0.3017013232514178,
+      "UNKNOWN": 0.216775181922635
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 202522.0,
+      "COAL": 23316.0,
+      "OIL": 2075.0,
+      "OTHER": 798.0,
+      "UNKNOWN": 1132.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 324738.0,
+      "COAL": 136917.0,
+      "OIL": 4279.0,
+      "OTHER": 2645.0,
+      "UNKNOWN": 5222.0
+     },
+     "n_trips": 5232
+    },
+    {
+     "start": "2023-01-06T00:00:00+00:00",
+     "end": "2023-01-28T00:00:00+00:00",
+     "units_with_load": 2622,
+     "series": {
+      "main|EAST_TX_NOSE": {
+       "peak_mw": 106414.0,
+       "peak_hour_utc": "2023-01-19T06:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 114220.0,
+       "peak_hour_utc": "2023-01-19T06:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 21596.0,
+       "peak_hour_utc": "2023-01-18T16:00:00+00:00"
+      },
+      "off4|EAST_TX_NOSE": {
+       "peak_mw": 110099.0,
+       "peak_hour_utc": "2023-01-19T07:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 117894.0,
+       "peak_hour_utc": "2023-01-19T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 22184.0,
+       "peak_hour_utc": "2023-01-23T20:00:00+00:00"
+      },
+      "off12|EAST_TX_NOSE": {
+       "peak_mw": 99947.0,
+       "peak_hour_utc": "2023-01-19T06:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 107033.0,
+       "peak_hour_utc": "2023-01-19T06:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 21546.0,
+       "peak_hour_utc": "2023-01-18T16:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.6272235514407573,
+      "COAL": 0.11897380493838759,
+      "OTHER": 0.14285714285714285,
+      "OIL": 1.0,
+      "UNKNOWN": 0.621267046435353
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 168826.0,
+      "COAL": 15197.0,
+      "OIL": 753.0,
+      "OTHER": 196.0,
+      "UNKNOWN": 3599.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 269164.0,
+      "COAL": 127734.0,
+      "OTHER": 1372.0,
+      "OIL": 753.0,
+      "UNKNOWN": 5793.0
+     },
+     "n_trips": 4404
+    }
+   ]
+  },
+  "E2026": {
+   "name": "Winter 2026 (Fern and Gianna)",
+   "area": "EAST_TX_NOSE",
+   "official_mw": 68169.0,
+   "event": {
+    "start": "2026-01-22T00:00:00+00:00",
+    "end": "2026-02-03T00:00:00+00:00",
+    "units_with_load": 3029,
+    "series": {
+     "main|EAST_TX_NOSE": {
+      "peak_mw": 98688.0,
+      "peak_hour_utc": "2026-02-02T19:00:00+00:00"
+     },
+     "main|EAST_TX": {
+      "peak_mw": 108051.0,
+      "peak_hour_utc": "2026-02-02T19:00:00+00:00"
+     },
+     "main|ERCOT": {
+      "peak_mw": 25183.0,
+      "peak_hour_utc": "2026-02-02T18:00:00+00:00"
+     },
+     "off4|EAST_TX_NOSE": {
+      "peak_mw": 105760.0,
+      "peak_hour_utc": "2026-02-02T19:00:00+00:00"
+     },
+     "off4|EAST_TX": {
+      "peak_mw": 115123.0,
+      "peak_hour_utc": "2026-02-02T19:00:00+00:00"
+     },
+     "off4|ERCOT": {
+      "peak_mw": 25507.0,
+      "peak_hour_utc": "2026-02-02T18:00:00+00:00"
+     },
+     "off12|EAST_TX_NOSE": {
+      "peak_mw": 89443.0,
+      "peak_hour_utc": "2026-02-02T18:00:00+00:00"
+     },
+     "off12|EAST_TX": {
+      "peak_mw": 98806.0,
+      "peak_hour_utc": "2026-02-02T18:00:00+00:00"
+     },
+     "off12|ERCOT": {
+      "peak_mw": 24719.0,
+      "peak_hour_utc": "2026-02-02T18:00:00+00:00"
+     }
+    },
+    "fuel_rate": {
+     "GAS": 0.4734120302421836,
+     "COAL": 0.1537481402357609,
+     "OIL": 0.5159966421042813,
+     "OTHER": 0.18801353310778154,
+     "UNKNOWN": 0.326625581687838
+    },
+    "tripped_cap_by_fuel": {
+     "COAL": 20151.0,
+     "GAS": 157730.0,
+     "OIL": 5532.0,
+     "OTHER": 389.0,
+     "UNKNOWN": 2597.0
+    },
+    "eligible_cap_by_fuel": {
+     "GAS": 333177.0,
+     "COAL": 131065.0,
+     "OIL": 10721.0,
+     "OTHER": 2069.0,
+     "UNKNOWN": 7951.0
+    },
+    "n_trips": 3777
+   },
+   "controls": [
+    {
+     "start": "2024-01-25T00:00:00+00:00",
+     "end": "2024-02-06T00:00:00+00:00",
+     "units_with_load": 2273,
+     "series": {
+      "main|EAST_TX_NOSE": {
+       "peak_mw": 93920.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 99452.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 26319.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "off4|EAST_TX_NOSE": {
+       "peak_mw": 94981.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 100513.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 26923.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "off12|EAST_TX_NOSE": {
+       "peak_mw": 91370.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 96253.0,
+       "peak_hour_utc": "2024-02-03T17:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 25975.0,
+       "peak_hour_utc": "2024-02-03T16:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.484976156828367,
+      "COAL": 0.06614148205758633,
+      "OTHER": 0.31131296449215523,
+      "OIL": 0.3119834710743802,
+      "UNKNOWN": 0.14367706141189976
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 128347.0,
+      "COAL": 7909.0,
+      "OTHER": 377.0,
+      "OIL": 604.0,
+      "UNKNOWN": 751.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 264646.0,
+      "COAL": 119577.0,
+      "OTHER": 1211.0,
+      "OIL": 1936.0,
+      "UNKNOWN": 5227.0
+     },
+     "n_trips": 2218
+    },
+    {
+     "start": "2023-01-26T00:00:00+00:00",
+     "end": "2023-02-07T00:00:00+00:00",
+     "units_with_load": 2498,
+     "series": {
+      "main|EAST_TX_NOSE": {
+       "peak_mw": 108304.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "main|EAST_TX": {
+       "peak_mw": 111580.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "main|ERCOT": {
+       "peak_mw": 24330.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "off4|EAST_TX_NOSE": {
+       "peak_mw": 112170.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "off4|EAST_TX": {
+       "peak_mw": 115446.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "off4|ERCOT": {
+       "peak_mw": 24330.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "off12|EAST_TX_NOSE": {
+       "peak_mw": 103863.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "off12|EAST_TX": {
+       "peak_mw": 107139.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      },
+      "off12|ERCOT": {
+       "peak_mw": 23444.0,
+       "peak_hour_utc": "2023-02-06T07:00:00+00:00"
+      }
+     },
+     "fuel_rate": {
+      "GAS": 0.5412318986139771,
+      "COAL": 0.07546339202965709,
+      "OIL": 0.32234513274336285,
+      "OTHER": 0.3257328990228013,
+      "UNKNOWN": 0.30388753904894134
+     },
+     "tripped_cap_by_fuel": {
+      "GAS": 148192.0,
+      "COAL": 9771.0,
+      "OIL": 1457.0,
+      "OTHER": 400.0,
+      "UNKNOWN": 1751.0
+     },
+     "eligible_cap_by_fuel": {
+      "GAS": 273805.0,
+      "COAL": 129480.0,
+      "OIL": 4520.0,
+      "OTHER": 1228.0,
+      "UNKNOWN": 5762.0
+     },
+     "n_trips": 2435
+    }
+   ]
+  }
+ },
+ "score_inputs": {
+  "E2011": {
+   "T": 13715.0,
+   "controls": [
+    12345.0,
+    8659.0
+   ],
+   "official": 29700.0,
+   "ercot_T": 8192.0,
+   "rate": {
+    "GAS": 0.3851743570187704,
+    "COAL": 0.2700190154236214,
+    "OIL": 0.0,
+    "UNKNOWN": 0.0
+   }
+  },
+  "E2014": {
+   "T": 79937.0,
+   "controls": [
+    45295.0,
+    43881.0
+   ],
+   "official": 19500.0,
+   "ercot_T": 10561.0,
+   "rate": {
+    "GAS": 0.3993457330332712,
+    "COAL": 0.07143629239291988,
+    "OIL": 0.48135072908672294,
+    "OTHER": 0.6236203090507726,
+    "UNKNOWN": 0.3373493975903614
+   }
+  },
+  "E2018": {
+   "T": 11252.0,
+   "controls": [
+    7820.0,
+    10505.0
+   ],
+   "official": 15800.0,
+   "ercot_T": 3927.0,
+   "rate": {
+    "GAS": 0.18692055252617262,
+    "COAL": 0.029551544073067218,
+    "OIL": 0.7622259696458684,
+    "OTHER": 0.0
+   }
+  },
+  "E2021": {
+   "T": 27272.0,
+   "controls": [
+    31923.0,
+    42813.0
+   ],
+   "official": 61300.0,
+   "ercot_T": 14048.0,
+   "rate": {
+    "COAL": 0.20478258566813198,
+    "GAS": 0.5339576297206018,
+    "OTHER": 0.7283500455788514,
+    "OIL": 0.6054530874097834,
+    "UNKNOWN": 1.0
+   }
+  },
+  "E2022": {
+   "T": 82621.0,
+   "controls": [
+    70246.0,
+    84262.0
+   ],
+   "official": 90500.0,
+   "ercot_T": 9788.0,
+   "rate": {
+    "GAS": 0.4676836708943899,
+    "COAL": 0.08759075319584873,
+    "OIL": 0.6597222222222222,
+    "OTHER": 0.1448619284744228,
+    "UNKNOWN": 0.5790263778683251
+   }
+  },
+  "E2025": {
+   "T": 126274.0,
+   "controls": [
+    121711.0,
+    106414.0
+   ],
+   "official": 71022.0,
+   "ercot_T": 25540.0,
+   "rate": {
+    "GAS": 0.5874175199775733,
+    "COAL": 0.1603599326424486,
+    "OIL": 0.5516546762589928,
+    "OTHER": 0.17814998096688237,
+    "UNKNOWN": 0.3755311614730878
+   }
+  },
+  "E2026": {
+   "T": 98688.0,
+   "controls": [
+    93920.0,
+    108304.0
+   ],
+   "official": 68169.0,
+   "ercot_T": 25183.0,
+   "rate": {
+    "GAS": 0.4734120302421836,
+    "COAL": 0.1537481402357609,
+    "OIL": 0.5159966421042813,
+    "OTHER": 0.18801353310778154,
+    "UNKNOWN": 0.326625581687838
+   }
+  }
+ }
+}
