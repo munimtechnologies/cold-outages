@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Three in four EPA-flagged Uri plant trips match Texas's outage list"
+abstract: "In a pre-registered test, a simple rule applied to EPA's public hourly power plant data found 140 trips in Texas during the core of Winter Storm Uri, and 105 of them matched ERCOT's official unit outage list. A placebo check failed, and outside the crisis the rule mostly flags ordinary shutdowns. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/cold-outages"
+url: "https://www.munimtech.com/research/epa-hourly-data-vs-ercot-uri-outage-list"
+keywords:
+  - "Energy"
+  - "Pre-registered"
+references:
+  - type: article
+    title: "Three in four EPA-flagged Uri plant trips match Texas's outage list"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/epa-hourly-data-vs-ercot-uri-outage-list"
