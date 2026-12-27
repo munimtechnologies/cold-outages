@@ -1,0 +1,8 @@
+plant_id_eia,unit,plant_name,crosswalk_resource,reason
+3631,CT8,Sam Rayburn,FRNYPP_CC2_5,FRNYPP is Forney Energy Center (plant 55480); the plant's own prefix RAYBURN is its second-best resource
+3631,CT9,Sam Rayburn,FRNYPP_CC2_5,FRNYPP is Forney Energy Center (plant 55480); the plant's own prefix RAYBURN is its second-best resource
+10298,CG801,Bayou Cogen Plant,THW_CC2_3,THW is T H Wharton (plant 3469); BYU appears as another Bayou Cogen unit's second-best resource
+55123,CTG-1,Magic Valley Generating Station,WHCCS2_CC2_2,WHCCS2 is Wolf Hollow II (plant 59812); the plant's other unit matched NEDIN
+56350,CT2A,Colorado Bend Energy Center,WHCCS2_CC2_2,WHCCS2 is Wolf Hollow II (plant 59812); the plant's other units matched CBEC
+55299,CTG2,Channel Energy Center LLC,KMCHI_CC2_2,KMCHI is the Kiamichi Energy Facility in Oklahoma (switchable ERCOT/SPP; not a Texas CEMS plant); the plant's other unit matched CHE
+55470,EPN802,Green Power 2,KMCHI_CC2_2,KMCHI is the Kiamichi Energy Facility in Oklahoma (switchable ERCOT/SPP; not a Texas CEMS plant)
