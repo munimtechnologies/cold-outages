@@ -1,0 +1,296 @@
+{
+ "preregistration": "truth-3",
+ "plan": "docs/truth3-plan.md",
+ "started_utc": "2026-12-27T14:49:40.097593+00:00",
+ "finished_utc": "2026-12-27T15:24:13.487876+00:00",
+ "outage_source_commit": "38751aa6a640594f63f5cf508df44f099207cdfa",
+ "outage_source_sha256": {
+  "outage_core.py": "3c0730c76d80ae29ab8098f6b54a35baa2d72e7c3ad0fdd02db6ac64ddcb2a4d",
+  "outage_job.py": "121ca90f265480e758be12edbd47e3f2229a5b0d10269a2e00e51a6df634c68a"
+ },
+ "execution_choices": [
+  "SCED files hold every SCED run (about every 5 minutes), not one run per 15 minutes as the plan says; all runs are used. A label looks for any status in its window, so more runs can only add statuses.",
+  "Hourly SCED values are means over the SCED runs whose UTC timestamp falls in the hour (floor).",
+  "Crosswalk r uses hours where a CEMS row exists and the resource has SCED rows, and needs at least 24 such hours.",
+  "X1 denominator: ERCOT-area CEMS units with any CEMS row in K and a K capability >= 25 MW (outage-1's 95th-percentile rule applied to K hours).",
+  "ERCOT membership: outage-1's 'ERCOT' area with the EIA balancing authority of the window's start year; only CEMS rows with state TX are read.",
+  "Trip detection: outage_core.detect with outage-1 defaults; 30-day look-back and 6-hour tail per window; CEMS hours without a row count as 0 MW, exactly as outage-1.",
+  "Trips at units not in the crosswalk, or not matched, are labelled UNMATCHED and left out of F.",
+  "Peak days and X6 use hours with at least one SCED run; X6 is Pearson r over the window's hours.",
+  "SCED postings are picked by publish date minus 60 days; a missing day is retried with the postings of the neighbouring guessed days; the operating day used is the one written in the file."
+ ],
+ "sced_coverage": {
+  "errors": [
+   {
+    "stage": "events_controls",
+    "posting": "ext.00013052.0000000000000000.20260223.164233901.60d_Load_Resource_Data_in_SCED_02032026_thru_02182026_SUPPLEMENTAL.zip",
+    "error": "no generation-resource CSV in ext.00013052.0000000000000000.20260223.164233901.60d_Load_Resource_Data_in_SCED_02032026_thru_02182026_SUPPLEMENTAL.zip"
+   },
+   {
+    "stage": "events_controls",
+    "posting": "ext.00013052.0000000000000000.20260223.164050121.60d_ESR_Data_in_SCED_02032026_thru_02182026_SUPPLEMENTAL.zip",
+    "error": "no generation-resource CSV in ext.00013052.0000000000000000.20260223.164050121.60d_ESR_Data_in_SCED_02032026_thru_02182026_SUPPLEMENTAL.zip"
+   }
+  ],
+  "postings_listed": 1016,
+  "K": {
+   "wanted": 63,
+   "fed": 63,
+   "fed_out_of_order": [],
+   "missing": []
+  },
+  "events_controls": {
+   "wanted": 76,
+   "fed": 76,
+   "fed_out_of_order": [],
+   "missing": []
+  }
+ },
+ "crosswalk": {
+  "units": 334,
+  "matched": 196,
+  "x1_share": 0.7225625319040326
+ },
+ "peak_days": {
+  "E2025": [
+   "2025-01-24",
+   "2025-01-13",
+   "2025-01-15"
+  ],
+  "E2026": [
+   "2026-01-29",
+   "2026-01-28",
+   "2026-01-30"
+  ]
+ },
+ "x6_r": {
+  "E2025": 0.24906638379770255,
+  "E2026": 0.6106881133927565
+ },
+ "predictions": {
+  "X1": {
+   "value": 0.7225625319040326,
+   "held": true,
+   "p_stated": 0.55
+  },
+  "X2": {
+   "value": 0.0449438202247191,
+   "n": 979,
+   "held": false,
+   "p_stated": 0.3
+  },
+  "X3": {
+   "value": [
+    0.0449438202247191,
+    0.029455081001472753
+   ],
+   "n": [
+    979,
+    679
+   ],
+   "held": true,
+   "p_stated": 0.45
+  },
+  "X4": {
+   "value": 0.029455081001472753,
+   "n": 679,
+   "held": true,
+   "p_stated": 0.6
+  },
+  "X5": {
+   "value": 0.042801556420233464,
+   "n": 257,
+   "held": false,
+   "p_stated": 0.4
+  },
+  "X6": {
+   "value": {
+    "E2025": 0.24906638379770255,
+    "E2026": 0.6106881133927565
+   },
+   "held": false,
+   "p_stated": 0.4
+  }
+ },
+ "brier": 0.1791666666666667,
+ "brier_n": 6,
+ "coin_brier": 0.25,
+ "windows": {
+  "E2025": {
+   "labels": {
+    "UNMATCHED": 424,
+    "OTHER": 152,
+    "SHUT": 567,
+    "FAIL": 20
+   },
+   "cap_mw_by_label": {
+    "UNMATCHED": 38584.0,
+    "OTHER": 35743.0,
+    "SHUT": 51328.0,
+    "FAIL": 3636.0
+   },
+   "F": 0.034071550255536626,
+   "fail": 20,
+   "shut": 567,
+   "F_1h": 0.03236797274275979,
+   "F_6h": 0.04251700680272109,
+   "F_by_fuel": {
+    "COAL": [
+     1.0,
+     1,
+     0
+    ],
+    "GAS": [
+     0.03247863247863248,
+     19,
+     566
+    ],
+    "OIL": [
+     null,
+     0,
+     0
+    ],
+    "UNKNOWN": [
+     0.0,
+     0,
+     1
+    ]
+   }
+  },
+  "E2026": {
+   "labels": {
+    "UNMATCHED": 263,
+    "FAIL": 24,
+    "SHUT": 368,
+    "OTHER": 99
+   },
+   "cap_mw_by_label": {
+    "UNMATCHED": 21470.0,
+    "FAIL": 4290.0,
+    "SHUT": 30648.0,
+    "OTHER": 24355.0
+   },
+   "F": 0.061224489795918366,
+   "fail": 24,
+   "shut": 368,
+   "F_1h": 0.056265984654731455,
+   "F_6h": 0.06091370558375635,
+   "F_by_fuel": {
+    "COAL": [
+     1.0,
+     2,
+     0
+    ],
+    "GAS": [
+     0.05641025641025641,
+     22,
+     368
+    ],
+    "UNKNOWN": [
+     null,
+     0,
+     0
+    ]
+   }
+  },
+  "C2025": {
+   "labels": {
+    "UNMATCHED": 333,
+    "OTHER": 164,
+    "SHUT": 441,
+    "FAIL": 13
+   },
+   "cap_mw_by_label": {
+    "UNMATCHED": 37633.0,
+    "OTHER": 36447.0,
+    "SHUT": 58498.0,
+    "FAIL": 3309.0
+   },
+   "F": 0.028634361233480177,
+   "fail": 13,
+   "shut": 441,
+   "F_1h": 0.019955654101995565,
+   "F_6h": 0.030837004405286344,
+   "F_by_fuel": {
+    "COAL": [
+     null,
+     0,
+     0
+    ],
+    "GAS": [
+     0.028953229398663696,
+     13,
+     436
+    ],
+    "OTHER": [
+     null,
+     0,
+     0
+    ],
+    "UNKNOWN": [
+     0.0,
+     0,
+     5
+    ]
+   }
+  },
+  "C2026": {
+   "labels": {
+    "OTHER": 87,
+    "UNMATCHED": 101,
+    "SHUT": 218,
+    "FAIL": 7
+   },
+   "cap_mw_by_label": {
+    "OTHER": 22899.0,
+    "UNMATCHED": 14682.0,
+    "SHUT": 27212.0,
+    "FAIL": 2571.0
+   },
+   "F": 0.03111111111111111,
+   "fail": 7,
+   "shut": 218,
+   "F_1h": 0.03139013452914798,
+   "F_6h": 0.035555555555555556,
+   "F_by_fuel": {
+    "COAL": [
+     1.0,
+     1,
+     0
+    ],
+    "GAS": [
+     0.027149321266968326,
+     6,
+     215
+    ],
+    "UNKNOWN": [
+     0.0,
+     0,
+     3
+    ]
+   }
+  }
+ },
+ "e2026_transitions_by_type": {
+  "SCLE90": 28,
+  "PVGR": 60,
+  "GSREH": 3,
+  "WIND": 178,
+  "SCGT90": 2,
+  "CLLIG": 1,
+  "CCGT90": 5,
+  "HYDRO": 4,
+  "DSL": 2
+ },
+ "e2026_transition_mw_by_type": {
+  "SCLE90": 1162.5,
+  "PVGR": 133.89999999999998,
+  "GSREH": 905.0,
+  "WIND": 539.6999999999997,
+  "SCGT90": 342.8,
+  "CLLIG": 785.0,
+  "CCGT90": 1297.5,
+  "HYDRO": 46.0,
+  "DSL": 11.0
+ }
+}

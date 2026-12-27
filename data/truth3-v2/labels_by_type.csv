@@ -1,0 +1,9 @@
+window_set,type_group,resource_type_prefix,fail,shut,f
+event,simple-cycle gas turbine,SC,34,835,0.039125
+event,combined cycle,CC,5,88,0.053763
+event,steam gas and coal,GS+CL,5,12,0.294118
+event,all,all,44,935,0.044944
+control,simple-cycle gas turbine,SC,7,516,0.013384
+control,combined cycle,CC,9,136,0.062069
+control,steam gas and coal,GS+CL,4,7,0.363636
+control,all,all,20,659,0.029455

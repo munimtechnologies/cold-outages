@@ -1,0 +1,15 @@
+{
+ "written_utc": "2026-12-27T14:57:32.315177+00:00",
+ "units": 334,
+ "matched": 196,
+ "matched_cap_mw": 45296.0,
+ "cap_mw": 62688.0,
+ "x1_share": 0.7225625319040326,
+ "sced_fossil_resources": 538,
+ "k_coverage": {
+  "wanted": 63,
+  "fed": 63,
+  "fed_out_of_order": [],
+  "missing": []
+ }
+}

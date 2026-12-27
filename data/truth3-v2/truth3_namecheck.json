@@ -1,0 +1,105 @@
+{
+ "dropped_units": [
+  "10298/CG801",
+  "3631/CT8",
+  "3631/CT9",
+  "55123/CTG-1",
+  "55299/CTG2",
+  "55470/EPN802",
+  "56350/CT2A"
+ ],
+ "dropped_trips": 51,
+ "x1_share_name_checked": 0.7044888973966309,
+ "windows": {
+  "E2025": {
+   "all": [
+    0.034071550255536626,
+    20,
+    567
+   ],
+   "name_checked": [
+    0.034071550255536626,
+    20,
+    567
+   ]
+  },
+  "E2026": {
+   "all": [
+    0.061224489795918366,
+    24,
+    368
+   ],
+   "name_checked": [
+    0.061224489795918366,
+    24,
+    368
+   ]
+  },
+  "C2025": {
+   "all": [
+    0.028634361233480177,
+    13,
+    441
+   ],
+   "name_checked": [
+    0.028634361233480177,
+    13,
+    441
+   ]
+  },
+  "C2026": {
+   "all": [
+    0.03111111111111111,
+    7,
+    218
+   ],
+   "name_checked": [
+    0.03111111111111111,
+    7,
+    218
+   ]
+  }
+ },
+ "predictions_name_checked": {
+  "X1": {
+   "value": 0.7044888973966309,
+   "n": null,
+   "held": true
+  },
+  "X2": {
+   "value": 0.0449438202247191,
+   "n": 979,
+   "held": false
+  },
+  "X3": {
+   "value": [
+    0.0449438202247191,
+    0.029455081001472753
+   ],
+   "n": [
+    979,
+    679
+   ],
+   "held": true
+  },
+  "X4": {
+   "value": 0.029455081001472753,
+   "n": 679,
+   "held": true
+  },
+  "X5": {
+   "value": 0.042801556420233464,
+   "n": 257,
+   "held": false
+  },
+  "X6": {
+   "value": {
+    "E2025": 0.24906638379770255,
+    "E2026": 0.6106881133927565
+   },
+   "n": null,
+   "held": false
+  }
+ },
+ "note": "Ungraded sensitivity. Units dropped were chosen on 2026-12-27 from station names in the truth3-v1 crosswalk before any trip label existed; graded results are in truth3.json."
+}
