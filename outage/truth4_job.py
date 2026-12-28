@@ -9,8 +9,14 @@ Order (as pre-registered):
     ERCOT's page) into the data volume as raw zips: no parsing, kept for the later validation
     step truth-4b;
  2. wait until the plan is public on main;
- 3. read every SCED operating day in time order (cached compact files from truth-3 are reused),
-    run the status rules of truth4_core, write the tables and grade Q1-Q9 once.
+ 3. read every SCED operating day in time order (cached compact files from truth-3 and from
+    earlier truth-4 attempts are reused), run the status rules of truth4_core, write the tables
+    and grade Q1-Q9 once.
+
+Run history: truth4-v1 (2026-12-28) was stopped from outside at operating day 425 of 1,009 when
+the host's Linux VM went down; it wrote no results. truth4-v2 runs the same rules and resumes
+from the same day cache. The only change is robustness of that cache: the index is written
+atomically and, if unreadable, rebuilt from the cached file names.
 
 Data, all public without login: ERCOT 60-Day SCED Disclosure Reports and NP1-346-ER.
 MV2 of Munim, Inc. (mv2@munimtech.com). Made with AI agents working in MV2's name. Apache-2.0.
@@ -50,6 +56,8 @@ EXECUTION_CHOICES = [
     "Days are fed strictly in date order; a missing day breaks continuity (gaps over 60 min are never events).",
     "Plant names come from truth-3's published crosswalk (matched units, capacity-weighted vote per station "
     "code); stations without a match keep only ERCOT's code.",
+    "truth4-v1 was stopped from outside at day 425 of 1,009 with no results; truth4-v2 re-reads every day "
+    "from the start, using the day files v1 had already cached (same rules, same parsing).",
 ]
 
 
@@ -186,7 +194,7 @@ def all_days(by_guess):
 
 
 def seed_day_files(index):
-    """{operating day: compact file name} from truth-3's cache index (names gen-<day>-<docid>.csv.gz)."""
+    """{operating day: compact file name} from the cache index (names gen-<day>-<docid>.csv.gz)."""
     out = {}
     for fname in index.values():
         parts = fname.split("-")
@@ -196,6 +204,49 @@ def seed_day_files(index):
             except ValueError:
                 pass
     return out
+
+
+def doc_id_of(fname):
+    """'gen-2025-10-01-123.csv.gz' or 'gen-unknown-123.csv.gz' -> '123'; anything else -> None."""
+    if not (fname.startswith("gen-") and fname.endswith(".csv.gz")):
+        return None
+    tail = fname[:-len(".csv.gz")].rsplit("-", 1)[-1]
+    return tail if tail.isdigit() else None
+
+
+def load_index(sdir):
+    """{doc id: cached file name}. Reads index.json if it parses, adds any cached day file it
+    lacks (a run stopped between writing a day file and the index), drops entries whose file is
+    gone. Returns (index, note)."""
+    ipath = os.path.join(sdir, "index.json")
+    index, note = {}, "no index"
+    if os.path.exists(ipath):
+        try:
+            with open(ipath, encoding="utf-8") as f:
+                got = json.load(f)
+            index = {str(k): str(v) for k, v in got.items()} if isinstance(got, dict) else {}
+            note = "index read"
+        except (ValueError, OSError) as e:
+            note = "index unreadable (%s); rebuilt from file names" % type(e).__name__
+    present = set(os.listdir(sdir)) if os.path.isdir(sdir) else set()
+    dropped = [k for k, v in index.items() if v not in present]
+    for k in dropped:
+        del index[k]
+    added = 0
+    for fname in sorted(present):
+        d = doc_id_of(fname)
+        if d is not None and d not in index:
+            index[d] = fname
+            added += 1
+    return index, "%s; %d entries, %d added from files, %d dropped" % (note, len(index), added, len(dropped))
+
+
+def save_index(sdir, index):
+    ipath = os.path.join(sdir, "index.json")
+    tmp = ipath + ".part"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(index, f, indent=0, sort_keys=True)
+    os.replace(tmp, ipath)
 
 
 def read_compact(path):
@@ -257,8 +308,7 @@ def fetch_posting(item, sdir, index):
     fname = "gen-%s-%s.csv.gz" % (day.isoformat() if day else "unknown", item["doc_id"])
     write_compact(os.path.join(sdir, fname), rows)
     index[item["doc_id"]] = fname
-    with open(os.path.join(sdir, "index.json"), "w", encoding="utf-8") as f:
-        json.dump(index, f, indent=0, sort_keys=True)
+    save_index(sdir, index)
     time.sleep(1)
     return day, fname, rows
 
@@ -322,8 +372,8 @@ def main():
 
     sdir = os.path.join(a.data_dir, "sced")
     os.makedirs(sdir, exist_ok=True)
-    ipath = os.path.join(sdir, "index.json")
-    index = json.load(open(ipath, encoding="utf-8")) if os.path.exists(ipath) else {}
+    index, index_note = load_index(sdir)
+    log("cache:", index_note)
     day_files = seed_day_files(index)
     items = list_postings(SCED_RTID)
     bg = by_guess_day(items)
@@ -413,7 +463,7 @@ def main():
 
     out = {"preregistration": "truth-4", "plan": "docs/truth4-plan.md", "started_utc": started,
            "finished_utc": dt.datetime.now(t4.UTC).isoformat(), "execution_choices": EXECUTION_CHOICES,
-           "np1_346_er_archive": np1,
+           "np1_346_er_archive": np1, "cache": index_note,
            "sced": {"postings_listed": len(items), "days_wanted": len(days),
                     "first_day": days[0].isoformat() if days else None,
                     "last_day": days[-1].isoformat() if days else None, "days_fed": len(fed),

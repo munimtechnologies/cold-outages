@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 """Offline tests for truth4_job helpers (no network). MV2 of Munim, Inc. Apache-2.0."""
 import datetime as dt
+import json
 import os
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -12,6 +14,11 @@ import sced_parse as sp  # noqa: E402
 
 def doc(i, name, publish):
     return {"Document": {"ConstructedName": name, "DocID": str(i), "PublishDate": publish}}
+
+
+def touch(d, name, text="x"):
+    with open(os.path.join(d, name), "w", encoding="utf-8") as f:
+        f.write(text)
 
 
 class TestJobHelpers(unittest.TestCase):
@@ -66,6 +73,49 @@ class TestJobHelpers(unittest.TestCase):
         self.assertEqual((res, typ, st, hsl, out, day), ("SJS_SJS_G1", "SCLE90", "ON", 85.0, 80.5, "01/15/2026"))
         self.assertEqual(dt.datetime.fromtimestamp(rows[1][0], tz=sp.UTC), dt.datetime(2026, 11, 1, 7, 30, tzinfo=sp.UTC))
         self.assertIsNone(rows[1][5])
+
+
+class TestCacheResume(unittest.TestCase):
+    def test_doc_id_of(self):
+        self.assertEqual(j.doc_id_of("gen-2025-10-01-123.csv.gz"), "123")
+        self.assertEqual(j.doc_id_of("gen-unknown-11.csv.gz"), "11")
+        self.assertIsNone(j.doc_id_of("gen-2025-10-01-123.csv.gz.part"))
+        self.assertIsNone(j.doc_id_of("index.json"))
+        self.assertIsNone(j.doc_id_of("gen-2025-10-01-abc.csv.gz"))
+
+    def test_corrupt_index_is_rebuilt(self):
+        with tempfile.TemporaryDirectory() as d:
+            touch(d, "index.json", '{"10": "gen-2025-10-01-10.cs')
+            touch(d, "gen-2025-10-01-10.csv.gz")
+            touch(d, "gen-unknown-11.csv.gz")
+            touch(d, "gen-2025-10-02-12.csv.gz.part")
+            touch(d, "other.txt")
+            idx, note = j.load_index(d)
+            self.assertEqual(idx, {"10": "gen-2025-10-01-10.csv.gz", "11": "gen-unknown-11.csv.gz"})
+            self.assertIn("unreadable", note)
+            self.assertEqual(j.seed_day_files(idx), {dt.date(2025, 10, 1): "gen-2025-10-01-10.csv.gz"})
+
+    def test_index_merged_with_files(self):
+        with tempfile.TemporaryDirectory() as d:
+            touch(d, "index.json", json.dumps({"10": "gen-2025-10-01-10.csv.gz", "99": "gen-2025-10-09-99.csv.gz"}))
+            touch(d, "gen-2025-10-01-10.csv.gz")
+            touch(d, "gen-2025-10-03-13.csv.gz")
+            idx, note = j.load_index(d)
+            self.assertEqual(idx, {"10": "gen-2025-10-01-10.csv.gz", "13": "gen-2025-10-03-13.csv.gz"})
+            self.assertIn("1 added", note)
+            self.assertIn("1 dropped", note)
+
+    def test_save_roundtrip_and_empty(self):
+        with tempfile.TemporaryDirectory() as d:
+            idx, note = j.load_index(d)
+            self.assertEqual(idx, {})
+            touch(d, "gen-2025-10-01-10.csv.gz")
+            j.save_index(d, {"10": "gen-2025-10-01-10.csv.gz"})
+            self.assertFalse(os.path.exists(os.path.join(d, "index.json.part")))
+            idx, note = j.load_index(d)
+            self.assertEqual(idx, {"10": "gen-2025-10-01-10.csv.gz"})
+            self.assertTrue(note.startswith("index read"))
+        self.assertEqual(j.load_index(os.path.join(tempfile.gettempdir(), "mv2-no-such-dir-truth4"))[0], {})
 
 
 if __name__ == "__main__":
