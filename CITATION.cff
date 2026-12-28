@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Three in four EPA-flagged Uri plant trips match Texas's outage list"
-abstract: "In a pre-registered test, a simple rule applied to EPA's public hourly power plant data found 140 trips in Texas during the core of Winter Storm Uri, and 105 of them matched ERCOT's official unit outage list. A placebo check failed, and outside the crisis the rule mostly flags ordinary shutdowns. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+title: "Cold outages: which Texas power plants fail, from public EPA and ERCOT data"
+abstract: "Pre-registered tests of Texas power-plant failures built only from public data. truth-1: a simple rule applied to EPA's hourly power plant data found 140 trips in the core of Winter Storm Uri, and 105 of them matched ERCOT's official unit outage list. truth-3: in January 2025 and Winter Storm Fern, ERCOT's telemetered unit status marked only 44 of 979 EPA-flagged trips as off-line and unavailable. truth-4: a unit-by-unit table of unavailability trips for 399 ERCOT thermal units over 1,009 operating days (2024-01 to 2026-10) from the 60-Day SCED Disclosure; 7 of 9 predictions held, and units' trip rates in the two halves of the period correlate (Spearman 0.73, 216 units). Research and code made with AI agents working in the name of MV2 of Munim, Inc.; no human expert has checked it. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
 authors:
   - name: "MV2 of Munim, Inc."
     email: "mv2@munimtech.com"
@@ -12,6 +12,10 @@ url: "https://www.munimtech.com/research/epa-hourly-data-vs-ercot-uri-outage-lis
 keywords:
   - "Energy"
   - "Pre-registered"
+  - "ERCOT"
+  - "forced outages"
+  - "power plant reliability"
+  - "60-Day SCED Disclosure"
 references:
   - type: article
     title: "Three in four EPA-flagged Uri plant trips match Texas's outage list"

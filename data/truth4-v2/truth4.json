@@ -1,0 +1,178 @@
+{
+ "preregistration": "truth-4",
+ "plan": "docs/truth4-plan.md",
+ "started_utc": "2026-12-28T08:25:53.194766+00:00",
+ "finished_utc": "2026-12-28T11:59:30.264142+00:00",
+ "execution_choices": [
+  "Operating days: every date from the earliest to the latest 'publish date minus 60 days' in the listing.",
+  "For each day the regular posting is tried first, then supplemental ones, then postings of the two neighbouring guessed days; the operating day used is the one written in the file.",
+  "Days are fed strictly in date order; a missing day breaks continuity (gaps over 60 min are never events).",
+  "Plant names come from truth-3's published crosswalk (matched units, capacity-weighted vote per station code); stations without a match keep only ERCOT's code.",
+  "truth4-v1 was stopped from outside at day 425 of 1,009 with no results; truth4-v2 re-reads every day from the start, using the day files v1 had already cached (same rules, same parsing)."
+ ],
+ "np1_346_er_archive": {
+  "listed": 31,
+  "new": 0,
+  "archived_total": 31,
+  "oldest_listed": "2026-11-27T05:01:02-06:00",
+  "newest_listed": "2026-12-27T05:01:52-06:00"
+ },
+ "cache": "index read; 517 entries, 0 added from files, 0 dropped",
+ "sced": {
+  "postings_listed": 1016,
+  "days_wanted": 1009,
+  "first_day": "2024-01-24",
+  "last_day": "2026-10-28",
+  "days_fed": 1009,
+  "coverage": 1.0,
+  "missing": [],
+  "fed_from_neighbour_posting": [],
+  "errors": [],
+  "error_count": 0
+ },
+ "units": 399,
+ "eligible": 338,
+ "flagged_eligible": 50,
+ "names_matched_stations": 76,
+ "groups": {
+  "OTHER": {
+   "group": "OTHER",
+   "units": 30,
+   "service_h": 153181.9,
+   "ut_events": 576,
+   "hot_events": 150,
+   "starts": 26163,
+   "foh_capped_h": 9775.5,
+   "rate_per_1000h": 3.7602,
+   "ut_per_100_starts": 2.2016
+  },
+  "SC": {
+   "group": "SC",
+   "units": 151,
+   "service_h": 1028316.3,
+   "ut_events": 2494,
+   "hot_events": 1196,
+   "starts": 64247,
+   "foh_capped_h": 66909.5,
+   "rate_per_1000h": 2.4253,
+   "ut_per_100_starts": 3.8819
+  },
+  "CC": {
+   "group": "CC",
+   "units": 56,
+   "service_h": 975562.2,
+   "ut_events": 1066,
+   "hot_events": 386,
+   "starts": 9166,
+   "foh_capped_h": 42364.0,
+   "rate_per_1000h": 1.0927,
+   "ut_per_100_starts": 11.6299
+  },
+  "GAS_STEAM": {
+   "group": "GAS_STEAM",
+   "units": 31,
+   "service_h": 245608.5,
+   "ut_events": 549,
+   "hot_events": 108,
+   "starts": 4149,
+   "foh_capped_h": 28041.2,
+   "rate_per_1000h": 2.2353,
+   "ut_per_100_starts": 13.2321
+  },
+  "NUC": {
+   "group": "NUC",
+   "units": 8,
+   "service_h": 177027.6,
+   "ut_events": 54,
+   "hot_events": 11,
+   "starts": 73,
+   "foh_capped_h": 5524.4,
+   "rate_per_1000h": 0.305,
+   "ut_per_100_starts": 73.9726
+  },
+  "COAL": {
+   "group": "COAL",
+   "units": 12,
+   "service_h": 197678.7,
+   "ut_events": 123,
+   "hot_events": 22,
+   "starts": 191,
+   "foh_capped_h": 10671.8,
+   "rate_per_1000h": 0.6222,
+   "ut_per_100_starts": 64.3979
+  }
+ },
+ "predictions": {
+  "Q1": {
+   "value": 1.0,
+   "held": true,
+   "p_stated": 0.85
+  },
+  "Q2": {
+   "value": 4862,
+   "n": 288,
+   "held": true,
+   "p_stated": 0.7
+  },
+  "Q3": {
+   "value": 0.14792899408284024,
+   "n": 338,
+   "held": false,
+   "p_stated": 0.5
+  },
+  "Q4": {
+   "value": 0.29555738379267793,
+   "n": [
+    29,
+    288
+   ],
+   "held": false,
+   "p_stated": 0.5
+  },
+  "Q5": {
+   "value": [
+    1.5159474285674066,
+    1.0927032862221042
+   ],
+   "n": [
+    672,
+    1066
+   ],
+   "held": true,
+   "p_stated": 0.6
+  },
+  "Q6": {
+   "value": 3.8818933179759365,
+   "n": 64247,
+   "held": true,
+   "p_stated": 0.7
+  },
+  "Q7": {
+   "value": [
+    1.7255523739656546,
+    1.269212075356717
+   ],
+   "n": [
+    875,
+    1147
+   ],
+   "held": true,
+   "p_stated": 0.45
+  },
+  "Q8": {
+   "value": 0.7305860216974503,
+   "n": 216,
+   "held": true,
+   "p_stated": 0.5
+  },
+  "Q9": {
+   "value": 0.38523241464417934,
+   "n": 4862,
+   "held": true,
+   "p_stated": 0.5
+  }
+ },
+ "brier": 0.185,
+ "brier_n": 9,
+ "coin_brier": 0.25
+}
